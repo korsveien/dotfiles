@@ -9,12 +9,34 @@
 #   spin: animate the global option @agent_frame while a window is "working".
 #         "working" starts it in the background. It stops when no window is
 #         "working".
+#
+# The Stop hook does not run when the user interrupts Claude Code with Esc.
+# While Claude Code works, its footer shows "esc to interrupt". The spinner
+# clears "working" when the footer of the pane in @agent_pane does not show
+# this text in two checks after each other.
 
 FRAMES='· ✢ ✳ ✶ ✻ ✽ ✻ ✶ ✳ ✢'
 LOCK="${TMPDIR:-/tmp}/tmux-agent-spinner-$(id -u)"
 
 any_working() {
   tmux list-windows -a -F '#{@agent_status}' 2>/dev/null | grep -qx working
+}
+
+clear_interrupted() {
+  tmux list-windows -a -F '#{window_id} #{@agent_status} #{@agent_pane} #{@agent_miss}' 2>/dev/null |
+    while read -r window status pane miss; do
+      # Windows without @agent_pane (for example opencode) are not checked.
+      [ "$status" = working ] && [ -n "$pane" ] || continue
+      if tmux capture-pane -p -t "$pane" 2>/dev/null |
+        grep -v '^[[:space:]]*$' | tail -n 3 | grep -q 'esc to interrupt'; then
+        [ -n "$miss" ] && tmux set-option -w -u -t "$window" @agent_miss 2>/dev/null
+      elif [ -n "$miss" ]; then
+        tmux set-option -w -u -t "$window" @agent_status \; \
+          set-option -w -u -t "$window" @agent_miss 2>/dev/null
+      else
+        tmux set-option -w -t "$window" @agent_miss 1 2>/dev/null
+      fi
+    done
 }
 
 spin() {
@@ -29,6 +51,7 @@ spin() {
   trap 'rm -rf "$LOCK"' EXIT INT TERM
 
   while any_working; do
+    clear_interrupted
     clients=$(tmux list-clients -F '#{client_name}' 2>/dev/null)
     for frame in $FRAMES; do
       # One tmux call per frame: set the frame and redraw the status line of each client.
@@ -60,9 +83,13 @@ if [ "$state" = tool ]; then
 fi
 
 if [ "$state" = clear ]; then
-  tmux set-option -w -u -t "$TMUX_PANE" @agent_status 2>/dev/null
+  tmux set-option -w -u -t "$TMUX_PANE" @agent_status \; \
+    set-option -w -u -t "$TMUX_PANE" @agent_pane \; \
+    set-option -w -u -t "$TMUX_PANE" @agent_miss 2>/dev/null
 else
-  tmux set-option -w -t "$TMUX_PANE" @agent_status "$state" 2>/dev/null
+  tmux set-option -w -t "$TMUX_PANE" @agent_status "$state" \; \
+    set-option -w -t "$TMUX_PANE" @agent_pane "$TMUX_PANE" \; \
+    set-option -w -u -t "$TMUX_PANE" @agent_miss 2>/dev/null
 fi
 
 if [ "$state" = working ] && [ ! -d "$LOCK" ]; then
