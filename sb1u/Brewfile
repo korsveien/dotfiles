@@ -89,6 +89,8 @@ brew "tmux"
 brew "tree"
 # Language Server Protocol implementation for TypeScript wrapping tsserver
 brew "typescript-language-server"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
 # Executes a program periodically, showing output fullscreen
 brew "watch"
 # Internet file retriever
@@ -105,6 +107,8 @@ brew "jetbrains/utils/kotlin-lsp", trusted: true
 brew "navikt/tap/cplt", trusted: true
 # Password manager that keeps all passwords secure behind one password
 cask "1password"
+# Web browser focusing on privacy
+cask "brave-browser"
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # Terminal-based AI coding assistant
@@ -116,14 +120,20 @@ cask "font-jetbrains-mono-nerd-font"
 cask "font-maple-mono"
 # GPU-based terminal emulator
 cask "kitty"
+# Free cross-platform office suite, fresh version
+cask "libreoffice"
 # Discover, download, and run local LLMs
 cask "lm-studio"
+# Privacy-first, open-source platform for knowledge sharing and management
+cask "logseq"
 # Clipboard manager
 cask "maccy"
 # Privacy-first voice-to-text dictation with AI agents
 cask "openwhispr"
 # Build, run, and govern agents across the software development lifecycle
 cask "docker/tap/sbx", trusted: true
+# Music streaming service
+cask "spotify"
 # Minimal GUI for AI code agents
 cask "t3-code"
 # Configurable document editor that supports Markdown
@@ -132,3 +142,5 @@ npm "agent-browser"
 npm "llm-checker"
 npm "orval"
 npm "typescript"
+cask "bettertouchtool"
+cask "zed"
