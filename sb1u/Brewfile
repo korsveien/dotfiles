@@ -1,6 +1,5 @@
 tap "docker/tap", trusted: true
 tap "gszhangwei/tools"
-tap "jetbrains/utils", "https://github.com/JetBrains/homebrew-utils"
 tap "navikt/tap"
 
 # Shell extension to jump to frequently used directories
