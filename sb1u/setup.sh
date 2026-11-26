@@ -1,20 +1,29 @@
 #!/usr/bin/env bash
 # Set up a new SpareBank 1 work laptop from this repo.
+# The user has no admin rights, so the script does not use sudo.
 # The script is idempotent. Run it again after a failed step.
 set -euo pipefail
 
 SB1U_DIR="$(cd "$(dirname "$0")" && pwd)"
 DOTFILES_DIR="$(dirname "$SB1U_DIR")"
+BREW=/opt/homebrew/bin/brew
 
 step() { printf '\n==> %s\n' "$1"; }
 
 step "Homebrew"
-if ! command -v brew >/dev/null 2>&1 && [ ! -x /opt/homebrew/bin/brew ]; then
-	/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+# The Homebrew installer needs admin rights. Install Homebrew first.
+if [ ! -x "$BREW" ]; then
+	echo "Homebrew is not in /opt/homebrew."
+	echo "Install Homebrew from Self Service+. Then run this script again."
+	exit 1
 fi
-eval "$(/opt/homebrew/bin/brew shellenv)"
+eval "$("$BREW" shellenv)"
 
 step "Brewfile"
+# Only admins can write to /Applications. Install casks in ~/Applications.
+# provision-dev uses the same value.
+export HOMEBREW_CASK_OPTS="${HOMEBREW_CASK_OPTS:---appdir=$HOME/Applications}"
+mkdir -p "$HOME/Applications"
 brew bundle --file="$SB1U_DIR/Brewfile"
 
 step "Symlinks for dotfiles"
@@ -34,10 +43,18 @@ link_if_present "$SB1U_DIR/git/config" "$HOME/.config/git/config"
 link_if_present "$SB1U_DIR/git/ignore" "$HOME/.config/git/ignore"
 link_if_present "$SB1U_DIR/npmrc" "$HOME/.npmrc"
 
-step "Default shell"
-fish_path="/opt/homebrew/bin/fish"
-grep -qx "$fish_path" /etc/shells || echo "$fish_path" | sudo tee -a /etc/shells >/dev/null
-[ "$SHELL" = "$fish_path" ] || chsh -s "$fish_path"
+step "Start fish from zsh"
+# zsh stays the login shell. provision-dev requires zsh, and chsh to fish
+# needs admin rights to add fish to /etc/shells. The last line in ~/.zshrc
+# starts fish, so fish gets the environment from provision-dev and install.py.
+# These tools add lines to ~/.zshrc. The script moves the fish line to the end on each run.
+fish_marker="# sb1u: start fish"
+fish_line="[[ \$- == *i* ]] && [ -x /opt/homebrew/bin/fish ] && exec /opt/homebrew/bin/fish $fish_marker"
+touch "$HOME/.zshrc"
+grep -vF "$fish_marker" "$HOME/.zshrc" >"$HOME/.zshrc.tmp" || true
+echo "$fish_line" >>"$HOME/.zshrc.tmp"
+mv "$HOME/.zshrc.tmp" "$HOME/.zshrc"
+echo "fish starts from the last line in ~/.zshrc"
 
 step "Checks"
 missing=0
