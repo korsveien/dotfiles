@@ -21,6 +21,12 @@ PR, another branch, outside a sparse checkout). Extract such files with
 the copy. Say that the copy is read-only and does not update. GitHub links are only for text
 that is read on GitHub (PR descriptions, issues, review comments).
 
+## Questions to the user
+
+- Put questions to the user in a numbered list. Give each question one number.
+- Continue the numbering in the next round. Do not start again at 1.
+- Use the same number when a question is asked again.
+
 ## Language in code
 
 - Identifiers (variables, functions, types, files) SHALL be in English: `createClient`, not
@@ -207,15 +213,20 @@ The vault has no folders for free-standing notes. Put new content in one of thes
 
 | Content | Place |
 | --- | --- |
-| Work, meetings, analyses and what the user learned | A block in today's daily note, `_daily/YYYY-MM-DD ddd.md` |
-| Tasks | TaskNotes, in `TaskNotes/Tasks/`, linked from the daily note |
-| A concept, pattern, system or team | `Begreper/` |
-| A person | `Personer/` |
-| A book, article, presentation or newsletter | `Kilder/`, with the original file in `_raw/` |
-| A Claude Code thread summary | `Tråder/`, see «Thread summaries» |
+| Work, meetings, analyses and what the user learned | A block in today's daily note, `Daily/YYYY-MM-DD ddd.md` |
+| Tasks | `Oppgaver/`, one file per task, linked from the daily note |
+| A concept, pattern, system or team | `_wiki/Begreper/` |
+| A person | `_wiki/Personer/` |
+| A book, article, presentation or newsletter | `_wiki/Kilder/`, with the original file in `_raw/` |
+| A Claude Code thread summary | `_wiki/Tråder/`, see «Thread summaries» |
 
-Use the templates in `_maler/` for the frontmatter in `Begreper/`, `Personer/` and `Kilder/`. If
-a topic in the daily notes occurs again, make a note for it in `Begreper/` and link to it. The
+Everything that an agent writes goes in `_wiki/`. Files outside `_wiki/`, `_raw/`, `_maler/` and
+`_vedlegg/` are written by the user. In those files, only convert mentions to `[[links]]` and add
+new blocks with a tag. Every block that an agent writes gets `#ki`, also table rows. Engram
+blocks get `#engram #ki` and go under `## Oppsummering`. Do not change other text.
+
+Use the templates in `_maler/` for the frontmatter in `_wiki/Begreper/`, `_wiki/Personer/` and `_wiki/Kilder/`. If
+a topic in the daily notes occurs again, make a note for it in `_wiki/Begreper/` and link to it. The
 format rules are in `~/.claude/skills/engram/obsidian-format.md`. Read them before you write.
 
 The notes in `_raw/confluence/` come from Confluence, and Confluence is the master. Write to
@@ -229,7 +240,7 @@ Do not save notes in the vault `team-bm-bedrift-wiki`. The team shares that vaul
 If the user asks for a summary of a Claude Code thread, save it in the vault
 `sb1u-personal-notes`:
 
-- Folder: `/Users/peder.korsveien/git/sb1u-personal-notes/Tråder/`.
+- Folder: `/Users/peder.korsveien/git/sb1u-personal-notes/_wiki/Tråder/`.
 - File name in Norwegian: `YYYY-MM-DD <tema>.md`.
 - Template: `/Users/peder.korsveien/git/sb1u-personal-notes/_maler/Claude-tråd.md`.
 - Frontmatter: `dato`, `tidspunkt`, `stikkord`, `session_id`, `katalog` and the tag
