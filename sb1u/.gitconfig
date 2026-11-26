@@ -1,0 +1,17 @@
+[user]
+	name = korsveien
+	email = peder.korsveien@sparebank1.no
+	signingKey = FDCA5EBDE92C0AAB
+[url "ssh://git@github.com/"]
+	insteadOf = https://github.com/
+[commit]
+	gpgsign = true
+[tag]
+	gpgSign = true
+[core]
+	untrackedCache = true
+	editor = nvim
+[push]
+	autoSetupRemote = true
+[worktree]
+	guessRemote = true
