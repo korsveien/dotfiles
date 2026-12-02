@@ -23,3 +23,6 @@ ln -sfn ~/dotfiles/zed/themes ~/.config/zed/themes
 mkdir -p ~/.claude
 ln -sf ~/dotfiles/agents/AGENTS.md ~/.config/opencode/AGENTS.md
 ln -sf ~/dotfiles/agents/AGENTS.md ~/.claude/CLAUDE.md
+
+# Claude Code: hooks for the tmux tabs, and the mods in claude/mods
+~/dotfiles/claude/merge-settings.py

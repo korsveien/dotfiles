@@ -27,6 +27,7 @@ vim.pack.add({
     "https://github.com/rebelot/kanagawa.nvim",         -- Color theme
     "https://github.com/stevearc/conform.nvim",         -- Formatting
     "https://github.com/coder/claudecode.nvim",         -- Claude Code IDE integration
+    "https://github.com/pwntester/octo.nvim",           -- GitHub PRs and issues
 })
 
 -- Modularize based on feature
@@ -36,6 +37,8 @@ require('vcs')
 require('statusline')
 require('formatting')
 require('claude')
+require('tmux_pane')
+require('review')
 
 --------------
 --   LSP    --
@@ -192,8 +195,10 @@ vim.keymap.set("n", "<C-l>", ":nohlsearch<CR>", { desc = "Clear search highlight
 -- Open help window in a vertical split
 vim.cmd([[autocmd FileType help wincmd L]])
 
--- Highlight selection on yank
-vim.cmd [[ autocmd TextYankPost <buffer> lua vim.highlight.on_yank() ]]
+-- Highlight selection on yank, in all buffers
+vim.api.nvim_create_autocmd("TextYankPost", {
+    callback = function() vim.hl.on_yank() end,
+})
 
 -- Auto-resize splits when window is resized
 vim.api.nvim_create_autocmd("VimResized", {

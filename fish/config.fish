@@ -84,6 +84,22 @@ function _zed_open_with_agent
     and open zed://agent
 end
 
+# Open a directory in a new tmux window: Claude Code on the left, nvim on the right.
+# nvim starts first, so that `claude --ide` finds it at startup. The prompt for
+# Claude Code and the command for nvim are optional. fish stays in the pane when
+# Claude Code stops.
+function _tmux_open_with_agent --argument-names dir prompt nvim_cmd
+    set nvim nvim
+    test -n "$nvim_cmd"
+    and set -a nvim -c $nvim_cmd
+    set window (tmux new-window -P -F '#{window_id}' -c $dir $nvim)
+    or return 1
+    set claude claude --ide
+    test -n "$prompt"
+    and set -a claude $prompt
+    tmux split-window -hb -t $window -c $dir fish -C (string join ' ' -- (string escape -- $claude))
+end
+
 function _issue_branch_name
     set slug (string lower -- $argv[2] \
         | string replace -a æ ae | string replace -a ø o | string replace -a å a \
@@ -93,8 +109,15 @@ function _issue_branch_name
 end
 
 function gwn
+    argparse t/tmux -- $argv
+    or return 1
     if test (count $argv) -ne 1
-        echo "usage: gwn <branch> | gwn <https://github.com/<owner>/<repo>/issues/<nr>>"
+        echo "usage: gwn [-t] <branch> | gwn [-t] <https://github.com/<owner>/<repo>/issues/<nr>>"
+        echo "  -t, --tmux  open a tmux window with Claude Code and nvim, not Zed"
+        return 1
+    end
+    if set -q _flag_tmux; and not set -q TMUX
+        echo "gwn -t: run the command in tmux"
         return 1
     end
 
@@ -127,18 +150,34 @@ function gwn
 
     git -C $main_repo worktree add --no-track -b $branch $dir origin/main
     or return 1
-    _zed_open_with_agent $dir
 
+    set prompt
     if test (count $issue) -eq 4
-        echo "/grill-me GitHub issue $argv[1]. Read the issue with `gh issue view $issue[4] --repo $issue[2]/$repo --comments` first, then grill me on the plan for it." | pbcopy
+        set prompt "/grill-me GitHub issue $argv[1]. Read the issue with `gh issue view $issue[4] --repo $issue[2]/$repo --comments` first, then grill me on the plan for it."
+    end
+    if set -q _flag_tmux
+        _tmux_open_with_agent $dir $prompt
+        return
+    end
+
+    _zed_open_with_agent $dir
+    if test -n "$prompt"
+        echo $prompt | pbcopy
         echo "grill-me prompt copied. Paste it into a new agent thread in Zed."
     end
 end
 
 function gwpr
+    argparse t/tmux -- $argv
+    or return 1
     set parts (string match -r '^https://github\.com/([^/]+)/([^/]+)/pull/([0-9]+)' -- $argv[1])
     if test (count $parts) -ne 4
-        echo "usage: gwpr <https://github.com/<owner>/<repo>/pull/<nr>>"
+        echo "usage: gwpr [-t] <https://github.com/<owner>/<repo>/pull/<nr>>"
+        echo "  -t, --tmux  open a tmux window with Claude Code and nvim, not Zed"
+        return 1
+    end
+    if set -q _flag_tmux; and not set -q TMUX
+        echo "gwpr -t: run the command in tmux"
         return 1
     end
     set owner $parts[2]
@@ -173,7 +212,12 @@ function gwpr
         echo "using existing worktree for $branch"
     end
 
-    _zed_open_with_agent $dir
+    if set -q _flag_tmux
+        # Show the diff and the comment threads. This makes no pending review.
+        _tmux_open_with_agent $dir '' 'Octo review browse'
+    else
+        _zed_open_with_agent $dir
+    end
 end
 
 function gwd

@@ -8,3 +8,4 @@ conf.d
 fish/fish_variables
 fish/fish_completions
 zed/prompts
+claude/mods/*/.claude-plugin/types/

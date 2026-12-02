@@ -11,9 +11,17 @@
 #         "working".
 #
 # The Stop hook does not run when the user interrupts Claude Code with Esc.
-# While Claude Code works, its footer shows "esc to interrupt". The spinner
-# clears "working" when the footer of the pane in @agent_pane does not show
-# this text in two checks after each other.
+# While Claude Code works, it shows a line with the elapsed time above the
+# prompt, for example "● Swooping… (4m 57s · ↓ 22.2k tokens)". Older versions
+# show "esc to interrupt" in the footer. The spinner clears "working" when the
+# bottom of the pane in @agent_pane shows neither in two checks after each other.
+SPINNER_LINE='^[^ ]+ [A-Za-z]+… \(([0-9]+h )?([0-9]+m )?[0-9]+s'
+
+shows_working() {
+  bottom=$(tmux capture-pane -p -t "$1" 2>/dev/null | grep -v '^[[:space:]]*$' | tail -n 15)
+  printf '%s\n' "$bottom" | grep -Eq "$SPINNER_LINE" ||
+    printf '%s\n' "$bottom" | tail -n 3 | grep -q 'esc to interrupt'
+}
 
 FRAMES='· ✢ ✳ ✶ ✻ ✽ ✻ ✶ ✳ ✢'
 LOCK="${TMPDIR:-/tmp}/tmux-agent-spinner-$(id -u)"
@@ -27,8 +35,7 @@ clear_interrupted() {
     while read -r window status pane miss; do
       # Windows without @agent_pane (for example opencode) are not checked.
       [ "$status" = working ] && [ -n "$pane" ] || continue
-      if tmux capture-pane -p -t "$pane" 2>/dev/null |
-        grep -v '^[[:space:]]*$' | tail -n 3 | grep -q 'esc to interrupt'; then
+      if shows_working "$pane"; then
         [ -n "$miss" ] && tmux set-option -w -u -t "$window" @agent_miss 2>/dev/null
       elif [ -n "$miss" ]; then
         tmux set-option -w -u -t "$window" @agent_status \; \

@@ -11,12 +11,13 @@ Write file references as Markdown links with a `file://` URL and a `#L<line>` an
 ```
 
 The link text is the filename and line; the URL is the absolute path. The terminal renders the
-link as a hyperlink, and cmd-click opens the file at that line in Zed. Bare filenames and
-relative paths are not clickable, and long plain paths break when the terminal wraps them.
+link as a hyperlink. Cmd-click opens the file at that line in Zed, or in the nvim pane of the
+tmux window. Bare filenames and relative paths are not clickable, and long plain paths break
+when the terminal wraps them.
 
 Every mention of a file is a link, also in passing and in lists. In chat answers, all file
-links SHALL open in Zed, also for files that are not on disk in the current version (another
-PR, another branch, outside a sparse checkout). Extract such files with
+links SHALL open in the editor, also for files that are not on disk in the current version
+(another PR, another branch, outside a sparse checkout). Extract such files with
 `git show <sha>:<path>` to `/tmp/<source>/<path>`, for example `/tmp/pr-120785/…`, and link to
 the copy. Say that the copy is read-only and does not update. GitHub links are only for text
 that is read on GitHub (PR descriptions, issues, review comments).
