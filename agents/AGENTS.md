@@ -223,8 +223,8 @@ The vault has no folders for free-standing notes. Put new content in one of thes
 
 Everything that an agent writes goes in `_wiki/`. Files outside `_wiki/`, `_raw/`, `_maler/` and
 `_vedlegg/` are written by the user. In those files, only convert mentions to `[[links]]` and add
-new blocks with a tag. Every block that an agent writes gets `#ki`, also table rows. Engram
-blocks get `#engram #ki` and go under `## Oppsummering`. Do not change other text.
+new blocks. Do not add the tag `#ki`. The vault is personal, and the user knows which text is
+theirs. Engram blocks get `#engram` and go under `## Oppsummering`. Do not change other text.
 
 Use the templates in `_maler/` for the frontmatter in `_wiki/Begreper/`, `_wiki/Personer/` and `_wiki/Kilder/`. If
 a topic in the daily notes occurs again, make a note for it in `_wiki/Begreper/` and link to it. The

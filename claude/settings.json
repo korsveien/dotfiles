@@ -11,6 +11,14 @@
             "command": "$HOME/.config/tmux/claude-status.sh working"
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "$HOME/dotfiles/agents/hooks/morning-trigger.sh"
+          }
+        ]
       }
     ],
     "PreToolUse": [

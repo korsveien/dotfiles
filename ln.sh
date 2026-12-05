@@ -24,5 +24,10 @@ mkdir -p ~/.claude
 ln -sf ~/dotfiles/agents/AGENTS.md ~/.config/opencode/AGENTS.md
 ln -sf ~/dotfiles/agents/AGENTS.md ~/.claude/CLAUDE.md
 
+# Claude Code: personal skills
+mkdir -p ~/.claude/skills
+ln -sfn ~/dotfiles/agents/skills/outlook ~/.claude/skills/outlook
+ln -sfn ~/dotfiles/agents/skills/morning ~/.claude/skills/morning
+
 # Claude Code: hooks for the tmux tabs, and the mods in claude/mods
 ~/dotfiles/claude/merge-settings.py

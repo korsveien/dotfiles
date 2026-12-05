@@ -7,7 +7,8 @@ This script changes only these parts:
 
   - env: sets each variable in claude/settings.json.
   - hooks: removes the hook groups whose commands run a script in
-    ~/.config/tmux/, then adds the groups in claude/settings.json.
+    ~/.config/tmux/ or ~/dotfiles/agents/hooks/, then adds the groups in
+    claude/settings.json.
     Hooks from other sources stay.
 
 ln.sh runs the script. Run it again after a change to claude/settings.json.
@@ -22,11 +23,15 @@ from pathlib import Path
 
 SOURCE = Path(__file__).resolve().parent / "settings.json"
 TARGET = Path.home() / ".claude" / "settings.json"
-MARKER = "/.config/tmux/"
+MARKERS = ("/.config/tmux/", "/dotfiles/agents/hooks/")
 
 
 def is_ours(group):
-    return any(MARKER in hook.get("command", "") for hook in group.get("hooks", []))
+    return any(
+        marker in hook.get("command", "")
+        for hook in group.get("hooks", [])
+        for marker in MARKERS
+    )
 
 
 def merge(settings, ours):
