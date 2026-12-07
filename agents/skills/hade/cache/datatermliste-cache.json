@@ -1,0 +1,287 @@
+{
+"adware": {
+"bm": "reklameprogramvare"
+},
+"antivirus program": {
+"bm": "antivirusprogramvare"
+},
+"antivirus software": {
+"bm": "antivirusprogramvare"
+},
+"app": {
+"bm": "app"
+},
+"application": {
+"bm": "applikasjon"
+},
+"back end": {
+"bm": "tjenerdel"
+},
+"big data": {
+"bm": "massedata"
+},
+"bloatware": {
+"bm": "gjøkeprogram"
+},
+"blogosphere": {
+"bm": "bloggsfære"
+},
+"chat": {
+"bm": "nettprat"
+},
+"client": {
+"bm": "klient"
+},
+"cloud computing": {
+"bm": "nettsky"
+},
+"computer monitor": {
+"bm": "dataskjerm"
+},
+"computer screen": {
+"bm": "dataskjerm"
+},
+"computer wearables": {
+"bm": "smartklær"
+},
+"crowd computing": {
+"bm": "datadugnad"
+},
+"crowdfunding": {
+"bm": "folkefinansiering"
+},
+"crowdsourcing": {
+"bm": "nettdugnad"
+},
+"crt display": {
+"bm": "bilderørskjerm"
+},
+"crt monitor": {
+"bm": "bilderørskjerm"
+},
+"digital ink": {
+"bm": "digitalt blekk"
+},
+"digital paper": {
+"bm": "digitalt papir"
+},
+"e-book": {
+"bm": "e-bok"
+},
+"e-book device": {
+"bm": "lesebrett"
+},
+"e-book reader": {
+"bm": "lesebrett"
+},
+"e-paper": {
+"bm": "elektronisk papir"
+},
+"e-reader": {
+"bm": "lesebrett"
+},
+"electronic paper": {
+"bm": "elektronisk papir"
+},
+"embed": {
+"bm": "bygge inn"
+},
+"extranet": {
+"bm": "ekstranett"
+},
+"firmware": {
+"bm": "fastvare"
+},
+"flick": {
+"bm": "dra fort"
+},
+"freeware": {
+"bm": "gratisprogramvare"
+},
+"front end": {
+"bm": "klientdel"
+},
+"gadget": {
+"bm": "miniprogram"
+},
+"hand-held computer": {
+"bm": "håndholdt datamaskin"
+},
+"hardware": {
+"bm": "maskinvare"
+},
+"home page": {
+"bm": "hjemmeside"
+},
+"host": {
+"bm": "vert"
+},
+"interactive whiteboard": {
+"bm": "smarttavle"
+},
+"internet": {
+"bm": "Internett"
+},
+"intranet": {
+"bm": "intranett"
+},
+"jailbreaking": {
+"bm": "knekking"
+},
+"laptop": {
+"bm": "bærbar datamaskin"
+},
+"led display": {
+"bm": "LED-skjerm"
+},
+"linked data": {
+"bm": "lenkede data"
+},
+"liquid crystal display": {
+"bm": "LCD-skjerm"
+},
+"malware": {
+"bm": "skadevare"
+},
+"mashup": {
+"bm": "nettfletting"
+},
+"multi-touch screen": {
+"bm": "flertrykksskjerm"
+},
+"netbook": {
+"bm": "minibærbar datamaskin"
+},
+"news feed": {
+"bm": "nyhetsvarsling"
+},
+"notebook": {
+"bm": "bærbar datamaskin"
+},
+"oled display": {
+"bm": "OLED-skjerm"
+},
+"open access": {
+"bm": "åpen tilgang"
+},
+"organic light emitting diode (oled)": {
+"bm": "organisk lysdiode"
+},
+"palm": {
+"bm": "håndholdt datamaskin"
+},
+"pan": {
+"bm": "panorere"
+},
+"pda (personal digital assistent)": {
+"bm": "håndholdt datamaskin"
+},
+"pinch": {
+"bm": "knipe"
+},
+"plasma display": {
+"bm": "plasmaskjerm"
+},
+"plasma screen": {
+"bm": "plasmaskjerm"
+},
+"plugin": {
+"bm": "miniprogram"
+},
+"podcast": {
+"bm": "poddkast, podkast"
+},
+"podcasting": {
+"bm": "poddkasting, podkasting"
+},
+"pull technology": {
+"bm": "pullteknologi"
+},
+"pullprint": {
+"bm": "styrt utskrift"
+},
+"push technology": {
+"bm": "pushteknologi"
+},
+"rss feed": {
+"bm": "nyhetsvarsling"
+},
+"scroll": {
+"bm": "rulle"
+},
+"server": {
+"bm": "tjener"
+},
+"single-touch screen": {
+"bm": "enkelttrykksskjerm"
+},
+"social medium": {
+"bm": "sosialt medium"
+},
+"software": {
+"bm": "programvare"
+},
+"software-as-a-service": {
+"bm": "programvare som tjeneste"
+},
+"solid state drive (ssd)": {
+"bm": "SSD-disk"
+},
+"spread": {
+"bm": "spre"
+},
+"spyware": {
+"bm": "spionprogramvare"
+},
+"start page": {
+"bm": "startside"
+},
+"streaming": {
+"bm": "strømming"
+},
+"subnotebook": {
+"bm": "ultrabærbar datamaskin"
+},
+"swipe": {
+"bm": "dra"
+},
+"tablet-pc": {
+"bm": "tavle-pc"
+},
+"tap": {
+"bm": "tappe"
+},
+"touch screen": {
+"bm": "trykkskjerm"
+},
+"tweet": {
+"bm": "tvitre"
+},
+"user interface": {
+"bm": "brukergrensesnitt"
+},
+"viral": {
+"bm": "viral"
+},
+"wearable computing": {
+"bm": "smartklær"
+},
+"wearable technology": {
+"bm": "smartklær"
+},
+"web host": {
+"bm": "webhotell, vebbhotell"
+},
+"web page": {
+"bm": "nettside"
+},
+"web site": {
+"bm": "nettsted"
+},
+"widget": {
+"bm": "miniprogram"
+},
+"world wide web": {
+"bm": "weben, vebben"
+}
+}

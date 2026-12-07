@@ -9,3 +9,4 @@ fish/fish_variables
 fish/fish_completions
 zed/prompts
 claude/mods/*/.claude-plugin/types/
+agents/skills/hade/cache/sprakrad-cache.json

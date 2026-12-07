@@ -1,10 +1,11 @@
 ---
-name: morning
-description: Start the work day. Summarize new e-mail, get the calendar events for today and update the daily note in Obsidian. Use when the full prompt is a morning greeting such as "start", "god morgen" or "ohayou".
+name: hei
+description: Start the work day. Summarize new e-mail, get the calendar events for today and update the daily note in Obsidian.
+disable-model-invocation: true
 allowed-tools: Bash(agent-browser:*) Bash(lsof:*) Bash(date:*) Read Edit Write
 ---
 
-# morning
+# hei
 
 The skill gets the e-mail and the calendar for today from Outlook, and adds the agenda to the daily note. Do not add the tag `#ki`. The notes are personal. Use the skill `outlook` for all reads from Outlook. Its rules apply here also.
 

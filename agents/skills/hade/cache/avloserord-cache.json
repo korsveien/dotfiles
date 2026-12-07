@@ -1,0 +1,2066 @@
+{
+"@": {
+"bm": "krøllalfa",
+"ikt": false
+},
+"abort": {
+"bm": "programbrudd, programavbrudd",
+"ikt": true
+},
+"access": {
+"bm": "tilgang",
+"ikt": false
+},
+"access code": {
+"bm": "tilgangskode",
+"ikt": false
+},
+"account manager": {
+"bm": "kundeleder, kundeansvarlig, kundekontakt, jf. key account manager",
+"ikt": false
+},
+"accountability": {
+"bm": "ansvarliggjøring",
+"ikt": false
+},
+"actionfilm": {
+"bm": "spenningsfilm, voldsfilm",
+"ikt": false
+},
+"adde": {
+"bm": "legge til, legge inn",
+"ikt": true
+},
+"advocacy campaign": {
+"bm": "påvirkningskampanje",
+"ikt": false
+},
+"aftershave": {
+"bm": "etterbarberingsvann",
+"ikt": false
+},
+"agenda": {
+"bm": "sakliste, dagsorden; (tids)planlegger, sjuende sans",
+"ikt": false
+},
+"aircondition(ing)": {
+"bm": "klimaanlegg, luftkondisjonering",
+"ikt": false
+},
+"allround-": {
+"bm": "altmulig-, allsidig, allmenn-, universal-",
+"ikt": false
+},
+"allrounder": {
+"bm": "allsidig person, altmuligperson, mangkunnig person, faktotum, «potet»",
+"ikt": false
+},
+"amplifier": {
+"bm": "forsterker",
+"ikt": false
+},
+"approach": {
+"bm": "tilnærming(småte), framgangsmåte, (innfalls)vinkel",
+"ikt": false
+},
+"art director (ad)": {
+"bm": "kunstnerisk leder (teater m.m.); grafisk formgiver (rekl.); reklamesjef (arb.liv)",
+"ikt": false
+},
+"artist in residence": {
+"bm": "gjestekunstner",
+"ikt": false
+},
+"assist": {
+"bm": "målgivende pasning (fotball)",
+"ikt": false
+},
+"att: (av eng. «attention»)": {
+"bm": "ved, v/ (ev. skriver en bare navnet på ny linje)",
+"ikt": false
+},
+"attach": {
+"bm": "legge ved, sende med",
+"ikt": false
+},
+"attachment": {
+"bm": "vedlegg",
+"ikt": false
+},
+"audition": {
+"bm": "prøvespill, rolleprøve, opptaksprøve",
+"ikt": false
+},
+"back-office": {
+"bm": "kontortjener(program) (IKT); kontorstøtte (adm.); jf. front-office",
+"ikt": true
+},
+"backbone": {
+"bm": "stamnett (IKT)",
+"ikt": true
+},
+"backlist": {
+"bm": "portefølje",
+"ikt": false
+},
+"backlog": {
+"bm": "restanse, etterslep, ordrebeholdning, oppgaveliste, gjøremål",
+"ikt": false
+},
+"backpacker": {
+"bm": "ryggsekkturist",
+"ikt": false
+},
+"backstage": {
+"bm": "bak scenen, bakscenes",
+"ikt": false
+},
+"backtracking": {
+"bm": "tilbakesporing (IKT)",
+"ikt": true
+},
+"bake-off": {
+"bm": "ferdighevet, halvstekt (bakverk som er klargjort for heving og steking); ferdigstekt; bakekonkurranse (tv-program)",
+"ikt": false
+},
+"balanced scorecard (bsc)": {
+"bm": "balansert målstyring (BMS)",
+"ikt": false
+},
+"barbecue": {
+"bm": "(hage)grill; grillmat; grillfest",
+"ikt": false
+},
+"base camp": {
+"bm": "baseleir",
+"ikt": false
+},
+"beacon": {
+"bm": "mobilfyr",
+"ikt": false
+},
+"beacon technology": {
+"bm": "mobilfyrteknologi, nettvardeteknologi",
+"ikt": false
+},
+"bear market": {
+"bm": "bjørnemarked",
+"ikt": false
+},
+"benchmark": {
+"bm": "referansenivå, -norm, -verdi, styringsmål, sammenligningsgrunnlag (allment/nær.liv); fastmerke (landmåling)",
+"ikt": false
+},
+"benchmark test": {
+"bm": "yteprøve (IKT)",
+"ikt": true
+},
+"benchmarking": {
+"bm": "referansemåling, referansenormering, styringsnormering",
+"ikt": false
+},
+"best practice": {
+"bm": "mønsterpraksis, bestepraksis, beste praksis",
+"ikt": false
+},
+"bias": {
+"bm": "skjevhet, helling (i en viss retning), slagside",
+"ikt": false
+},
+"big data": {
+"bm": "stordata",
+"ikt": false
+},
+"binge watching": {
+"bm": "seriemaraton, seriefråtsing, tv-fråtsing",
+"ikt": false
+},
+"blackout": {
+"bm": "jernteppe, minnesvinn (allment); midlertidig bevissthetstap (med.); stort strømbrudd (tekn.)",
+"ikt": false
+},
+"blame game": {
+"bm": "skyldspill, syndebukkspill",
+"ikt": false
+},
+"board(s) (reklame)": {
+"bm": "(reklame)tavle, reklame(skilt)",
+"ikt": false
+},
+"bodybuilder": {
+"bm": "kroppsbygger",
+"ikt": false
+},
+"bodybuilding": {
+"bm": "kroppsbygging",
+"ikt": false
+},
+"bodyguard": {
+"bm": "livvakt",
+"ikt": false
+},
+"booke (inn)": {
+"bm": "bestille, tinge; reservere; skrive seg inn",
+"ikt": false
+},
+"booking": {
+"bm": "bestilling, tinging; reservasjon",
+"ikt": false
+},
+"bookmark": {
+"bm": "bokmerke, favoritt",
+"ikt": false
+},
+"booster": {
+"bm": "forsterker, effektforsterker, sluttforsterker",
+"ikt": false
+},
+"brain drain": {
+"bm": "hjerneflukt",
+"ikt": false
+},
+"brain rot": {
+"bm": "hjerneråte",
+"ikt": false
+},
+"brainstorming": {
+"bm": "idédugnad, idémyldring",
+"ikt": false
+},
+"branding": {
+"bm": "merkevarebygging (nær.liv); brennemerking (tatoveringsteknikk)",
+"ikt": false
+},
+"breakdown": {
+"bm": "sammenbrudd, havari, driftsfeil, oppdeling, spesifikasjon",
+"ikt": false
+},
+"breaking news": {
+"bm": "siste nytt, nyhetsvarsel, akkurat nå, nå, siste",
+"ikt": false
+},
+"browse": {
+"bm": "bla, bla igjennom, lese",
+"ikt": false
+},
+"browser / web browser": {
+"bm": "nettleser",
+"ikt": false
+},
+"bucket list": {
+"bm": "kisteliste",
+"ikt": false
+},
+"bull market": {
+"bm": "oksemarked",
+"ikt": false
+},
+"business case": {
+"bm": "prosjektbegrunnelse, virksomhetsscenario, forretningsgrunnlag, konseptgrunnlag",
+"ikt": false
+},
+"business-to-business (b2b)": {
+"bm": "handel mellom næringsdrivende, handel mellom bedrifter, bedrift-til-bedrift",
+"ikt": false
+},
+"business-to-consumer (b2c)": {
+"bm": "detaljhandel",
+"ikt": false
+},
+"business-to-government (b2g)": {
+"bm": "salg til det offentlige (= business-to-administration (B2A))",
+"ikt": false
+},
+"business-to-government (b2g)/ business-to-administration (b2a)": {
+"bm": "handel med offentlig sektor",
+"ikt": false
+},
+"button": {
+"bm": "(jakke)merke (allment); knapp (IKT)",
+"ikt": true
+},
+"by-line (byline)": {
+"bm": "signatur",
+"ikt": false
+},
+"byline picture": {
+"bm": "signaturbilde",
+"ikt": false
+},
+"cageball": {
+"bm": "burball, burfotball",
+"ikt": false
+},
+"calling": {
+"bm": "dørtelefon (på hus)",
+"ikt": false
+},
+"canyon": {
+"bm": "gjel, kløft, juv",
+"ikt": false
+},
+"canyoning": {
+"bm": "juving, juvvandring",
+"ikt": false
+},
+"cap": {
+"bm": "skyggelue, kaps",
+"ikt": false
+},
+"carjacking": {
+"bm": "bilkapring",
+"ikt": false
+},
+"carport": {
+"bm": "åpen garasje, bilbås",
+"ikt": false
+},
+"case": {
+"bm": "(jf. case study:) kasus, tilfelle, sak, emne, eksempeltilfelle (-person osv.), døme(tilfelle), typeeksempel, typedøme; undersøkelsesobjekt, granskingsemne",
+"ikt": false
+},
+"case study": {
+"bm": "kasusstudie, tilfellestudie, eksempelstudie, kasusundersøkelse, tilfelleundersøkelse, eksempelundersøkelse",
+"ikt": false
+},
+"cash management": {
+"bm": "likviditetsstyring",
+"ikt": false
+},
+"catering": {
+"bm": "matlevering; selskapsmat",
+"ikt": false
+},
+"catwalk": {
+"bm": "motemolo",
+"ikt": false
+},
+"chat": {
+"bm": "nettprat",
+"ikt": false
+},
+"chatbot": {
+"bm": "samtalerobot, praterobot",
+"ikt": false
+},
+"chatte": {
+"bm": "prate på nettet, nettprate, (humor.:) tjatte, tjatre",
+"ikt": false
+},
+"child grooming": {
+"bm": "barnelokking",
+"ikt": false
+},
+"chips": {
+"bm": "potetgull, potetløv; (mer allment:) flak, spon",
+"ikt": false
+},
+"chunk": {
+"bm": "klump, bit",
+"ikt": false
+},
+"citizen science": {
+"bm": "folkeforsking, grasrotforsking",
+"ikt": false
+},
+"clickbait": {
+"bm": "klikkagn, klikkfang",
+"ikt": false
+},
+"clou (frå fransk)": {
+"bm": "høydepunkt, glansnummer",
+"ikt": false
+},
+"cloud computing": {
+"bm": "nettsky (IKT)",
+"ikt": true
+},
+"clue": {
+"bm": "nøkkel, kjerne, poeng",
+"ikt": false
+},
+"clutch": {
+"bm": "koplingspedal, kløtsj",
+"ikt": false
+},
+"co-branded": {
+"bm": "samprodukt",
+"ikt": false
+},
+"co-branding": {
+"bm": "merkevaresamarbeid, merkesamarbeid",
+"ikt": false
+},
+"coach": {
+"bm": "trener, veileder, leder, rådgiver",
+"ikt": false
+},
+"coache": {
+"bm": "trene, veilede",
+"ikt": false
+},
+"cole slaw": {
+"bm": "kålsalat",
+"ikt": false
+},
+"comeback": {
+"bm": "tilbakekomst",
+"ikt": false
+},
+"common sense": {
+"bm": "sunn fornuft, folkevett",
+"ikt": false
+},
+"community": {
+"bm": "lokalsamfunn, nettgruppe, nettsamfunn",
+"ikt": false
+},
+"community-ansvarleg": {
+"bm": "nettvert, redaktør, nettstammeansvarlig, nettgruppe-, nettsamfunn- (på Internett)",
+"ikt": false
+},
+"competitive edge": {
+"bm": "konkurransefordel, konkurranseforsprang",
+"ikt": false
+},
+"compliance": {
+"bm": "(regel)etterlevelse",
+"ikt": false
+},
+"compliance auditing": {
+"bm": "etterlevelsesrevisjon, samsvarsrevisjon",
+"ikt": false
+},
+"connector": {
+"bm": "port, utgang, kontakt, koplingspunkt (maskinvare); portner, bindeledd (programvare)",
+"ikt": false
+},
+"content management": {
+"bm": "innholdsstyring",
+"ikt": false
+},
+"content marketing": {
+"bm": "innholdsmarkedsføring",
+"ikt": false
+},
+"controller": {
+"bm": "regnskapsleder, økonomioppfølger, kontroller",
+"ikt": false
+},
+"cookie": {
+"bm": "informasjonskapsel, infokapsel, kjeks (IKT)",
+"ikt": true
+},
+"coolcation": {
+"bm": "kjøleferie",
+"ikt": false
+},
+"copyright": {
+"bm": "opphavsrett",
+"ikt": false
+},
+"corner": {
+"bm": "hjørnespark, hjørnekast (idr.)",
+"ikt": false
+},
+"corporate governance": {
+"bm": "eierstyring og selskapsledelse",
+"ikt": false
+},
+"corporate social responsibility (csr)": {
+"bm": "bedriftens samfunnsansvar",
+"ikt": false
+},
+"cottage cheese": {
+"bm": "hytteost",
+"ikt": false
+},
+"cover charge": {
+"bm": "inngangspenger, kuvertavgift, entré",
+"ikt": false
+},
+"crabsticks": {
+"bm": "krabbepinner",
+"ikt": false
+},
+"cracker": {
+"bm": "datapirat",
+"ikt": false
+},
+"crew": {
+"bm": "stab, arbeidslag, gruppe, besetning, mannskap",
+"ikt": false
+},
+"cross media publishing": {
+"bm": "tverrpublisering, tverrmedial publisering",
+"ikt": false
+},
+"crowd funding": {
+"bm": "kronerulling (på nett), pengeinnsamling, folkefinansiering",
+"ikt": false
+},
+"crowdsourcing": {
+"bm": "(nett)dugnad",
+"ikt": false
+},
+"cruise control": {
+"bm": "fartsholder",
+"ikt": false
+},
+"cyber-": {
+"bm": "kyber- (brukt om datamaskiner og Internett-universet)",
+"ikt": false
+},
+"cyberstalking": {
+"bm": "nettforfølgelse, nett-elting, nettsjikane, netterror",
+"ikt": false
+},
+"data mart": {
+"bm": "datatorg, datamarked",
+"ikt": false
+},
+"data warehouse": {
+"bm": "datavarehus",
+"ikt": false
+},
+"deadline": {
+"bm": "leveringsfrist, tidsfrist, frist",
+"ikt": false
+},
+"dedicated": {
+"bm": "engasjert, ihuga, helhjertet (allment); dedisert (litt.); dedikert, (særskilt) tilordnet og tilpasset (IKT), laget for",
+"ikt": true
+},
+"deepfake": {
+"bm": "dypforfalskning, dypfalsk (jf. dokumentfalsk, pengefalsk); (eksempel med adjektiv og partisipp:) dypfalske bilder, dypforfalskede bilder",
+"ikt": false
+},
+"default": {
+"bm": "standard(verdi), standardinnstilling (grunn-, forhånds-, normal-, leverandør-, produsent-)",
+"ikt": false
+},
+"degrowth": {
+"bm": "nedvekst",
+"ikt": false
+},
+"design": {
+"bm": "(med vekt på estetikk og funksjon, som i moderne design:) formgjeving, (estetisk/kunstnerisk) utforming; (i tekniske fag også:) konstruksjon",
+"ikt": false
+},
+"designer": {
+"bm": "formgiver",
+"ikt": false
+},
+"desktop publishing (dtp)": {
+"bm": "skrivebordssetting",
+"ikt": false
+},
+"direct mail": {
+"bm": "direktereklame",
+"ikt": false
+},
+"disc-jockey (dj)": {
+"bm": "plateprater, platesnurrer, platekusk, platerytter, diskjockey",
+"ikt": false
+},
+"disclaimer": {
+"bm": "ansvarsfraskrivelse, forbehold",
+"ikt": false
+},
+"display": {
+"bm": "skjerm, tegnrute, (tekst)vindu (f.eks. på telefonen)",
+"ikt": false
+},
+"disruptive technology": {
+"bm": "brytningsteknologi",
+"ikt": false
+},
+"docu-soap": {
+"bm": "dokumentarsåpe, dokusåpe",
+"ikt": false
+},
+"dot (uttalt «dått» etter eng.)": {
+"bm": "punktum (i Internett- og e-postadresser)",
+"ikt": false
+},
+"dotcom-selskap": {
+"bm": "nettselskap",
+"ikt": false
+},
+"double backslash (\\\\)": {
+"bm": "dobbelt omvendt skråstrek, jf. backslash",
+"ikt": false
+},
+"double slash (//)": {
+"bm": "dobbel skråstrek, jf. slash",
+"ikt": false
+},
+"doughnut": {
+"bm": "(amerikansk) smultring",
+"ikt": false
+},
+"downlight": {
+"bm": "(innfelt) nedlys",
+"ikt": false
+},
+"drag and drop": {
+"bm": "dra og slipp",
+"ikt": false
+},
+"drawback": {
+"bm": "ulempe, bakdel, mangel",
+"ikt": false
+},
+"driver": {
+"bm": "driver (norsk uttale), styreprogram",
+"ikt": false
+},
+"dummy": {
+"bm": "modell, prototyp, falsk, uekte, skinn-",
+"ikt": false
+},
+"e(-)": {
+"bm": "e- (= elektronisk) (IKT)",
+"ikt": true
+},
+"e-book reader, e-book device": {
+"bm": "lesebrett",
+"ikt": false
+},
+"e-business": {
+"bm": "e-forretninger, e-forretningsdrift; e-forretning (om det enkelte firmaet)",
+"ikt": false
+},
+"e-commerce": {
+"bm": "e-handel, netthandel",
+"ikt": false
+},
+"e-reader": {
+"bm": "lesebrett",
+"ikt": false
+},
+"e-tailer": {
+"bm": "e-taljist, nettkjøpmann",
+"ikt": false
+},
+"economies of agglomeration": {
+"bm": "samlokaliseringsfordeler",
+"ikt": false
+},
+"editor": {
+"bm": "redigeringsprogram (IKT)",
+"ikt": true
+},
+"embed": {
+"bm": "byggje inn, sette, felle",
+"ikt": false
+},
+"employer branding": {
+"bm": "arbeidsgiverprofilering",
+"ikt": false
+},
+"empower": {
+"bm": "myndiggjøre, styrke, gi styrke, sette i stand",
+"ikt": false
+},
+"empowerment": {
+"bm": "myndiggjøring, styrking (f.eks. pasientstyrking)",
+"ikt": false
+},
+"enter(tast)": {
+"bm": "linjeskift(tast), retur(tast)",
+"ikt": false
+},
+"entertainer": {
+"bm": "underholder, underholdningsartist, enterteiner",
+"ikt": false
+},
+"establishment, the": {
+"bm": "det bestående (samfunnet), etablissementet",
+"ikt": false
+},
+"facility management": {
+"bm": "næringsforvaltning, eiendomsforvaltning, bygningsforvaltning",
+"ikt": false
+},
+"faction": {
+"bm": "faksjon (fakta + fiksjon)",
+"ikt": false
+},
+"factoring": {
+"bm": "faktoring, fakturakreditt",
+"ikt": false
+},
+"fair": {
+"bm": "rimelig, rettferdig, real, ærlig",
+"ikt": false
+},
+"fair play": {
+"bm": "ærlig spill, rettferdig behandling",
+"ikt": false
+},
+"fan": {
+"bm": "tilhenger, beundrer",
+"ikt": false
+},
+"fanklubb": {
+"bm": "beundrerklubb",
+"ikt": false
+},
+"fatbike": {
+"bm": "tjukksykkel",
+"ikt": false
+},
+"feature": {
+"bm": "preg-, bakgrunns-, dokumentar-, interesse-, tema- (i ymse sammensetninger, f.eks. med -artikkel , -journalistikk)",
+"ikt": false
+},
+"feed": {
+"bm": "strøm (i sosiale medier)",
+"ikt": false
+},
+"feedback": {
+"bm": "tilbakemelding, respons, reaksjon, tilbakekopling, svar",
+"ikt": false
+},
+"fight": {
+"bm": "(hard eller intens) kamp, hardt oppgjør, fait",
+"ikt": false
+},
+"fighte": {
+"bm": "slåss, kjempe, konkurrere, faite",
+"ikt": false
+},
+"fighter": {
+"bm": "kjemper, faiter",
+"ikt": false
+},
+"fighting spirit": {
+"bm": "kampånd, kampglød, gå-på-humør",
+"ikt": false
+},
+"file server": {
+"bm": "filtjener",
+"ikt": false
+},
+"finish": {
+"bm": "sluttspurt; finpuss; finisj",
+"ikt": false
+},
+"fintech": {
+"bm": "finansteknologi",
+"ikt": false
+},
+"flight": {
+"bm": "(fly)avgang, (fly)rute, flygning, flytur",
+"ikt": false
+},
+"flight recorder": {
+"bm": "ferd(s)skriver",
+"ikt": false
+},
+"flip-over": {
+"bm": "arktavle, papirtavle, stativblokk, flippover",
+"ikt": false
+},
+"flop": {
+"bm": "fiasko, flopp",
+"ikt": false
+},
+"flow": {
+"bm": "strøm; (psyk.:) flyt",
+"ikt": false
+},
+"flow chart": {
+"bm": "flytskjema, flytdiagram",
+"ikt": false
+},
+"food processor": {
+"bm": "kjøkkenmaskin, matmølle, matprosessor, matkvern",
+"ikt": false
+},
+"food truck": {
+"bm": "matvogn, matbil",
+"ikt": false
+},
+"franchise": {
+"bm": "forhandlerrett, agentur",
+"ikt": false
+},
+"franchising": {
+"bm": "forhandlerrettssamarbeid, forhandleravtale",
+"ikt": false
+},
+"freelance": {
+"bm": "frilans (adj.); frilanser (subst.)",
+"ikt": false
+},
+"frequently asked questions (faq)": {
+"bm": "ofte stilte spørsmål (OSS) / spørsmål og svar",
+"ikt": false
+},
+"frisbee": {
+"bm": "disk, skjenebrett, sendeplate",
+"ikt": false
+},
+"frozen shoulder": {
+"bm": "frossen skulder (med.)",
+"ikt": false
+},
+"fun fact": {
+"bm": "morofakta",
+"ikt": false
+},
+"fund raising": {
+"bm": "pengeinnsamling, innsamlingsaksjon",
+"ikt": false
+},
+"fuzzy logic": {
+"bm": "ullen logikk, flytende logikk, lodden logikk, linn logikk",
+"ikt": false
+},
+"gadget": {
+"bm": "dings",
+"ikt": false
+},
+"gate": {
+"bm": "utgang (på flyplass)",
+"ikt": false
+},
+"geek": {
+"bm": "fagidiot; særling; dust",
+"ikt": false
+},
+"general data protection regulation (gdpr)": {
+"bm": "personvernforordningen (PVF)",
+"ikt": false
+},
+"ghost writer": {
+"bm": "skuggeforfattar",
+"ikt": false
+},
+"global positioning system (gps)": {
+"bm": "globalt posisjonsystem (GPS)",
+"ikt": false
+},
+"golden goal": {
+"bm": "førstemålsseier, «første målet vinner»",
+"ikt": false
+},
+"goodwill": {
+"bm": "velvilje, godvilje",
+"ikt": false
+},
+"governance": {
+"bm": "styring (og ettersyn); delaktighetsstyring; styresett",
+"ikt": false
+},
+"gründer": {
+"bm": "grunnlegger (nøytralt); jobber (negativt); jobbskaper (positivt)",
+"ikt": false
+},
+"guide": {
+"bm": "omviser, turleder, reiseleder, gaid",
+"ikt": false
+},
+"guts": {
+"bm": "(ha) mot, pågangsmot, vågemot, karakter(styrke), tæl, nerk; (være) modig, djerv, uredd, ikke skvetten",
+"ikt": false
+},
+"hacker": {
+"bm": "datasnok",
+"ikt": false
+},
+"handout": {
+"bm": "støtteark",
+"ikt": false
+},
+"handsfree": {
+"bm": "håndfri (mobiltelefon)",
+"ikt": false
+},
+"hanggliding": {
+"bm": "hengeflyging, hengegliding",
+"ikt": false
+},
+"hangover": {
+"bm": "fyllesjuke, tømmermenn, bakrus",
+"ikt": false
+},
+"hard disk": {
+"bm": "platelager, harddisk",
+"ikt": false
+},
+"hardware": {
+"bm": "maskinvare",
+"ikt": false
+},
+"hashtag": {
+"bm": "emneknagg",
+"ikt": false
+},
+"heade": {
+"bm": "nikke, skalle, stange, hedde",
+"ikt": false
+},
+"header": {
+"bm": "topptekst, jf. footer (IKT)",
+"ikt": true
+},
+"headhunte": {
+"bm": "håndplukke, drive hodejakt",
+"ikt": false
+},
+"headhunting": {
+"bm": "håndplukking, hodejakt, utvelging",
+"ikt": false
+},
+"heading": {
+"bm": "overskrift, tittel (media); nikking, hedding (idr.)",
+"ikt": false
+},
+"heavy rock": {
+"bm": "tungrock",
+"ikt": false
+},
+"hi-tech": {
+"bm": "høyteknologisk",
+"ikt": false
+},
+"hibernation mode": {
+"bm": "dvalemodus (IKT)",
+"ikt": true
+},
+"highlight": {
+"bm": "høydepunkt",
+"ikt": false
+},
+"holding company": {
+"bm": "eierselskap, holdingselskap",
+"ikt": false
+},
+"horrorfilm": {
+"bm": "grøsser, skrekkfilm",
+"ikt": false
+},
+"host (med eng. uttale)": {
+"bm": "(web)hotell, vert, vertstjeneste (IKT)",
+"ikt": true
+},
+"hosted (med eng. uttale)": {
+"bm": "utleid",
+"ikt": false
+},
+"hosting (med eng. uttale)": {
+"bm": "netthotell, utleie",
+"ikt": false
+},
+"hostmaster": {
+"bm": "navnemester, navneforvalter (for særskilte Internett-tjenester)",
+"ikt": false
+},
+"hotlist": {
+"bm": "favorittliste, yndlingsbokmerker (IKT)",
+"ikt": true
+},
+"house": {
+"bm": "huse (andres operative maskinvare i egne lokaler mot betaling), jf. hoste",
+"ikt": false
+},
+"housed": {
+"bm": "huset",
+"ikt": false
+},
+"housing": {
+"bm": "husing",
+"ikt": false
+},
+"hub": {
+"bm": "(egentlig:) nav; senter, sentral, knutepunkt; samlingspunkt, samlingssted, møteplass",
+"ikt": false
+},
+"human resource (hr)": {
+"bm": "personalressurs",
+"ikt": false
+},
+"human resource management (hrm)": {
+"bm": "ledelse av personalressurser, ledelse av menneskelige ressurser (LMR)",
+"ikt": false
+},
+"human resource manager": {
+"bm": "personalsjef",
+"ikt": false
+},
+"image": {
+"bm": "uttrykk, (personlig) stil, profil, omdømme, ry",
+"ikt": false
+},
+"impact": {
+"bm": "samfunnseffekt, samfunnsvirkning; samfunnsbidrag; (av og til:) ringvirkninger",
+"ikt": false
+},
+"implementere": {
+"bm": "iverksette, sette ut i livet, gjennomføre",
+"ikt": false
+},
+"in-house": {
+"bm": "intern-, firma- (i sammensetninger), selv, på huset",
+"ikt": false
+},
+"india pale ale": {
+"bm": "indiaøl",
+"ikt": false
+},
+"influencer": {
+"bm": "påvirker",
+"ikt": false
+},
+"infotainment": {
+"bm": "nyhetsunderholdning, tabloid-",
+"ikt": false
+},
+"inline skates": {
+"bm": "(«linjeskøyter», dvs. rulleskøyter med hjulene på rekke:) rulleskøyter",
+"ikt": false
+},
+"inside trading": {
+"bm": "innsidehandel",
+"ikt": false
+},
+"insider": {
+"bm": "innsider",
+"ikt": false
+},
+"instant coffee": {
+"bm": "pulverkaffe",
+"ikt": false
+},
+"instant message": {
+"bm": "direktemelding, hurtigmelding, snøggmelding",
+"ikt": false
+},
+"instant messaging (im)": {
+"bm": "direktemeldingstjeneste, hurtigmeldingstjeneste",
+"ikt": false
+},
+"interface": {
+"bm": "grensesnitt",
+"ikt": false
+},
+"intern": {
+"bm": "(ofte:) praktikant",
+"ikt": false
+},
+"internet service provider (isp)": {
+"bm": "internettilbyder",
+"ikt": false
+},
+"internship": {
+"bm": "(ofte:) praktikantstilling/ praktikantopphald",
+"ikt": false
+},
+"jetlag": {
+"bm": "jet(t)sjuke, døgnvillhet",
+"ikt": false
+},
+"jingle": {
+"bm": "lydvignett, lydlogo",
+"ikt": false
+},
+"joint venture": {
+"bm": "samforetak, fellesforetak, samarbeidsprosjekt",
+"ikt": false
+},
+"joystick": {
+"bm": "styrespak, kontrollspak",
+"ikt": false
+},
+"junk food": {
+"bm": "søppelmat, usunn mat, gatekjøkkenmat, jf. fast food",
+"ikt": false
+},
+"just-in-time-prinsippet": {
+"bm": "i-rett(e)-tid-prinsippet, der-og-da-prinsippet",
+"ikt": false
+},
+"keeper": {
+"bm": "målvakt",
+"ikt": false
+},
+"keyboard": {
+"bm": "tangentbrett (mus.); tastatur (IKT)",
+"ikt": true
+},
+"kick-off": {
+"bm": "avspark (idr.); oppstart, start (allment)",
+"ikt": false
+},
+"killer application («killer app»)": {
+"bm": "tetprogram, vinnerprogram (IKT)",
+"ikt": true
+},
+"knowhow": {
+"bm": "fagkunnskap, faginnsikt, ekspertise",
+"ikt": false
+},
+"knowledge management": {
+"bm": "kunnskapsledelse, kompetanseledelse",
+"ikt": false
+},
+"laptop": {
+"bm": "bærbar (datamaskin, pc) (IKT)",
+"ikt": true
+},
+"layout": {
+"bm": "grafisk utforming, oppsett, bladbunad, jf. design",
+"ikt": false
+},
+"leading zero": {
+"bm": "ledende null, foranstilt null",
+"ikt": false
+},
+"leasing": {
+"bm": "leiefinansiering",
+"ikt": false
+},
+"leisure wear": {
+"bm": "fritidsklær",
+"ikt": false
+},
+"lighter": {
+"bm": "(sigarett-)tenner",
+"ikt": false
+},
+"link": {
+"bm": "lenke, peker, kopling (IKT)",
+"ikt": true
+},
+"lipgloss": {
+"bm": "leppeglans",
+"ikt": false
+},
+"literacy": {
+"bm": "skriftkultur, skriftkyndighet, tekstkompetanse, litterasitet",
+"ikt": false
+},
+"literature review": {
+"bm": "litteraturgjennomgang",
+"ikt": false
+},
+"live": {
+"bm": "direktesendt, direkte",
+"ikt": false
+},
+"loin": {
+"bm": "(om fisk:) rygg (f.eks. torskerygg), ryggstykke, ryggfilet (uten halestykket)",
+"ikt": false
+},
+"longread": {
+"bm": "(selve lesingen:) langlesing; (lesestoffet:) langlesning; langartikkel, langsak, langtekst",
+"ikt": false
+},
+"m-commerce (mobile commerce)": {
+"bm": "m-handel, mobilhandel",
+"ikt": false
+},
+"maile": {
+"bm": "sende e-post, e-poste",
+"ikt": false
+},
+"mailing list": {
+"bm": "e-postliste",
+"ikt": false
+},
+"mainstream-": {
+"bm": "hovedstrøms-, midtstims-, midtstrøms-",
+"ikt": false
+},
+"makerspace": {
+"bm": "folkeverksted",
+"ikt": false
+},
+"makeup": {
+"bm": "sminke",
+"ikt": false
+},
+"management": {
+"bm": "ledelse (bedrifts-), styring",
+"ikt": false
+},
+"management consultant": {
+"bm": "bedriftsrådgiver, strategirådgiver",
+"ikt": false
+},
+"manager": {
+"bm": "leder, sjef, forretningsfører, impresario, arrangør",
+"ikt": false
+},
+"manual": {
+"bm": "håndbok, bruksanvisning",
+"ikt": false
+},
+"marketing": {
+"bm": "markedsføring",
+"ikt": false
+},
+"mashup": {
+"bm": "nettfletting (IKT)",
+"ikt": true
+},
+"match": {
+"bm": "kamp (idr.); jevnbyrdig motstander, make; (full) klaff",
+"ikt": false
+},
+"matche": {
+"bm": "passe sammen med, stå til; komme opp mot, måle seg med",
+"ikt": false
+},
+"memory card": {
+"bm": "minnekort",
+"ikt": false
+},
+"memory stick": {
+"bm": "minnepinne",
+"ikt": false
+},
+"merch": {
+"bm": "reklameartikler; strøartikler; effekter; også med tillegg, f.eks.: bandeffekter, artisteffekter",
+"ikt": false
+},
+"metallic": {
+"bm": "(med) metallglans",
+"ikt": false
+},
+"mindfulness": {
+"bm": "oppmerksomt nærvær, ans",
+"ikt": false
+},
+"mnemonic": {
+"bm": "huskesymbol, huskeregel",
+"ikt": false
+},
+"mnemonics": {
+"bm": "huskekunst, husketeknikk",
+"ikt": false
+},
+"moderator": {
+"bm": "debattleiar, ordstyrar",
+"ikt": false
+},
+"mountain biking": {
+"bm": "terrengsykling, jf. offroad-sykkel",
+"ikt": false
+},
+"multi touch-screen": {
+"bm": "flertrykksskjerm (IKT)",
+"ikt": true
+},
+"multiple choice (question)": {
+"bm": "flervalgsoppgave",
+"ikt": false
+},
+"multitasking": {
+"bm": "fleroppgavekjøring (IKT)",
+"ikt": true
+},
+"musical": {
+"bm": "musikkspill, musikal",
+"ikt": false
+},
+"must": {
+"bm": "nødvendighet",
+"ikt": false
+},
+"mute": {
+"bm": "demper",
+"ikt": false
+},
+"network governance": {
+"bm": "nettverksstyring",
+"ikt": false
+},
+"newsfeed": {
+"bm": "nyhetsvarsling, -mating, -strøm",
+"ikt": false
+},
+"newsgroup": {
+"bm": "temagruppe, nyhetsgruppe, diskusjonsgruppe (IKT)",
+"ikt": true
+},
+"no-platform": {
+"bm": "scenenekt",
+"ikt": false
+},
+"notebook": {
+"bm": "bærbar (datamaskin) (IKT)",
+"ikt": true
+},
+"off-piste": {
+"bm": "løssnøkjøring, frikjøring",
+"ikt": false
+},
+"on-hook dialing": {
+"bm": "rørløs oppringing",
+"ikt": false
+},
+"onboarding": {
+"bm": "introduksjonsprogram (for nyansatte), nyansattprogram, påmønstring, startpakke",
+"ikt": false
+},
+"open access": {
+"bm": "åpen tilgang",
+"ikt": false
+},
+"option": {
+"bm": "valg, alternativ, mulighet (allment); opsjon (økon./pol.); funksjonsvalg (IKT)",
+"ikt": true
+},
+"out-of-office message": {
+"bm": "fraværsmelding",
+"ikt": false
+},
+"outlet": {
+"bm": "fabrikkutsalg, merkevareutsalg",
+"ikt": false
+},
+"outsider": {
+"bm": "utsider",
+"ikt": false
+},
+"outsourcing": {
+"bm": "utkontraktering, tjenesteutsetting",
+"ikt": false
+},
+"overhead": {
+"bm": "skriftprosjektør, lysarkviser (tekn.); lysark, transparent (tekn.); administrasjonskostnader, felleskostnader (økon.)",
+"ikt": false
+},
+"overheadprojektor": {
+"bm": "skriftprosjektør, lysarkviser",
+"ikt": false
+},
+"pager": {
+"bm": "personsøker",
+"ikt": false
+},
+"paper": {
+"bm": "forskningsartikkel, vitenskapelig innlegg",
+"ikt": false
+},
+"paramedic": {
+"bm": "paramedisiner (person)",
+"ikt": false
+},
+"paring": {
+"bm": "(mobil) parkopling, paring",
+"ikt": false
+},
+"patch": {
+"bm": "reparasjonsfil, programfiks, feilfiks (IKT)",
+"ikt": true
+},
+"patient (care) pathway": {
+"bm": "pasientløype",
+"ikt": false
+},
+"peer review": {
+"bm": "fagfellevurdering, kollegavurdering",
+"ikt": false
+},
+"peer-to-peer (p2p) network": {
+"bm": "likenett, jevnbyrdsnett",
+"ikt": false
+},
+"peptalk": {
+"bm": "peppreik, pepprat, kveikpreik, piffprat",
+"ikt": false
+},
+"performance-kunst": {
+"bm": "framføringskunst",
+"ikt": false
+},
+"phishing": {
+"bm": "nettfisking",
+"ikt": false
+},
+"pink": {
+"bm": "rosa, lyserød",
+"ikt": false
+},
+"pitch": {
+"bm": "innsalg",
+"ikt": false
+},
+"playdate": {
+"bm": "leketreff",
+"ikt": false
+},
+"plug-in": {
+"bm": "programtillegg",
+"ikt": false
+},
+"podcast": {
+"bm": "podkast, poddkast",
+"ikt": false
+},
+"pole position": {
+"bm": "beste startspor",
+"ikt": false
+},
+"policy": {
+"bm": "politikk, taktikk, retningslinjer",
+"ikt": false
+},
+"polish": {
+"bm": "poler(ings)middel, pussemiddel, polisj",
+"ikt": false
+},
+"pop-up menu": {
+"bm": "oppsprettsmeny, sprettoppmeny, hurtigmeny, snøggmeny",
+"ikt": false
+},
+"poster": {
+"bm": "plakat",
+"ikt": false
+},
+"preset": {
+"bm": "forhåndssette, forhåndsinnstille",
+"ikt": false
+},
+"prime time": {
+"bm": "beste sendetid",
+"ikt": false
+},
+"printe (ut)": {
+"bm": "skrive ut",
+"ikt": false
+},
+"printer": {
+"bm": "skriver",
+"ikt": false
+},
+"process flow": {
+"bm": "prosessflyt",
+"ikt": false
+},
+"producer": {
+"bm": "produsent, produksjonsleder, produksjonsansvarlig",
+"ikt": false
+},
+"promotion": {
+"bm": "salgsframstøt; (fram)hjelp, fremming, promotering",
+"ikt": false
+},
+"prompt": {
+"bm": "instruks",
+"ikt": false
+},
+"proof of concept (poc)": {
+"bm": "konseptbevis",
+"ikt": false
+},
+"proxy server": {
+"bm": "mellom(ledds)tjener",
+"ikt": false
+},
+"public service (broadcasting)": {
+"bm": "allmennkringkasting",
+"ikt": false
+},
+"pulled pork": {
+"bm": "plukksvin",
+"ikt": false
+},
+"push-up": {
+"bm": "armheving",
+"ikt": false
+},
+"quilte": {
+"bm": "sy (vattert) lappeteppe, jf. patchwork",
+"ikt": false
+},
+"rack": {
+"bm": "reol (mus., IKT, allment)",
+"ikt": false
+},
+"rail": {
+"bm": "takreling, takholder (tekn.); reling (allment)",
+"ikt": false
+},
+"ransomware": {
+"bm": "løsepengevirus, utpressingsvirus, gisselskadevare",
+"ikt": false
+},
+"raw food": {
+"bm": "råmat",
+"ikt": false
+},
+"reality-tv": {
+"bm": "virkelighets-TV, dokusåpe",
+"ikt": false
+},
+"recovery": {
+"bm": "(helse) tilfriskning",
+"ikt": false
+},
+"referee": {
+"bm": "fagkonsulent (i tidsskrift)",
+"ikt": false
+},
+"refill": {
+"bm": "påfyll",
+"ikt": false
+},
+"release": {
+"bm": "plateslipp",
+"ikt": false
+},
+"release notes": {
+"bm": "produktmerknader, versjonsmerknader (IKT)",
+"ikt": true
+},
+"release party": {
+"bm": "(plate)slippfest",
+"ikt": false
+},
+"research": {
+"bm": "(for)undersøkelse, kildearbeid",
+"ikt": false
+},
+"reset": {
+"bm": "tilbakestille, nullstille",
+"ikt": false
+},
+"retail version": {
+"bm": "forhandlerversjon, salgsversjon (IKT)",
+"ikt": true
+},
+"retweet": {
+"bm": "gjentvitre, retvitre",
+"ikt": false
+},
+"reverse engineering": {
+"bm": "omvendt utvikling, tilbakevikling, inversutvikling",
+"ikt": false
+},
+"road-movie": {
+"bm": "landeveisfilm",
+"ikt": false
+},
+"roaming": {
+"bm": "nettveksling, nett(om)streifing, nettgjesting",
+"ikt": false
+},
+"rockhopping": {
+"bm": "(i havpadling:) brot(t)leik, brot(t)padling",
+"ikt": false
+},
+"roll-on": {
+"bm": "(kule)deodorant, (uformelt:) rulledeo",
+"ikt": false
+},
+"roll-up": {
+"bm": "rullebanner, rulleplakat",
+"ikt": false
+},
+"roller blades": {
+"bm": "(eg. inline skates «linjeskøyter») rulleskøyter",
+"ikt": false
+},
+"rss feed": {
+"bm": "nyhetsvarsling, -mating",
+"ikt": false
+},
+"sample": {
+"bm": "punktprøve (tekn.); lydsnutt, videosnutt (mus., media); utvalg (samf.vit.)",
+"ikt": false
+},
+"sampling": {
+"bm": "punktprøving (tekn.); digitalisering (mus., media); direkte utdeling av vareprøver (nær.liv)",
+"ikt": false
+},
+"scanne": {
+"bm": "skanne, avlese",
+"ikt": false
+},
+"scanner": {
+"bm": "skanner, avleser",
+"ikt": false
+},
+"scoop": {
+"bm": "varp, nyhetskupp, skup",
+"ikt": false
+},
+"scrapie": {
+"bm": "skrapesyke (hos sau)",
+"ikt": false
+},
+"screen dump": {
+"bm": "skjermdump, skjermbildekopi",
+"ikt": false
+},
+"screen shot": {
+"bm": "skjermdump, skjermbildekopi",
+"ikt": false
+},
+"screening": {
+"bm": "masseundersøkelse",
+"ikt": false
+},
+"scroll bar": {
+"bm": "rullefelt, rullesjakt (IKT)",
+"ikt": true
+},
+"segway": {
+"bm": "ståhjuling",
+"ikt": false
+},
+"selfie": {
+"bm": "selvknips, sjølis, selvis, selvportrett, sjølvportrett",
+"ikt": false
+},
+"server": {
+"bm": "tjener, jf. webserver",
+"ikt": false
+},
+"shoppe": {
+"bm": "handle, gå på handletur, gå i butikker",
+"ikt": false
+},
+"shoppingsenter": {
+"bm": "kjøpesenter, butikksenter",
+"ikt": false
+},
+"short message system (sms)": {
+"bm": "kortmeldingstjeneste (for SMS-meldinger, dss. tekstmeldinger)",
+"ikt": false
+},
+"sidebar": {
+"bm": "sidestolpe, infostolpe (IKT)",
+"ikt": true
+},
+"single touch-screen": {
+"bm": "enkelttrykksskjerm (IKT)",
+"ikt": true
+},
+"site (web -)": {
+"bm": "vevsted, nettsted",
+"ikt": false
+},
+"skateboard": {
+"bm": "rullebrett",
+"ikt": false
+},
+"skippe": {
+"bm": "la være, hoppe over, sløyfe, kutte ut",
+"ikt": false
+},
+"slippery slope": {
+"bm": "(overført:) skråplan",
+"ikt": false
+},
+"slow motion": {
+"bm": "sakte film, langsom kino",
+"ikt": false
+},
+"smoothie": {
+"bm": "smudi",
+"ikt": false
+},
+"snowboard": {
+"bm": "snøbrett",
+"ikt": false
+},
+"software": {
+"bm": "programvare",
+"ikt": false
+},
+"sound": {
+"bm": "klangfarge, lydstil",
+"ikt": false
+},
+"soundtrack": {
+"bm": "lydspor",
+"ikt": false
+},
+"sous vide": {
+"bm": "vakuumlaget mat, vakuumtilberedt mat, vakuumtrukket mat, vakuumtilberedelse",
+"ikt": false
+},
+"space management": {
+"bm": "varestyring",
+"ikt": false
+},
+"space manager": {
+"bm": "vareansvarlig",
+"ikt": false
+},
+"spam": {
+"bm": "søppelpost",
+"ikt": false
+},
+"speaking notes": {
+"bm": "håndnotat, foredragsmanus, talemanus, talenotater",
+"ikt": false
+},
+"spin-off": {
+"bm": "avspinn, sidevirkning, sideeffekt",
+"ikt": false
+},
+"spoiler alert": {
+"bm": "plottblotter, røpealarm, røpevarsel",
+"ikt": false
+},
+"spotlight": {
+"bm": "punktlys, punktlampe, spotlys, rampelys",
+"ikt": false
+},
+"stakeholder": {
+"bm": "interessent",
+"ikt": false
+},
+"stalker": {
+"bm": "forfølger",
+"ikt": false
+},
+"stand-in": {
+"bm": "reserve",
+"ikt": false
+},
+"stand-up-komikar/stand-up-komiker": {
+"bm": "spontankomiker, ståoppkomiker",
+"ikt": false
+},
+"standby": {
+"bm": "klar, parat, i beredskap (allment); beredskaps- (-fartøy, -troppar o.a.) (mil.)",
+"ikt": false
+},
+"standbybillett": {
+"bm": "sjansebillett",
+"ikt": false
+},
+"standbymodus": {
+"bm": "ventemodus, hvilemodus (tekn., IKT)",
+"ikt": false
+},
+"stashe (seg opp)": {
+"bm": "stase (seg opp), pynte (seg)",
+"ikt": false
+},
+"storyboard": {
+"bm": "dreiebok",
+"ikt": false
+},
+"stout": {
+"bm": "stautøl",
+"ikt": false
+},
+"streaming": {
+"bm": "strømming (direkteavspilling av video og lyd over Internett) (IKT)",
+"ikt": true
+},
+"street credibility": {
+"bm": "gatetroverdighet",
+"ikt": false
+},
+"stretchlaken": {
+"bm": "strekklaken",
+"ikt": false
+},
+"sub-woofer": {
+"bm": "sub-bass(høyttaler)",
+"ikt": false
+},
+"sudden death": {
+"bm": "førstemålsspill",
+"ikt": false
+},
+"sunk cost": {
+"bm": "tapt kostnad, irreversibel kostnad",
+"ikt": false
+},
+"supply-båt": {
+"bm": "forsyningsbåt",
+"ikt": false
+},
+"supporter": {
+"bm": "tilhenger, støttemedlem",
+"ikt": false
+},
+"supporterklubb": {
+"bm": "støtteklubb, tilhengerklubb, jf. fanklubb",
+"ikt": false
+},
+"surround sound": {
+"bm": "kringlyd",
+"ikt": false
+},
+"swimming pool": {
+"bm": "svømmebasseng",
+"ikt": false
+},
+"system(s) engineering": {
+"bm": "systemutvikling",
+"ikt": false
+},
+"tab": {
+"bm": "arkfane, fane, flik; etikett, merkelapp; tabb",
+"ikt": false
+},
+"tablet (pc)": {
+"bm": "nettbrett",
+"ikt": false
+},
+"take-away-food": {
+"bm": "hentemat, ta-med-mat",
+"ikt": false
+},
+"talkshow": {
+"bm": "prateprogram",
+"ikt": false
+},
+"tap screen": {
+"bm": "trykkskjerm",
+"ikt": false
+},
+"tape (s.)": {
+"bm": "limbånd, lydbånd, videobånd, teip",
+"ikt": false
+},
+"tape (v.)": {
+"bm": "ta opp, teipe",
+"ikt": false
+},
+"target man": {
+"bm": "oppspillspunkt (idr.)",
+"ikt": false
+},
+"team": {
+"bm": "(arbeids)lag, (samarbeids)gruppe",
+"ikt": false
+},
+"teambuilding": {
+"bm": "lagutvikling, lagbygging",
+"ikt": false
+},
+"teamwork": {
+"bm": "lagarbeid, samarbeid",
+"ikt": false
+},
+"teaser": {
+"bm": "smakebit",
+"ikt": false
+},
+"telemarketing": {
+"bm": "telefonsalg, markedsføring (over telefon)",
+"ikt": false
+},
+"think-tank": {
+"bm": "tenkesmie, tenketank",
+"ikt": false
+},
+"throbber": {
+"bm": "puls-ikon (ikon i nettlesere som er animert under søk el. nedlasting)",
+"ikt": false
+},
+"thumbnail": {
+"bm": "miniatyrbilde, knøttbilde (IKT)",
+"ikt": true
+},
+"time": {
+"bm": "beregne, planlegge, taime",
+"ikt": false
+},
+"time manager": {
+"bm": "tidsplanlegger",
+"ikt": false
+},
+"time-out time out timeout": {
+"bm": "det å gå i tenkeboksen, pause (ped.), tidsavbrudd (IKT)",
+"ikt": true
+},
+"timeshare": {
+"bm": "tidspart, deltids(bruks)rett; parts-/andels- (f.eks. -båt, -hytte)",
+"ikt": false
+},
+"timesharing": {
+"bm": "tidsdeling, deltidsbruk; deltids(l)eie",
+"ikt": false
+},
+"to-do-liste": {
+"bm": "gjøreliste, gjøremålsliste",
+"ikt": false
+},
+"toastmaster": {
+"bm": "visevert, kjøkemester",
+"ikt": false
+},
+"tooltip": {
+"bm": "verktøyhjelp (IKT)",
+"ikt": true
+},
+"touch screen": {
+"bm": "trykkskjerm",
+"ikt": false
+},
+"touchpad": {
+"bm": "styreplate, pekeplate (IKT)",
+"ikt": true
+},
+"trainee": {
+"bm": "opplæringsansatt, opplæringskandidat, aspirant, praktikant",
+"ikt": false
+},
+"trick or treat": {
+"bm": "knask eller knep, godteri eller fanteri, snask eller snusk, grøss eller godteri",
+"ikt": false
+},
+"trigge": {
+"bm": "sette i gang, utløse",
+"ikt": false
+},
+"trigger": {
+"bm": "utløsende faktor, inspirasjonskilde",
+"ikt": false
+},
+"true crime": {
+"bm": "krim fra virkeligheten, virkelighetskrim, krimdokumentar, dokukrim",
+"ikt": false
+},
+"turnover": {
+"bm": "gjennomtrekk, utskifting, gjennomstrømming",
+"ikt": false
+},
+"tutorial": {
+"bm": "veiledning",
+"ikt": false
+},
+"tweet": {
+"bm": "(substantiv:) tvitring, tvitt, twittermelding, kvitter, kvitring",
+"ikt": false
+},
+"twitter": {
+"bm": "se tweet",
+"ikt": false
+},
+"underscore": {
+"bm": "understrek, understreking",
+"ikt": false
+},
+"understatement": {
+"bm": "underdrivelse",
+"ikt": false
+},
+"urbanist": {
+"bm": "byplanlegger",
+"ikt": false
+},
+"voice actor": {
+"bm": "stemmelegger",
+"ikt": false
+},
+"voice mail": {
+"bm": "talepost",
+"ikt": false
+},
+"voice over": {
+"bm": "fortellerstemme, kommentatorstemme",
+"ikt": false
+},
+"voice response": {
+"bm": "talesvar, innvalgssørvis, talerespons",
+"ikt": false
+},
+"voucher": {
+"bm": "studiebillett, studiesertifikat (utd.); (hotell)kupong",
+"ikt": false
+},
+"walkover": {
+"bm": "autoopprykk; gratisseier",
+"ikt": false
+},
+"weasel": {
+"bm": "beltebil",
+"ikt": false
+},
+"web designer": {
+"bm": "vevutformer, nettskredder, vevarkitekt, nettsidearkitekt",
+"ikt": false
+},
+"web pad": {
+"bm": "nettbrett",
+"ikt": false
+},
+"webinar": {
+"bm": "nettseminar",
+"ikt": false
+},
+"webmaster": {
+"bm": "nettredaktør, nettadministrator, nettmester",
+"ikt": false
+},
+"webside": {
+"bm": "nettside",
+"ikt": false
+},
+"weekend": {
+"bm": "helg, ukeslutt",
+"ikt": false
+},
+"whiplash": {
+"bm": "nakkesleng",
+"ikt": false
+},
+"whistleblower": {
+"bm": "varsler",
+"ikt": false
+},
+"whiteboard": {
+"bm": "tusjtavle",
+"ikt": false
+},
+"whiteboard-tusj": {
+"bm": "tavletusj",
+"ikt": false
+},
+"wicked problem": {
+"bm": "gjenstridig problem",
+"ikt": false
+},
+"widescreen": {
+"bm": "bredskjerm",
+"ikt": false
+},
+"windsurfing": {
+"bm": "brettseiling",
+"ikt": false
+},
+"wizard": {
+"bm": "veiviser, los (i dataprogram)",
+"ikt": false
+},
+"workflow": {
+"bm": "arbeidsflyt, arbeidsgang",
+"ikt": false
+},
+"workshop": {
+"bm": "arbeidsseminar, arbeidsmøte, verksted (f.eks. idéverksted)",
+"ikt": false
+},
+"workspace": {
+"bm": "arbeidsområde, arbeidsflate (IKT)",
+"ikt": true
+},
+"world wide web": {
+"bm": "Verdensveven",
+"ikt": false
+},
+"worst case scenario": {
+"bm": "i verste fall, verstefallsscenario, verst tenkelige utfall",
+"ikt": false
+},
+"zero waste": {
+"bm": "null avfall, nullavfall, null svinn, nullsvinn",
+"ikt": false
+}
+}

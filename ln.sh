@@ -26,8 +26,13 @@ ln -sf ~/dotfiles/agents/AGENTS.md ~/.claude/CLAUDE.md
 
 # Claude Code: personal skills
 mkdir -p ~/.claude/skills
-ln -sfn ~/dotfiles/agents/skills/outlook ~/.claude/skills/outlook
-ln -sfn ~/dotfiles/agents/skills/morning ~/.claude/skills/morning
+for skill in outlook hei hade lint; do
+	ln -sfn ~/dotfiles/agents/skills/$skill ~/.claude/skills/$skill
+done
+[ -L ~/.claude/skills/morning ] && rm ~/.claude/skills/morning
+
+# Obsidian vault for the skills hade and lint
+echo ~/git/sb1u-personal-notes > ~/.claude/obsidian-vault.conf
 
 # Claude Code: hooks for the tmux tabs, and the mods in claude/mods
 ~/dotfiles/claude/merge-settings.py

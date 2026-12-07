@@ -7,9 +7,9 @@ This script changes only these parts:
 
   - env: sets each variable in claude/settings.json.
   - hooks: removes the hook groups whose commands run a script in
-    ~/.config/tmux/ or ~/dotfiles/agents/hooks/, then adds the groups in
-    claude/settings.json.
-    Hooks from other sources stay.
+    ~/.config/tmux/ or ~/dotfiles/agents/hooks/, for all events, then adds
+    the groups in claude/settings.json. An event with no groups left is
+    removed. Hooks from other sources stay.
 
 ln.sh runs the script. Run it again after a change to claude/settings.json.
 """
@@ -37,9 +37,14 @@ def is_ours(group):
 def merge(settings, ours):
     settings.setdefault("env", {}).update(ours.get("env", {}))
     hooks = settings.setdefault("hooks", {})
-    for event, groups in ours.get("hooks", {}).items():
-        kept = [group for group in hooks.get(event, []) if not is_ours(group)]
-        hooks[event] = kept + groups
+    our_hooks = ours.get("hooks", {})
+    for event in set(hooks) | set(our_hooks):
+        groups = [group for group in hooks.get(event, []) if not is_ours(group)]
+        groups += our_hooks.get(event, [])
+        if groups:
+            hooks[event] = groups
+        else:
+            hooks.pop(event, None)
     return settings
 
 

@@ -1,0 +1,5974 @@
+{
+"aardvark": {
+"field": "Biologi",
+"nb": "jordsvin"
+},
+"abduct": {
+"field": null,
+"nb": "bortføre"
+},
+"above board": {
+"field": null,
+"nb": "hederlig"
+},
+"abrasive": {
+"field": "Materialteknologi",
+"nb": "slipemiddel"
+},
+"abstract": {
+"field": null,
+"nb": "sammendrag"
+},
+"abyss": {
+"field": null,
+"nb": "avgrunn"
+},
+"accessibility": {
+"field": "Samfunnsfag",
+"nb": "tilgjengelighet"
+},
+"accidental": {
+"field": "Musikk",
+"nb": "løst fortegn"
+},
+"accomplice": {
+"field": null,
+"nb": "medsammensvoren"
+},
+"accomplishment": {
+"field": null,
+"nb": "oppnåelse"
+},
+"accountability": {
+"field": "Organisasjon og ledelse",
+"nb": "ansvarliggjøring"
+},
+"accountability sink": {
+"field": null,
+"nb": "ansvarssluk"
+},
+"accoutrement": {
+"field": null,
+"nb": "tilbehør"
+},
+"accusation": {
+"field": null,
+"nb": "anklage"
+},
+"acerbic": {
+"field": null,
+"nb": "syrlig"
+},
+"acquired taste": {
+"field": "Mat og næringsmidler",
+"nb": "tillært smak"
+},
+"acreage": {
+"field": null,
+"nb": "areal"
+},
+"actuator": {
+"field": null,
+"nb": "pådragsorgan"
+},
+"adapt": {
+"field": null,
+"nb": "tilpasse"
+},
+"adblock": {
+"field": "IT",
+"nb": "annonseblokkering"
+},
+"added mass": {
+"field": "Fysikk",
+"nb": "hydrodynamisk masse"
+},
+"addon": {
+"field": null,
+"nb": "tillegg"
+},
+"adhesive nail": {
+"field": "Håndverksfag",
+"nb": "limspiker"
+},
+"admonition": {
+"field": null,
+"nb": "formaning"
+},
+"adulation": {
+"field": null,
+"nb": "smisking"
+},
+"advisor": {
+"field": "Bank og finans",
+"nb": "rådgiver"
+},
+"affidavit": {
+"field": "Jus",
+"nb": "edsvoren forklaring"
+},
+"affordance": {
+"field": "Design",
+"nb": "tilbydelighet"
+},
+"age": {
+"field": null,
+"nb": "tideverv"
+},
+"agenda": {
+"field": null,
+"nb": "dagsorden"
+},
+"agile": {
+"field": "Organisasjon og ledelse",
+"nb": "smidig"
+},
+"agility": {
+"field": "IT",
+"nb": "smidighet"
+},
+"alastor mad-eye moody": {
+"field": "Fiksjon",
+"nb": "Alastor Galøye Bister"
+},
+"alien": {
+"field": "Religion og filosofi",
+"nb": "romvesen"
+},
+"aligned autonomy": {
+"field": "Arbeidsmetodikk",
+"nb": "samsynt autonomi"
+},
+"alignment": {
+"field": "Organisasjon og ledelse",
+"nb": "samordning"
+},
+"all ears": {
+"field": null,
+"nb": "lutter øre"
+},
+"alliance": {
+"field": "Militær og forsvar",
+"nb": "allianse"
+},
+"alloy": {
+"field": "Kjemi",
+"nb": "legering"
+},
+"allspice": {
+"field": "Mat og næringsmidler",
+"nb": "allehånde"
+},
+"altercation": {
+"field": null,
+"nb": "håndgemeng"
+},
+"alternate": {
+"field": null,
+"nb": "alternerende"
+},
+"alternative": {
+"field": null,
+"nb": "alternativ"
+},
+"alternative investment fund": {
+"field": "Bank og finans",
+"nb": "alternativt investeringsfond"
+},
+"amplification": {
+"field": "Fysikk",
+"nb": "forsterkning"
+},
+"amusement": {
+"field": null,
+"nb": "morskap"
+},
+"analysis paralysis": {
+"field": "Organisasjon og ledelse",
+"nb": "analyseparalyse"
+},
+"analytics": {
+"field": "Data",
+"nb": "analytikk"
+},
+"angel investor": {
+"field": "Bank og finans",
+"nb": "engleinvestor"
+},
+"anglerfish": {
+"field": "Biologi",
+"nb": "breiflabb"
+},
+"angular momentum": {
+"field": "Fysikk",
+"nb": "spinn"
+},
+"anniversary": {
+"field": null,
+"nb": "jubileum"
+},
+"answer key": {
+"field": "Utdanning",
+"nb": "fasit"
+},
+"anteroom": {
+"field": null,
+"nb": "forværelse"
+},
+"anthrax": {
+"field": "Medisin og helse",
+"nb": "miltbrann"
+},
+"anti-caking agent": {
+"field": "Mat og næringsmidler",
+"nb": "antiklumpmiddel"
+},
+"anti-corruption layer": {
+"field": "IT",
+"nb": "isolasjonslag"
+},
+"antic": {
+"field": null,
+"nb": "tåpelighet"
+},
+"anticipate": {
+"field": null,
+"nb": "forvente"
+},
+"anxiety": {
+"field": "Psykologi",
+"nb": "Angst"
+},
+"apiary": {
+"field": null,
+"nb": "bikube"
+},
+"apocryphal": {
+"field": "Klassiske språk",
+"nb": "apokryf"
+},
+"apparate": {
+"field": "Språk og litteratur",
+"nb": "immivere"
+},
+"appetizer": {
+"field": "Mat og næringsmidler",
+"nb": "appetittvekker"
+},
+"applied mathematics": {
+"field": "Matematikk",
+"nb": "anvendt matematikk"
+},
+"approach": {
+"field": null,
+"nb": "tilnærming"
+},
+"approvable": {
+"field": null,
+"nb": "bevisbar"
+},
+"approximation": {
+"field": "Matematikk",
+"nb": "tilnærming"
+},
+"approximation algorithm": {
+"field": "Matematikk",
+"nb": "tilnærmingsalgoritme"
+},
+"aquafaba": {
+"field": "Mat og næringsmidler",
+"nb": "kikertvann"
+},
+"aquavit": {
+"field": "Mat og næringsmidler",
+"nb": "akevitt"
+},
+"archaea": {
+"field": "Biologi",
+"nb": "arkebakterier"
+},
+"armory": {
+"field": "Militær og forsvar",
+"nb": "rustkammer"
+},
+"armoured fighting vehicle": {
+"field": "Militær og forsvar",
+"nb": "panservogn"
+},
+"armoured personnel carrier": {
+"field": "Militær og forsvar",
+"nb": "pansret personellkjøretøy"
+},
+"arms race": {
+"field": null,
+"nb": "rustningskappløp"
+},
+"array": {
+"field": "Data",
+"nb": "tabell"
+},
+"arrears": {
+"field": "Bank og finans",
+"nb": "restanse"
+},
+"artificial intelligence": {
+"field": "IT",
+"nb": "kunstig intelligens"
+},
+"assassin": {
+"field": null,
+"nb": "snikmorder"
+},
+"asset": {
+"field": "Økonomi og næringsliv",
+"nb": "aktivum"
+},
+"assign": {
+"field": "Organisasjon og ledelse",
+"nb": "delegere"
+},
+"astigmatism": {
+"field": "Biologi",
+"nb": "astigmatisme"
+},
+"astroturfing": {
+"field": "Markedsføring",
+"nb": "liksomgrasrotbevegelse"
+},
+"at the mercy of": {
+"field": null,
+"nb": "prisgitt"
+},
+"attenuation": {
+"field": "Matematikk",
+"nb": "dempning"
+},
+"attrition": {
+"field": "Psykologi",
+"nb": "utmattelse"
+},
+"audit code": {
+"field": "IT",
+"nb": "viljesytringskode"
+},
+"audit log": {
+"field": "IT",
+"nb": "sporingslogg"
+},
+"austerity": {
+"field": "Økonomi og næringsliv",
+"nb": "innstramming"
+},
+"autocracy": {
+"field": null,
+"nb": "enevelde"
+},
+"autopsy": {
+"field": null,
+"nb": "likskue"
+},
+"aviation turbine kerosene": {
+"field": "Romfart",
+"nb": "jetparafin"
+},
+"awe-inspiring": {
+"field": null,
+"nb": "ærefryktinngytende"
+},
+"baby shower": {
+"field": "event",
+"nb": "babyfest"
+},
+"babyshower": {
+"field": "Selskapsliv",
+"nb": "gavedryss"
+},
+"back-to-back": {
+"field": null,
+"nb": "tett i tett"
+},
+"backend": {
+"field": "IT",
+"nb": "tjenerdel"
+},
+"backfill": {
+"field": "IT",
+"nb": "etterfylle"
+},
+"backlog": {
+"field": "IT",
+"nb": "etterslep"
+},
+"backlog refinement": {
+"field": "Organisasjon og ledelse",
+"nb": "produktkøraffinering"
+},
+"backslash": {
+"field": "Tegn",
+"nb": "bakstrek"
+},
+"backup": {
+"field": "IT",
+"nb": "sikkerhetskopi"
+},
+"backwater": {
+"field": "Geografi",
+"nb": "bakevje"
+},
+"baggins": {
+"field": "Fiksjon",
+"nb": "Lommelun"
+},
+"barge": {
+"field": "Maritime fag",
+"nb": "pram"
+},
+"barnes dance": {
+"field": "Samferdsel",
+"nb": "Vrimlekryss"
+},
+"barrack": {
+"field": "Militær og forsvar",
+"nb": "kaserne"
+},
+"baseline": {
+"field": "Matematikk",
+"nb": "grunnlinje"
+},
+"basically": {
+"field": null,
+"nb": "kort sagt"
+},
+"batman": {
+"field": "Fiksjon",
+"nb": "Lynvingen"
+},
+"beacon": {
+"field": "Maritime fag",
+"nb": "fyrtårn"
+},
+"bedrock": {
+"field": "Geografi",
+"nb": "grunnfjell"
+},
+"beer": {
+"field": null,
+"nb": "øl"
+},
+"beget": {
+"field": null,
+"nb": "avle"
+},
+"begrudge": {
+"field": null,
+"nb": "ikke unne"
+},
+"behavior": {
+"field": "Psykologi",
+"nb": "atferd"
+},
+"belie": {
+"field": null,
+"nb": "motstride"
+},
+"benchmark": {
+"field": "IT",
+"nb": "ytelsestest"
+},
+"bend over backwards": {
+"field": null,
+"nb": "overanstrenge"
+},
+"benefit": {
+"field": null,
+"nb": "frynsegode"
+},
+"bespoke": {
+"field": null,
+"nb": "skreddersydd"
+},
+"best practice": {
+"field": null,
+"nb": "mønsterpraksis"
+},
+"bet": {
+"field": "Matematikk",
+"nb": "vedde"
+},
+"bezel": {
+"field": null,
+"nb": "krans"
+},
+"bias": {
+"field": "Psykologi",
+"nb": "slagside"
+},
+"big data": {
+"field": "Data",
+"nb": "stordata"
+},
+"bigwig": {
+"field": null,
+"nb": "storkar"
+},
+"bikeshedding": {
+"field": "Organisasjon og ledelse",
+"nb": "sykkelstativspørsmål"
+},
+"bilberry": {
+"field": "Biologi",
+"nb": "blåbær"
+},
+"binary": {
+"field": "Matematikk",
+"nb": "binær"
+},
+"bind off": {
+"field": "Kunst og håndverk",
+"nb": "felle av"
+},
+"binturong": {
+"field": "Biologi",
+"nb": "mårbjørn"
+},
+"bircher porridge": {
+"field": "Mat og næringsmidler",
+"nb": "kjøleskapsgrøt"
+},
+"bird's-eye view": {
+"field": "Kunst og håndverk",
+"nb": "fugleperspektiv"
+},
+"bishop": {
+"field": "Spill og leker",
+"nb": "løper"
+},
+"bitch": {
+"field": "Biologi",
+"nb": "tispe"
+},
+"blackberry": {
+"field": "Biologi",
+"nb": "bjørnebær"
+},
+"blackcurrant": {
+"field": "Biologi",
+"nb": "solbær"
+},
+"bladderwrack": {
+"field": "Biologi",
+"nb": "blæretang"
+},
+"blanch": {
+"field": "Mat og næringsmidler",
+"nb": "forvelle"
+},
+"bleeding edge": {
+"field": "Teknologi",
+"nb": "toppmoderne"
+},
+"blight": {
+"field": "Biologi",
+"nb": "pest"
+},
+"blind belief": {
+"field": "Religion og mytologi",
+"nb": "kullsviertro"
+},
+"bloatware": {
+"field": "IT",
+"nb": "gjøkeprogram"
+},
+"blubber": {
+"field": "Biologi",
+"nb": "spekk"
+},
+"blueprint": {
+"field": "Arkitektur",
+"nb": "planskisse"
+},
+"blunder": {
+"field": "Spill og leker",
+"nb": "bukk"
+},
+"blurb": {
+"field": "Språk og litteratur",
+"nb": "vaskeseddel"
+},
+"board": {
+"field": null,
+"nb": "tavle"
+},
+"bodyguard": {
+"field": null,
+"nb": "livvakt"
+},
+"bog": {
+"field": "Geografi",
+"nb": "våtmark"
+},
+"bog bilberry": {
+"field": "Biologi",
+"nb": "blokkebær"
+},
+"boiler": {
+"field": "Industri",
+"nb": "kjel"
+},
+"boilerplate code": {
+"field": "IT",
+"nb": "standardtekst"
+},
+"boknafisk": {
+"field": "Mat og næringsmidler",
+"nb": "boknafisk"
+},
+"bond": {
+"field": "Bank og finans",
+"nb": "obligasjon"
+},
+"boolean": {
+"field": "Data",
+"nb": "boolsk"
+},
+"boon": {
+"field": null,
+"nb": "gunst"
+},
+"booster": {
+"field": "Mekanikk",
+"nb": "tilleggsmotor"
+},
+"boring": {
+"field": null,
+"nb": "kjedsom"
+},
+"bottleneck": {
+"field": null,
+"nb": "flaskehals"
+},
+"bounded context": {
+"field": "IT",
+"nb": "kontekstavgrensning"
+},
+"bounty hunter": {
+"field": null,
+"nb": "dusørjeger"
+},
+"bowtruckle": {
+"field": "Fiksjon",
+"nb": "tretryting"
+},
+"brain drain": {
+"field": null,
+"nb": "hjerneflukt"
+},
+"brainstorm": {
+"field": "Organisasjon og ledelse",
+"nb": "idemyldre"
+},
+"branch": {
+"field": "IT",
+"nb": "grein"
+},
+"brass": {
+"field": "Materialteknologi",
+"nb": "messing"
+},
+"breadboard": {
+"field": "Fysikk",
+"nb": "brødfjøl"
+},
+"breakout room": {
+"field": null,
+"nb": "utbryterrom"
+},
+"breakpoint": {
+"field": "IT",
+"nb": "knekkpunkt"
+},
+"breast collar": {
+"field": "Sport og idrett",
+"nb": "bringesele"
+},
+"breed": {
+"field": "Sport og idrett",
+"nb": "avle"
+},
+"brick": {
+"field": "Håndtverk",
+"nb": "tegl"
+},
+"broadcast": {
+"field": "Kommunikasjon",
+"nb": "kringkaste"
+},
+"bronzer": {
+"field": "Selskapsliv",
+"nb": "solpudder"
+},
+"browser": {
+"field": "IT",
+"nb": "nettleser"
+},
+"brute force": {
+"field": "IT",
+"nb": "råkraft-"
+},
+"bug bounty": {
+"field": "IT",
+"nb": "lusør"
+},
+"bug hotel": {
+"field": null,
+"nb": "insekthotell"
+},
+"bullroarer": {
+"field": "Musikk",
+"nb": "hurre"
+},
+"bullshit": {
+"field": null,
+"nb": "pisspreik"
+},
+"bulwark": {
+"field": "Militær og forsvar",
+"nb": "bolverk"
+},
+"bundling": {
+"field": "Salg og markedsføring",
+"nb": "produktbunting"
+},
+"business": {
+"field": null,
+"nb": "virksomhet"
+},
+"business day": {
+"field": null,
+"nb": "virkedag"
+},
+"business intelligence ": {
+"field": "Data",
+"nb": "forretningsinnsikt"
+},
+"butternut squash": {
+"field": "Mat og næringsmidler",
+"nb": "flaskegresskar"
+},
+"by far": {
+"field": null,
+"nb": "med god margin"
+},
+"bylaw": {
+"field": "Jus",
+"nb": "vedtekt"
+},
+"cabon dioxide removal (cdr)": {
+"field": null,
+"nb": "karbonfjerning"
+},
+"cache": {
+"field": "IT",
+"nb": "hurtiglager"
+},
+"cadastre": {
+"field": "Bank og finans",
+"nb": "matrikkel"
+},
+"cadence": {
+"field": null,
+"nb": "kadens"
+},
+"caliper": {
+"field": "Håndverksfag",
+"nb": "skyvelære"
+},
+"call for papers": {
+"field": "Forskning og vitenskap",
+"nb": "innsendingsfrist"
+},
+"canary deploy": {
+"field": "IT",
+"nb": "kanariutrulling"
+},
+"candor": {
+"field": null,
+"nb": "ærlighet"
+},
+"canopy": {
+"field": null,
+"nb": "baldakin"
+},
+"cantilever": {
+"field": "Nanoteknologi",
+"nb": "utkragning"
+},
+"capability": {
+"field": null,
+"nb": "evne"
+},
+"capacitor": {
+"field": "Fysikk",
+"nb": "kondensator"
+},
+"capex": {
+"field": null,
+"nb": "byggekostnad"
+},
+"capstan": {
+"field": "Maritime fag",
+"nb": "gangspill"
+},
+"caption": {
+"field": null,
+"nb": "bildetekst"
+},
+"capture the flag": {
+"field": "IT",
+"nb": "fang flagget"
+},
+"capybara": {
+"field": "Biologi",
+"nb": "flodsvin"
+},
+"caraway": {
+"field": "Mat og næringsmiddel",
+"nb": "karve"
+},
+"carbon accounting": {
+"field": "Bærekraft",
+"nb": "klimagassregnskap"
+},
+"carbon capture": {
+"field": "Industri",
+"nb": "karbonfangst"
+},
+"carburetor": {
+"field": "Mekanikk",
+"nb": "forgasser"
+},
+"career path": {
+"field": "Organisasjon og ledelse",
+"nb": "karrierevei"
+},
+"careless": {
+"field": null,
+"nb": "uforsiktig"
+},
+"caret": {
+"field": "Språk og litteratur",
+"nb": "cirkumfleks"
+},
+"carried interest": {
+"field": "Bank og finans",
+"nb": "suksesshonorar"
+},
+"caryatid": {
+"field": "Arkitektur",
+"nb": "karyatide"
+},
+"case": {
+"field": null,
+"nb": "tilfelle"
+},
+"case sensitive": {
+"field": "IT",
+"nb": "versalsensitiv"
+},
+"cashpool": {
+"field": "Bank og finans",
+"nb": "konsernkonto"
+},
+"cast": {
+"field": "Film og teater",
+"nb": "rollebesetning"
+},
+"cast iron": {
+"field": "Materialteknologi",
+"nb": "støpejern"
+},
+"castaway": {
+"field": "Maritime fag",
+"nb": "skipbrudden"
+},
+"castle": {
+"field": "Spill og leker",
+"nb": "rokere"
+},
+"castling": {
+"field": "Spill og leker",
+"nb": "rokade"
+},
+"catfish": {
+"field": "Biologi",
+"nb": "steinbit"
+},
+"causal loop": {
+"field": "Organisasjon og ledelse",
+"nb": "årsakssløyfe"
+},
+"caveat": {
+"field": null,
+"nb": "hake"
+},
+"ceasefire": {
+"field": "Militær og forsvar",
+"nb": "våpenhvile"
+},
+"celebrity": {
+"field": null,
+"nb": "kjendis"
+},
+"celestial body": {
+"field": "Astronomi",
+"nb": "himmellegeme"
+},
+"censure resolution": {
+"field": "Jus",
+"nb": "daddelvedtak"
+},
+"center of excellence": {
+"field": "Organisasjon og ledelse",
+"nb": "kompetansesenter"
+},
+"center punch": {
+"field": "Håndverksfag",
+"nb": "automatkjørner"
+},
+"centigrade": {
+"field": "Fysikk",
+"nb": "celsius"
+},
+"central finite curve": {
+"field": "Fiksjon",
+"nb": "sentralkurven"
+},
+"champion": {
+"field": null,
+"nb": "forkjemper"
+},
+"character": {
+"field": "Film og teater",
+"nb": "rollefigur"
+},
+"character (it)": {
+"field": "Data",
+"nb": "tegn"
+},
+"chatbot": {
+"field": "IT",
+"nb": "pratebot"
+},
+"cheatsheet": {
+"field": null,
+"nb": "jukselapp"
+},
+"check out": {
+"field": null,
+"nb": "avsjekk"
+},
+"checkmate": {
+"field": "Spill og leker",
+"nb": "sjakk matt"
+},
+"cherry pick": {
+"field": null,
+"nb": "kirsebærplukke"
+},
+"chestnut": {
+"field": "Biologi",
+"nb": "fuks"
+},
+"chiasmus": {
+"field": "Språk og litteratur",
+"nb": "kiasme"
+},
+"child": {
+"field": null,
+"nb": "barn"
+},
+"chocolate lava cake": {
+"field": "Mat og næringsmidler",
+"nb": "sjokoladefondant"
+},
+"chord": {
+"field": "Musikk",
+"nb": "akkord"
+},
+"chore": {
+"field": null,
+"nb": "oppgave"
+},
+"churn": {
+"field": "Markedsføring",
+"nb": "kundeavgang"
+},
+"cinnamon bun-driven development": {
+"field": "IT",
+"nb": "kaneldreven utvikling"
+},
+"circuit breaker": {
+"field": "Strøm og elektrikerfag",
+"nb": "sikring"
+},
+"circumvent": {
+"field": null,
+"nb": "omgå"
+},
+"citizen hacker": {
+"field": "IT",
+"nb": "borgerhacker"
+},
+"civic virtue": {
+"field": null,
+"nb": "borgerdyd"
+},
+"claim": {
+"field": null,
+"nb": "gjøre krav på"
+},
+"class": {
+"field": "IT",
+"nb": "klasse"
+},
+"class component": {
+"field": "IT",
+"nb": "klassekomponent"
+},
+"clearing": {
+"field": "Geografi",
+"nb": "lysning"
+},
+"clearinghouse": {
+"field": "Bank og finans",
+"nb": "avregningskontor"
+},
+"clef": {
+"field": "Musikk",
+"nb": "nøkkel"
+},
+"closure": {
+"field": null,
+"nb": "forløsning"
+},
+"cloud computing": {
+"field": "IT",
+"nb": "skytjenester"
+},
+"cloudberry": {
+"field": "Biologi",
+"nb": "multe"
+},
+"clove": {
+"field": "Mat og næringsmidler",
+"nb": "nellik"
+},
+"cluster": {
+"field": "IT",
+"nb": "klynge"
+},
+"cluster munition": {
+"field": "Militær og forsvar",
+"nb": "klasevåpen"
+},
+"clusterfuck": {
+"field": null,
+"nb": "mølje"
+},
+"cobrand": {
+"field": "Økonomi og næringsliv",
+"nb": "fellesmerke"
+},
+"code review": {
+"field": "IT",
+"nb": "kodegjennomgang"
+},
+"cognitive load": {
+"field": "Psykologi",
+"nb": "kognitiv last"
+},
+"cognitive science": {
+"field": "IT",
+"nb": "kognitiv vitenskap"
+},
+"collaborate": {
+"field": null,
+"nb": "samarbeide"
+},
+"collaborative filtering": {
+"field": null,
+"nb": "samarbeidsfiltrering"
+},
+"collection": {
+"field": "IT",
+"nb": "samling"
+},
+"command line interface": {
+"field": "IT",
+"nb": "kommandolinjeverktøy"
+},
+"commit": {
+"field": "IT",
+"nb": "bunt"
+},
+"common tongue": {
+"field": "Fiksjon",
+"nb": "alltungemålet"
+},
+"compiler": {
+"field": "IT",
+"nb": "kompilator"
+},
+"complex": {
+"field": "Matematikk",
+"nb": "kompleks"
+},
+"compliance": {
+"field": "Jus",
+"nb": "etterlevelse"
+},
+"compliant": {
+"field": "Jus",
+"nb": "være i samsvar med"
+},
+"compose": {
+"field": "Musikk",
+"nb": "komponere"
+},
+"computational": {
+"field": "Forskning og vitenskap",
+"nb": "beregnings-"
+},
+"computational power": {
+"field": "IT",
+"nb": "regnekraft"
+},
+"computer vision": {
+"field": "IT",
+"nb": "datasyn"
+},
+"concave": {
+"field": "Fysikk",
+"nb": "konkav"
+},
+"concealer": {
+"field": "Selskapsliv",
+"nb": "dekkstift"
+},
+"concede": {
+"field": null,
+"nb": "medgi"
+},
+"concurrency": {
+"field": "IT",
+"nb": "samtidighet"
+},
+"condiment": {
+"field": "Mat og næringsmidler",
+"nb": "tilbehør "
+},
+"conduct": {
+"field": "Musikk",
+"nb": "dirigere"
+},
+"conductor": {
+"field": "Musikk",
+"nb": "dirigent"
+},
+"conjurer": {
+"field": null,
+"nb": "taskenspiller"
+},
+"consecrate": {
+"field": null,
+"nb": "vie"
+},
+"consent management plan": {
+"field": null,
+"nb": "samtykkeløsning"
+},
+"console": {
+"field": null,
+"nb": "trøste"
+},
+"contempt": {
+"field": null,
+"nb": "ringeakt"
+},
+"content management system": {
+"field": "IT",
+"nb": "publiseringsløsning"
+},
+"contingency plan": {
+"field": "Organisasjon og ledelse",
+"nb": "beredskapsplan"
+},
+"contour gauge": {
+"field": "Håndverksfag",
+"nb": "profilmal"
+},
+"contraceptive": {
+"field": "Medisin og helse",
+"nb": "prevensjon"
+},
+"contractor": {
+"field": null,
+"nb": "leverandør"
+},
+"contrivance": {
+"field": null,
+"nb": "påfunn"
+},
+"controller": {
+"field": "Jus",
+"nb": "behandlingsansvarlig"
+},
+"convenient": {
+"field": null,
+"nb": "beleilig"
+},
+"convince": {
+"field": "Retorikk",
+"nb": "overbevise"
+},
+"convolutional neural network": {
+"field": "IT",
+"nb": "konvolusjonalt nervalt nett"
+},
+"cookie": {
+"field": "IT",
+"nb": "informasjonskapsel"
+},
+"copy-paste": {
+"field": "Forskning og vitenskap",
+"nb": "koke"
+},
+"cordon": {
+"field": null,
+"nb": "sperring"
+},
+"cornucopia": {
+"field": "Religion og filosofi",
+"nb": "overflødighetshorn"
+},
+"corporate": {
+"field": "Økonomi og næringsliv",
+"nb": "konsern-"
+},
+"cortex": {
+"field": "Biologi",
+"nb": "hjernebark"
+},
+"cottage cheese": {
+"field": "Mat og næringsmidler",
+"nb": "hytteost"
+},
+"counterfeit": {
+"field": null,
+"nb": "forfalske"
+},
+"counterinsurgency": {
+"field": "Militær og forsvar",
+"nb": "opprørsmotvirking"
+},
+"coup d'état": {
+"field": "Samfunnsfag",
+"nb": "statskupp"
+},
+"courgette": {
+"field": "Mat og næringsmidler",
+"nb": "squash"
+},
+"court of chancery": {
+"field": "Jus",
+"nb": "billighetsdomstol"
+},
+"court-martial": {
+"field": "Jus",
+"nb": "krigsrett"
+},
+"courtesy": {
+"field": "Selskapsliv",
+"nb": "høflighet"
+},
+"cranberry": {
+"field": "Biologi",
+"nb": "tranebær"
+},
+"creature": {
+"field": "Biologi",
+"nb": "skapning"
+},
+"credence": {
+"field": null,
+"nb": "troverdighet"
+},
+"credentials": {
+"field": "IT",
+"nb": "akkreditiver"
+},
+"creed": {
+"field": "Religion og filosofi",
+"nb": "trosbekjennelse"
+},
+"critial region": {
+"field": "Matematikk",
+"nb": "forkastningsområde"
+},
+"criticality": {
+"field": "Biologi",
+"nb": "kritikalitet"
+},
+"cruel": {
+"field": null,
+"nb": "grusom"
+},
+"cruelty": {
+"field": null,
+"nb": "grusomhet"
+},
+"cruiser": {
+"field": "Maritime fag",
+"nb": "krysser"
+},
+"crusade": {
+"field": "Historie",
+"nb": "korstog"
+},
+"crusader": {
+"field": "Historie",
+"nb": "korsfarer"
+},
+"crutch word": {
+"field": null,
+"nb": "krykkeord"
+},
+"cue note": {
+"field": "Musikk",
+"nb": "stikknote"
+},
+"cumin": {
+"field": "Mat og næringsmidler",
+"nb": "spisskummen"
+},
+"cunning": {
+"field": null,
+"nb": "utspekulert"
+},
+"cup-bearer": {
+"field": null,
+"nb": "munnskjenk"
+},
+"cupid": {
+"field": null,
+"nb": "grådig"
+},
+"curfew": {
+"field": null,
+"nb": "portforbud"
+},
+"curious": {
+"field": null,
+"nb": "besynderlig"
+},
+"curriculum": {
+"field": null,
+"nb": "pensum"
+},
+"curse": {
+"field": "Religion og filosofi",
+"nb": "forbannelse"
+},
+"cursor": {
+"field": "IT",
+"nb": "markør"
+},
+"curve fitting": {
+"field": "Matematikk",
+"nb": "kurveføyning"
+},
+"cyber security": {
+"field": "Data",
+"nb": "datasikkerhet"
+},
+"dairy": {
+"field": "Mat og næringsmidler",
+"nb": "meieriprodukt"
+},
+"dandy": {
+"field": null,
+"nb": "jålepetter"
+},
+"dark mode": {
+"field": "IT",
+"nb": "nattmodus"
+},
+"dash": {
+"field": "Selskapsliv",
+"nb": "klunk"
+},
+"dashboard": {
+"field": null,
+"nb": "instrumentpanel"
+},
+"data as a product": {
+"field": null,
+"nb": "dataprodukt"
+},
+"data engineer": {
+"field": "Data",
+"nb": "dataingeniør"
+},
+"data lake": {
+"field": "Data",
+"nb": "datasjø"
+},
+"data management": {
+"field": "Data",
+"nb": "dataforvaltning"
+},
+"data mart": {
+"field": "Data",
+"nb": "datatorg"
+},
+"data mining": {
+"field": "Data",
+"nb": "datagruvedrift"
+},
+"data pipeline": {
+"field": "IT",
+"nb": "datasamlebånd"
+},
+"data scientist": {
+"field": "Data",
+"nb": "dataviter"
+},
+"data warehouse": {
+"field": "Data",
+"nb": "datavarehus"
+},
+"dataframe": {
+"field": "Data",
+"nb": "Tabell"
+},
+"dawn": {
+"field": null,
+"nb": "demring"
+},
+"death star": {
+"field": "Fiksjon",
+"nb": "Dødsstjerne"
+},
+"debit account": {
+"field": "Bank og finans",
+"nb": "trekkonto"
+},
+"debt capital": {
+"field": "Bank og finans",
+"nb": "fremmedkapital"
+},
+"debug": {
+"field": "IT",
+"nb": "avluse"
+},
+"decision tree": {
+"field": "IT",
+"nb": "beslutningstre"
+},
+"declaration of conformity": {
+"field": "Jus",
+"nb": "samsvarserklæring"
+},
+"deep learning": {
+"field": "IT",
+"nb": "dyplæring"
+},
+"deepfakes": {
+"field": "IT",
+"nb": "dypfalskneri"
+},
+"default": {
+"field": "Bank og finans",
+"nb": "misligholde"
+},
+"delayed onset muscle soreness (doms)": {
+"field": "Medisin og helse",
+"nb": "gangsperre"
+},
+"demagog": {
+"field": "Språk og litteratur",
+"nb": "folkeforfører"
+},
+"dementor": {
+"field": "Fiksjon",
+"nb": "desperant"
+},
+"dependence": {
+"field": "Matematikk",
+"nb": "avhengighet"
+},
+"dependency": {
+"field": "IT",
+"nb": "avhengighet"
+},
+"deploy": {
+"field": "IT",
+"nb": "rulle ut"
+},
+"depth of field": {
+"field": "Kunst og håndverk",
+"nb": "dybdeskarphet"
+},
+"desirable": {
+"field": null,
+"nb": "ettertraktelsesverdig"
+},
+"destiny": {
+"field": null,
+"nb": "skjebne"
+},
+"destroyer": {
+"field": "Maritime fag",
+"nb": "jager"
+},
+"device": {
+"field": "IT",
+"nb": "enhet"
+},
+"diatom": {
+"field": "Biologi",
+"nb": "kiselalge"
+},
+"difference in degree": {
+"field": "Religion og filosofi",
+"nb": "gradsforskjell"
+},
+"difference in kind": {
+"field": "Religion og filosofi",
+"nb": "vesensforskjell"
+},
+"diffusion of responsibility": {
+"field": null,
+"nb": "ansvarspulverisering"
+},
+"digress": {
+"field": null,
+"nb": "spore av"
+},
+"dilettante": {
+"field": null,
+"nb": "dilettant"
+},
+"diminishing returns": {
+"field": "Økonomi og næringsliv",
+"nb": "avtagende avkastning"
+},
+"direct": {
+"field": "Film og teater",
+"nb": "regissere"
+},
+"direct transport (drt)": {
+"field": null,
+"nb": "Direktetransport"
+},
+"director": {
+"field": "Film og teater",
+"nb": "regissør"
+},
+"direwolf": {
+"field": null,
+"nb": "vintervarg"
+},
+"disable": {
+"field": "IT",
+"nb": "deaktivere, slå av"
+},
+"disadvantaged": {
+"field": null,
+"nb": "vanskeligstilt"
+},
+"disagreement": {
+"field": null,
+"nb": "uenighet"
+},
+"disapparate": {
+"field": "Språk og litteratur ",
+"nb": "eksivere"
+},
+"disclaimer": {
+"field": "Organisasjon og ledelse",
+"nb": "ansvarsfraskrivelse"
+},
+"disclosure": {
+"field": "IT",
+"nb": "avsløring"
+},
+"discover check": {
+"field": "Spill og leker",
+"nb": "avdekkersjakk"
+},
+"dispatch": {
+"field": "IT",
+"nb": "avsende"
+},
+"distinction": {
+"field": null,
+"nb": "forskjell"
+},
+"distributed denial-of-service attack": {
+"field": "IT",
+"nb": "tjenestenektangrep"
+},
+"disturber of the peace": {
+"field": null,
+"nb": "uromaker"
+},
+"domain-driven design": {
+"field": "IT",
+"nb": "domenedrevet design"
+},
+"dongle": {
+"field": null,
+"nb": "overgang"
+},
+"doodle": {
+"field": null,
+"nb": "drodle"
+},
+"double-entry bookkeeping": {
+"field": "Økonomi og næringsliv",
+"nb": "dobbelt bokholderi"
+},
+"dowager": {
+"field": null,
+"nb": "enkenåde"
+},
+"downsize": {
+"field": "Organisasjon og ledelse",
+"nb": "nedskalere"
+},
+"draft": {
+"field": "Språk og litteratur",
+"nb": "utkast"
+},
+"draw": {
+"field": "Spill og leker",
+"nb": "remis"
+},
+"drip brew": {
+"field": "Mat og næringsmidler",
+"nb": "traktekaffe"
+},
+"due diligence": {
+"field": null,
+"nb": "aktsomhetsvurdering"
+},
+"dumbledore": {
+"field": "Fiksjon",
+"nb": "Humlesnurr"
+},
+"dumpster diving": {
+"field": "Fritidssyssel",
+"nb": "søppeldykking"
+},
+"dung beetle": {
+"field": "Biologi",
+"nb": "tordivel"
+},
+"dust jacket": {
+"field": null,
+"nb": "smussomslag"
+},
+"dwarrowdelf": {
+"field": "Fiksjon",
+"nb": "Dvergadjup"
+},
+"dyed-in-the-wool": {
+"field": null,
+"nb": "hardbarka"
+},
+"dynamic dispatch": {
+"field": "IT",
+"nb": "dynamisk binding"
+},
+"easement": {
+"field": "Bank og finans",
+"nb": "servitutt"
+},
+"eavesdrop": {
+"field": null,
+"nb": "tyvlytte"
+},
+"ebidta": {
+"field": "Økonomi og næringsliv",
+"nb": "brutto driftsresultat"
+},
+"ebony": {
+"field": null,
+"nb": "ibenholt"
+},
+"economies of scale": {
+"field": "Økonomi og næringsliv",
+"nb": "stordriftsfordel"
+},
+"edible crab": {
+"field": "Biologi",
+"nb": "taskekrabbe"
+},
+"edit": {
+"field": "IT",
+"nb": "redigere"
+},
+"effect": {
+"field": null,
+"nb": "effekt"
+},
+"effectful": {
+"field": "Språk og litteratur",
+"nb": "virkningsfull"
+},
+"effervescent tablet": {
+"field": null,
+"nb": "brusetablett"
+},
+"efficacy": {
+"field": null,
+"nb": "effekt"
+},
+"efficiency": {
+"field": null,
+"nb": "effektivitet"
+},
+"eggplant": {
+"field": "Botanikk",
+"nb": "aubergine"
+},
+"electron beam lithography": {
+"field": null,
+"nb": "elektronstrålelitografi"
+},
+"elephantine": {
+"field": null,
+"nb": "kjempestor"
+},
+"embed": {
+"field": "IT",
+"nb": "bygge inn"
+},
+"embedded": {
+"field": "IT",
+"nb": "innvevd"
+},
+"embody": {
+"field": null,
+"nb": "legemliggjøre"
+},
+"enable": {
+"field": "Markedsføring",
+"nb": "muliggjøre"
+},
+"encapsulate": {
+"field": null,
+"nb": "innkapsle"
+},
+"encroachment": {
+"field": null,
+"nb": "inngrep"
+},
+"encumbrance": {
+"field": "Bank og finans",
+"nb": "heftelse"
+},
+"enforce": {
+"field": null,
+"nb": "håndheve"
+},
+"engineer": {
+"field": "Forskning og vitenskap",
+"nb": "ingeniør"
+},
+"engineering": {
+"field": "Ingeniørfag",
+"nb": "teknologi"
+},
+"ennui": {
+"field": null,
+"nb": "kjedsomhet"
+},
+"entitlement": {
+"field": null,
+"nb": "selvberettigelse"
+},
+"entmoot": {
+"field": "Fiksjon",
+"nb": "entating"
+},
+"entry": {
+"field": "Data",
+"nb": "innslag"
+},
+"envelope": {
+"field": "Matematikk",
+"nb": "modulasjonskurve"
+},
+"ephemeral": {
+"field": null,
+"nb": "døgnflue"
+},
+"epic": {
+"field": "IT",
+"nb": "epos"
+},
+"epiphany": {
+"field": "Religion og filosofi",
+"nb": "åpenbaring"
+},
+"equity capital": {
+"field": "Bank og finans",
+"nb": "egenkapital"
+},
+"erised": {
+"field": "Fiksjon",
+"nb": "Mørd"
+},
+"ernie prang": {
+"field": "Fiksjon",
+"nb": "Pistill Prang"
+},
+"escape sequence": {
+"field": "IT",
+"nb": "skiftesekvens"
+},
+"esteem": {
+"field": null,
+"nb": "aktelse"
+},
+"ethereal": {
+"field": "Religion og filosofi",
+"nb": "overjordisk"
+},
+"eutrophication": {
+"field": "Bærekraft",
+"nb": "overgjødsling"
+},
+"euuj": {
+"field": "KptH",
+"nb": "dsCt"
+},
+"evensong": {
+"field": "Musikk",
+"nb": "aftensang"
+},
+"event storming": {
+"field": "IT",
+"nb": "hendelsesmyldring"
+},
+"evict": {
+"field": null,
+"nb": "kaste ut"
+},
+"excerpt": {
+"field": null,
+"nb": "utdrag"
+},
+"exchange interaction": {
+"field": "Fysikk",
+"nb": "utvekslingsvekselvirkning"
+},
+"executable": {
+"field": "IT",
+"nb": "kjørbar fil"
+},
+"execute": {
+"field": "IT",
+"nb": "utføre"
+},
+"executioner": {
+"field": null,
+"nb": "skarpretter"
+},
+"executive decision": {
+"field": null,
+"nb": "ledelsesbeslutning"
+},
+"exhaustive": {
+"field": "Matematikk",
+"nb": "uttømmende"
+},
+"expense": {
+"field": null,
+"nb": "utleggsføre"
+},
+"expire": {
+"field": null,
+"nb": "utløpe"
+},
+"explainable artificial intelligence": {
+"field": "Kunstig intelligens",
+"nb": "forklarbar kunstig intelligens"
+},
+"expression": {
+"field": "IT",
+"nb": "uttrykk"
+},
+"extraterrestrial": {
+"field": null,
+"nb": "utenomjordisk"
+},
+"extrude": {
+"field": null,
+"nb": "Ekstrudere"
+},
+"eyrie": {
+"field": "Biologi",
+"nb": "rovfuglreir"
+},
+"factory": {
+"field": null,
+"nb": "fabrikk"
+},
+"faded": {
+"field": null,
+"nb": "falmet"
+},
+"fakes": {
+"field": "IT",
+"nb": "falske objekter"
+},
+"fall equinox": {
+"field": "Astronomi",
+"nb": "høstjevndøgn"
+},
+"fallacy": {
+"field": "Retorikk",
+"nb": "tankefeil"
+},
+"fame": {
+"field": null,
+"nb": "berømmelse"
+},
+"farrago": {
+"field": null,
+"nb": "røre"
+},
+"fasciation": {
+"field": "Botanikk",
+"nb": "Bånddannelse"
+},
+"feasibility": {
+"field": "Ingeniørfag",
+"nb": "Gjennomførbarhet"
+},
+"feasibility study": {
+"field": "Økonomi og næringsliv",
+"nb": "syretest"
+},
+"feature": {
+"field": "IT",
+"nb": "egenskap"
+},
+"feature request": {
+"field": "IT",
+"nb": "utviklingsønske"
+},
+"feature toggle": {
+"field": "IT",
+"nb": "funksjonsbryter"
+},
+"feedback": {
+"field": null,
+"nb": "tilbakemelding"
+},
+"fellowship of the ring": {
+"field": "Fiksjon",
+"nb": "Ringens brorskap"
+},
+"fenugreek": {
+"field": "Mat og næringsmidler",
+"nb": "bukkehornkløver"
+},
+"fiefdom": {
+"field": null,
+"nb": "len"
+},
+"fierce": {
+"field": null,
+"nb": "fryktinngytende"
+},
+"file path": {
+"field": null,
+"nb": "filbane"
+},
+"fine print": {
+"field": "Jus",
+"nb": "liten skrift"
+},
+"finicky": {
+"field": null,
+"nb": "kresen"
+},
+"fire and brimstone": {
+"field": "Religion og filosofi",
+"nb": "ild og svovel"
+},
+"firmware": {
+"field": "IT",
+"nb": "fastvare"
+},
+"first mover advantage": {
+"field": null,
+"nb": "pionerfordel"
+},
+"firth": {
+"field": "Geografi",
+"nb": "fjord"
+},
+"fist bump": {
+"field": "Hilsen",
+"nb": "Knyttnevedunk"
+},
+"fitness": {
+"field": "Biologi",
+"nb": "reproduksjonssuksess"
+},
+"fixture": {
+"field": null,
+"nb": "armatur"
+},
+"fizzy biscuit": {
+"field": "Medisin og helse",
+"nb": "brusetablett"
+},
+"flaky": {
+"field": null,
+"nb": "ustabil"
+},
+"flange": {
+"field": "Mekanikk",
+"nb": "flens"
+},
+"flight recorder": {
+"field": "Luftfart",
+"nb": "ferdsskriver"
+},
+"floating production storage and offloading": {
+"field": "Industri",
+"nb": "produksjonsskip"
+},
+"flotsam": {
+"field": "Sjøfart",
+"nb": "vrakgods"
+},
+"flue gas": {
+"field": "Kjemi",
+"nb": "røykgass"
+},
+"flyer": {
+"field": "Militær og forsvar",
+"nb": "flygeblad"
+},
+"flying buttress": {
+"field": "Arkitektur",
+"nb": "strebebue"
+},
+"foal": {
+"field": "Biologi",
+"nb": "føll"
+},
+"fog of war": {
+"field": "Militær og forsvar",
+"nb": "krigståke"
+},
+"foil": {
+"field": "Kommunikasjon",
+"nb": "lysark"
+},
+"food grade": {
+"field": "Kjemi",
+"nb": "næringsmiddelkvalitet"
+},
+"foray": {
+"field": null,
+"nb": "streiftog"
+},
+"foreign key": {
+"field": "IT",
+"nb": "fremmednøkkel"
+},
+"foreigner": {
+"field": null,
+"nb": "utlending"
+},
+"foreshadowing": {
+"field": "Språk og litteratur",
+"nb": "frempek"
+},
+"forked tongue": {
+"field": null,
+"nb": "tvetunge"
+},
+"fortification": {
+"field": "Militær og forsvar",
+"nb": "befestning"
+},
+"fouling": {
+"field": "Kjemi",
+"nb": "begroing"
+},
+"foxglove": {
+"field": "Biologi",
+"nb": "revebjelle"
+},
+"freezing point depression factor": {
+"field": null,
+"nb": "frysepunktssdepresjonsfaktor"
+},
+"freight train": {
+"field": "Logistikk",
+"nb": "godstog"
+},
+"frigate": {
+"field": "Maritime fag",
+"nb": "fregatt"
+},
+"from scratch": {
+"field": null,
+"nb": "på bar bakke"
+},
+"front": {
+"field": null,
+"nb": "skalkeskjul"
+},
+"frontend": {
+"field": "IT",
+"nb": "klientlag"
+},
+"frugality": {
+"field": null,
+"nb": "sparsommelighet"
+},
+"fuel": {
+"field": "Mekanikk",
+"nb": "brensel"
+},
+"fulcrum": {
+"field": "Fysikk",
+"nb": "dreiepunkt"
+},
+"full collar": {
+"field": "Sport og idrett",
+"nb": "bogtresele"
+},
+"full-fledged": {
+"field": null,
+"nb": "fullverdig"
+},
+"full-rigged ship": {
+"field": "Maritime fag",
+"nb": "fullrigger"
+},
+"full-stack developer": {
+"field": "Programvare",
+"nb": "fullstabelutvikler"
+},
+"functional component": {
+"field": "IT",
+"nb": "funksjonskomponent"
+},
+"fundamental theorem of arithmetic": {
+"field": "Matematikk",
+"nb": "aritmetikkens fundamentalteorem"
+},
+"galant": {
+"field": null,
+"nb": "høvisk"
+},
+"game": {
+"field": "Spill og leker",
+"nb": "parti"
+},
+"game theory": {
+"field": "Matematikk",
+"nb": "spillteori"
+},
+"gangrene": {
+"field": "Medisin og helse",
+"nb": "koldbrann"
+},
+"garrison": {
+"field": "Militær og forsvar",
+"nb": "garnison"
+},
+"gaslighting": {
+"field": null,
+"nb": "tvilsterror"
+},
+"gatekeeping": {
+"field": null,
+"nb": "ekskludering"
+},
+"gazump": {
+"field": "Bank og finans",
+"nb": "kuppe"
+},
+"gene pool": {
+"field": "Biologi",
+"nb": "genbasseng"
+},
+"general condition": {
+"field": "Medisin og helse",
+"nb": "allmenntilstand"
+},
+"general partner": {
+"field": "Bank og finans",
+"nb": "fondsforvalter"
+},
+"genre": {
+"field": "Språk og litteratur",
+"nb": "sjanger"
+},
+"geohazard": {
+"field": "Geologi",
+"nb": "geofare"
+},
+"germane": {
+"field": null,
+"nb": "relevant"
+},
+"ghost": {
+"field": "Religion og filosofi",
+"nb": "spøkelse"
+},
+"ghostwalker": {
+"field": "Fiksjon",
+"nb": "spøkelsestråkker"
+},
+"gillyweed": {
+"field": "Fiksjon",
+"nb": "gjellegress"
+},
+"gimbal": {
+"field": "Fysikk",
+"nb": "slingrebøyle"
+},
+"ginger": {
+"field": "Mat og næringsmidler",
+"nb": "ingefær"
+},
+"give credence to": {
+"field": null,
+"nb": "feste lit til"
+},
+"go out on a limb": {
+"field": null,
+"nb": "ta en råsjans"
+},
+"godsend": {
+"field": null,
+"nb": "gave ovenfra"
+},
+"gooseberry": {
+"field": "Biologi",
+"nb": "stikkelsbær"
+},
+"gopher": {
+"field": "Biologi",
+"nb": "kinnposerotte"
+},
+"gossip": {
+"field": null,
+"nb": "sladder"
+},
+"gout": {
+"field": "Medisin og helse",
+"nb": "podagra"
+},
+"governance": {
+"field": null,
+"nb": "virksomhetsstyring"
+},
+"grace": {
+"field": null,
+"nb": "nåde"
+},
+"grace note": {
+"field": "Musikk",
+"nb": "stikknote"
+},
+"gram flour": {
+"field": "Mat og næringsmidler",
+"nb": "kikertmel"
+},
+"grand slam": {
+"field": "Spill og leker",
+"nb": "storeslem"
+},
+"grandmaster": {
+"field": "Spill og leker",
+"nb": "stormester"
+},
+"gratitude": {
+"field": null,
+"nb": "takknemlighet"
+},
+"greenland shark": {
+"field": "Biologi",
+"nb": "håkjerring"
+},
+"grenade launcher": {
+"field": null,
+"nb": "granatkaster"
+},
+"gridlock": {
+"field": "Samferdsel",
+"nb": "totalstopp"
+},
+"grievance": {
+"field": null,
+"nb": "vemod"
+},
+"grifter": {
+"field": null,
+"nb": "svindler"
+},
+"grit": {
+"field": null,
+"nb": "pågangsmot"
+},
+"grounding": {
+"field": null,
+"nb": "startforbud"
+},
+"grouse": {
+"field": "Biologi",
+"nb": "skogshøns"
+},
+"guardian": {
+"field": null,
+"nb": "verge"
+},
+"guild": {
+"field": "Organisasjon og ledelse",
+"nb": "laug"
+},
+"gulf of somalia": {
+"field": null,
+"nb": "Adenbukta"
+},
+"gun turret": {
+"field": null,
+"nb": "kanontårn"
+},
+"gundeck": {
+"field": "Sjøfart",
+"nb": "batteridekk"
+},
+"gutter": {
+"field": null,
+"nb": "rennestein"
+},
+"haddock": {
+"field": "Biologi",
+"nb": "hyse"
+},
+"half-life": {
+"field": "Fysikk",
+"nb": "halveringstid"
+},
+"halibut": {
+"field": "Biologi",
+"nb": "kveite"
+},
+"hall of fame": {
+"field": null,
+"nb": "hedershall"
+},
+"handover": {
+"field": "Organisasjon og ledelse",
+"nb": "overlevering"
+},
+"hangover": {
+"field": "Selskapsliv",
+"nb": "bakrus"
+},
+"hard hat": {
+"field": "Ingeniørvitenskap",
+"nb": "vernehjelm"
+},
+"hardware": {
+"field": "IT",
+"nb": "maskinvare"
+},
+"harebrained": {
+"field": null,
+"nb": "tankeløs"
+},
+"hassle": {
+"field": null,
+"nb": "herk"
+},
+"hatchling": {
+"field": "Biologi",
+"nb": "klekkling"
+},
+"head start": {
+"field": null,
+"nb": "forsprang"
+},
+"heat exchanger": {
+"field": "Kjemi",
+"nb": "varmeveksler"
+},
+"heat sink": {
+"field": "IT",
+"nb": "kjøleribbe"
+},
+"hedge": {
+"field": "Matematikk",
+"nb": "gardere"
+},
+"hedge fund": {
+"field": "Bank og finans",
+"nb": "risikofond"
+},
+"heir": {
+"field": null,
+"nb": "ætling"
+},
+"heir apparent": {
+"field": null,
+"nb": "tronfølger"
+},
+"heirloom": {
+"field": null,
+"nb": "arvestykke"
+},
+"hence": {
+"field": null,
+"nb": "herfra"
+},
+"henchman": {
+"field": null,
+"nb": "håndlanger"
+},
+"herald": {
+"field": null,
+"nb": "sendebud"
+},
+"heresy": {
+"field": "Religion og filosofi",
+"nb": "kjetteri"
+},
+"hermione granger": {
+"field": "Fiksjon",
+"nb": "Hermine Grang"
+},
+"herring": {
+"field": "Biologi",
+"nb": "sild"
+},
+"heuristic": {
+"field": "Forskning og vitenskap",
+"nb": "heuristikk"
+},
+"highlight": {
+"field": null,
+"nb": "høydepunkt"
+},
+"hillbilly": {
+"field": null,
+"nb": "bondeknøl"
+},
+"hindsight": {
+"field": null,
+"nb": "etterpåklokskap"
+},
+"hogwarts": {
+"field": "Fiksjon",
+"nb": "Galtvort"
+},
+"homage": {
+"field": null,
+"nb": "hyllest"
+},
+"home": {
+"field": "Bank og finans",
+"nb": "bolig"
+},
+"honesty": {
+"field": null,
+"nb": "ærlighet"
+},
+"honey badger": {
+"field": "Biologi",
+"nb": "honninggrevling"
+},
+"honeymoon": {
+"field": null,
+"nb": "bryllupsreise"
+},
+"honorable": {
+"field": null,
+"nb": "hederlig"
+},
+"honorable mention": {
+"field": null,
+"nb": "hederlig omtale"
+},
+"hoodwink": {
+"field": null,
+"nb": "føre bak lyset"
+},
+"horcrux": {
+"field": "Fiksjon",
+"nb": "malacrux"
+},
+"hornet's nest": {
+"field": null,
+"nb": "vepsebol"
+},
+"horse collar": {
+"field": "Sport og idrett",
+"nb": "bogtre"
+},
+"host": {
+"field": "Selskapsliv",
+"nb": "vert"
+},
+"host (krigsmakt)": {
+"field": "Militær og forsvar",
+"nb": "hærskare"
+},
+"houri": {
+"field": "Religion og filosofi",
+"nb": "huri"
+},
+"housewarming": {
+"field": null,
+"nb": "innflyttingsfest"
+},
+"housing cooperative": {
+"field": "Bank og finans",
+"nb": "borettslag"
+},
+"hub": {
+"field": "Organisasjon og ledelse",
+"nb": "nav"
+},
+"hubcap": {
+"field": null,
+"nb": "hjulkapsel"
+},
+"huddle": {
+"field": "IT",
+"nb": "stimle"
+},
+"hungover": {
+"field": "Selskapsliv",
+"nb": "bakfull"
+},
+"hurdle rate": {
+"field": "Økonomi",
+"nb": "diskonteringsrente"
+},
+"hurdy-gurdy": {
+"field": "Musikk",
+"nb": "lirekasse"
+},
+"hypocrite": {
+"field": null,
+"nb": "hykler"
+},
+"ice cream stick": {
+"field": "Mat og næringsmidler",
+"nb": "Pinneis"
+},
+"idempotency key": {
+"field": "IT",
+"nb": "idempotens-nøkkel"
+},
+"identity provider": {
+"field": "IT",
+"nb": "brukerdatabase"
+},
+"idle": {
+"field": null,
+"nb": "uvirksom"
+},
+"idling": {
+"field": "Mekanikk",
+"nb": "gå på tomgang"
+},
+"illegibility": {
+"field": null,
+"nb": "ulesbarhet"
+},
+"image recognition": {
+"field": "IT",
+"nb": "bildegjenkjenning"
+},
+"immersion blender": {
+"field": "Mat og næringsmidler",
+"nb": "stavmikser"
+},
+"impact": {
+"field": "Bærekraft",
+"nb": "påvirkning"
+},
+"impact investment": {
+"field": "Bank og finans",
+"nb": "løsningsinvestering"
+},
+"impactful": {
+"field": null,
+"nb": "slagkraftig"
+},
+"imperative": {
+"field": null,
+"nb": "maktpåliggende"
+},
+"impersonation hoax": {
+"field": null,
+"nb": "köpenickiade"
+},
+"imposter": {
+"field": null,
+"nb": "bedrager"
+},
+"impulse": {
+"field": "Psykologi",
+"nb": "innfall"
+},
+"in foal": {
+"field": "Biologi",
+"nb": "drektig"
+},
+"in heat": {
+"field": "Biologi",
+"nb": "brunstig"
+},
+"in the wake": {
+"field": null,
+"nb": "i kjølvannet"
+},
+"in-run": {
+"field": "Sport og idrett",
+"nb": "ovarenn"
+},
+"inclined to": {
+"field": null,
+"nb": "tilbøyelig til"
+},
+"income": {
+"field": "Bank og finans",
+"nb": "inntekt"
+},
+"infamous": {
+"field": null,
+"nb": "beryktet"
+},
+"infantry fighting vehicle": {
+"field": "Militær og forsvar",
+"nb": "stormpanservogn"
+},
+"infer": {
+"field": "Matematikk",
+"nb": "utlede"
+},
+"infinity": {
+"field": null,
+"nb": "uendelighet"
+},
+"information retrieval": {
+"field": "Data",
+"nb": "gjenfinning"
+},
+"ingenious": {
+"field": null,
+"nb": "genial"
+},
+"ingenuity": {
+"field": null,
+"nb": "oppfinnsomhet"
+},
+"inhouse": {
+"field": "Økonomi og næringsliv",
+"nb": "på huset"
+},
+"initial": {
+"field": null,
+"nb": "innledende"
+},
+"initial public offering": {
+"field": "Bank og finans",
+"nb": "børsnotering"
+},
+"inject": {
+"field": "Medisin og helse",
+"nb": "injisere"
+},
+"inner join": {
+"field": "IT",
+"nb": "innerskjøt"
+},
+"inoculation loop": {
+"field": "Biologi",
+"nb": "podeøse"
+},
+"input": {
+"field": "IT",
+"nb": "inndata"
+},
+"inquisitive": {
+"field": null,
+"nb": "nyfiken"
+},
+"instant payment": {
+"field": "Bank og finans",
+"nb": "straksbetaling"
+},
+"instantaneous": {
+"field": "Matematikk",
+"nb": "momentan"
+},
+"insubordination": {
+"field": "Militær og forsvar",
+"nb": "ordrenekt"
+},
+"insurance policy": {
+"field": "Bank og finans",
+"nb": "forsikringspolise"
+},
+"integration by parts": {
+"field": "Matematikk",
+"nb": "delvis integrasjon"
+},
+"intelligence": {
+"field": "Militær og forsvar",
+"nb": "etterretning"
+},
+"intercept": {
+"field": "Matematikk",
+"nb": "skjæringspunkt"
+},
+"interchangeable": {
+"field": null,
+"nb": "utskiftbar"
+},
+"interface": {
+"field": "IT",
+"nb": "grensesnitt"
+},
+"interpreter": {
+"field": "IT",
+"nb": "kommandotolk"
+},
+"intruder": {
+"field": null,
+"nb": "inntrenger"
+},
+"intrusive": {
+"field": null,
+"nb": "inngripende"
+},
+"inventive": {
+"field": null,
+"nb": "oppfinnsom"
+},
+"investee": {
+"field": "Bank og finans",
+"nb": "investeringsobjekt"
+},
+"invoke": {
+"field": null,
+"nb": "utløse"
+},
+"iris": {
+"field": "Biologi",
+"nb": "regnbuehinne"
+},
+"ironclad": {
+"field": "Militær og forsvar",
+"nb": "panserskip"
+},
+"irrefutable": {
+"field": null,
+"nb": "ugjendrivelig"
+},
+"irrevocable": {
+"field": null,
+"nb": "ugjenkallelig"
+},
+"issue": {
+"field": null,
+"nb": "utstede"
+},
+"jack-in-the-box": {
+"field": "Spill og leker",
+"nb": "troll i eske"
+},
+"jetlag": {
+"field": null,
+"nb": "jetsjuke"
+},
+"jinx": {
+"field": null,
+"nb": "tvilstippe"
+},
+"jocular": {
+"field": null,
+"nb": "spøkefull"
+},
+"join": {
+"field": "IT",
+"nb": "skjøt"
+},
+"joint distribution": {
+"field": "Matematikk",
+"nb": "simultanfordeling"
+},
+"joint effort": {
+"field": "Organisasjon og ledelse",
+"nb": "fellesinnsats"
+},
+"joint venture": {
+"field": null,
+"nb": "felles foretak"
+},
+"juggling": {
+"field": null,
+"nb": "Sjonglering"
+},
+"juxtapose": {
+"field": null,
+"nb": "stille side om side (for sammenlikning)"
+},
+"juxtaposition": {
+"field": "Film og teater",
+"nb": "Sammenstilling"
+},
+"keep": {
+"field": null,
+"nb": "borgtårn"
+},
+"kestrel": {
+"field": "Biologi",
+"nb": "tårnfalk"
+},
+"key": {
+"field": "Musikk",
+"nb": "toneart"
+},
+"key performance indicator": {
+"field": "Ytelse",
+"nb": "nøkkeltall"
+},
+"key person risk": {
+"field": "Organisasjon og ledelse",
+"nb": "trikkefaktor"
+},
+"key result": {
+"field": "Organisasjon og ledelse",
+"nb": "nøkkelresultat"
+},
+"keyboard": {
+"field": "IT",
+"nb": "tastatur"
+},
+"keyhole surgery": {
+"field": "Medisin og helse",
+"nb": "kikkhullskirurgi"
+},
+"keynote": {
+"field": "Organisasjon og ledelse",
+"nb": "hovedinnlegg"
+},
+"keynote speaker": {
+"field": "Organisasjon og ledelse",
+"nb": "hovedforedragsholder"
+},
+"kick-off": {
+"field": null,
+"nb": "avspark"
+},
+"kill two birds with one stone": {
+"field": null,
+"nb": "slå to fluer i en smekk"
+},
+"kindness": {
+"field": null,
+"nb": "vennlighet"
+},
+"kingside": {
+"field": "Spill og leker",
+"nb": "kongefløy"
+},
+"knight": {
+"field": "Spill og leker",
+"nb": "springer"
+},
+"knitpick": {
+"field": null,
+"nb": "flisespikkeri"
+},
+"know-how": {
+"field": null,
+"nb": "sakkunnskap"
+},
+"kotiryssä": {
+"field": "Samfunnsfag",
+"nb": "husrusser"
+},
+"label": {
+"field": null,
+"nb": "etikett"
+},
+"lagomorph": {
+"field": "Biologi",
+"nb": "haredyr"
+},
+"lagresse": {
+"field": null,
+"nb": "rundhåndethet"
+},
+"laissez-faire": {
+"field": null,
+"nb": "skure-og-gå"
+},
+"lampoon": {
+"field": null,
+"nb": "gjøre narr av"
+},
+"landing page": {
+"field": null,
+"nb": "landingsside"
+},
+"landing slope": {
+"field": "Sport og idrett",
+"nb": "unnarenn"
+},
+"languish": {
+"field": null,
+"nb": "vansmekte"
+},
+"lard": {
+"field": "Mat og næringsmidler",
+"nb": "smult"
+},
+"larssen sheet piling": {
+"field": "Bygg- og anleggsteknikk",
+"nb": "spunting"
+},
+"lathe": {
+"field": "Håndverksfag",
+"nb": "dreiebenk"
+},
+"launch vehicle": {
+"field": "Romfart",
+"nb": "bærerakett"
+},
+"lay bare": {
+"field": null,
+"nb": "blottlegge"
+},
+"lay the table": {
+"field": null,
+"nb": "dekke på"
+},
+"leadership": {
+"field": "Organisasjon og ledelse",
+"nb": "lederskap"
+},
+"leading idea": {
+"field": null,
+"nb": "kongstanke"
+},
+"lean": {
+"field": null,
+"nb": "slank"
+},
+"lean production": {
+"field": "Arbeidsliv",
+"nb": "slank produksjon"
+},
+"leap of faith": {
+"field": "Religion og filosofi",
+"nb": "kvantesprang"
+},
+"leather burnisher": {
+"field": "Kunst og håndverk",
+"nb": "kantpolertre"
+},
+"lectern": {
+"field": null,
+"nb": "talerstol"
+},
+"leeway": {
+"field": null,
+"nb": "slingringsmonn"
+},
+"left join": {
+"field": "IT",
+"nb": "venstreskjøt"
+},
+"legacy": {
+"field": null,
+"nb": "ettermæle"
+},
+"legendary": {
+"field": null,
+"nb": "sagnomsust"
+},
+"letter of marque": {
+"field": "Militær og forsvar",
+"nb": "kaperbrev"
+},
+"leyman": {
+"field": null,
+"nb": "lekmann"
+},
+"lido": {
+"field": null,
+"nb": "utendørs badehus"
+},
+"lien": {
+"field": "Jus",
+"nb": "heftelse"
+},
+"life cycle analysis": {
+"field": "Bærekraft",
+"nb": "livsløpsanalyse"
+},
+"likelihood": {
+"field": "Matematikk",
+"nb": "rimelighet"
+},
+"limelight": {
+"field": null,
+"nb": "rampelys"
+},
+"line of business": {
+"field": "Økonomi og næringsliv",
+"nb": "bransje"
+},
+"linger": {
+"field": null,
+"nb": "dvele"
+},
+"lingonberry": {
+"field": "Biologi",
+"nb": "tyttebær"
+},
+"lining": {
+"field": "Håndverksfag",
+"nb": "utforing"
+},
+"link/hyperlink": {
+"field": "IT",
+"nb": "lenke"
+},
+"literacy": {
+"field": "Språk og litteratur",
+"nb": "språkkyndighet"
+},
+"literary device": {
+"field": "Språk og litteratur",
+"nb": "litterært virkemiddel"
+},
+"live": {
+"field": null,
+"nb": "sanntid-"
+},
+"loam": {
+"field": "Geologi",
+"nb": "leirjord"
+},
+"lodger": {
+"field": null,
+"nb": "leieboer"
+},
+"loot": {
+"field": "Spill og leker",
+"nb": "plyndregods"
+},
+"lord high constable": {
+"field": null,
+"nb": "riksmarsk"
+},
+"lord of the rings": {
+"field": "Fiksjon",
+"nb": "Ringenes herre"
+},
+"lore": {
+"field": "Spill og leker",
+"nb": "lærdom"
+},
+"lost and found": {
+"field": null,
+"nb": "hittegods "
+},
+"low code": {
+"field": "Programmering",
+"nb": "lavkode"
+},
+"ludo bagman": {
+"field": "Fiksjon",
+"nb": "Ludo Humbag"
+},
+"lummox": {
+"field": null,
+"nb": "kløne"
+},
+"maceration": {
+"field": "Mat og næringsmidler",
+"nb": "maserasjon"
+},
+"machine learning": {
+"field": "IT",
+"nb": "maskinlæring"
+},
+"mainframe": {
+"field": "IT",
+"nb": "stormaskin"
+},
+"maintain": {
+"field": null,
+"nb": "vedlikeholde"
+},
+"maintenance": {
+"field": null,
+"nb": "vedlikehold"
+},
+"major key": {
+"field": "Musikk",
+"nb": "durtoneart"
+},
+"make sense": {
+"field": null,
+"nb": "gi mening"
+},
+"malcontent": {
+"field": null,
+"nb": "misnøye"
+},
+"malware": {
+"field": "IT",
+"nb": "skadevare"
+},
+"man-year": {
+"field": null,
+"nb": "årsverk"
+},
+"management": {
+"field": "Organisasjon og ledelse",
+"nb": "ledelse"
+},
+"mandatory": {
+"field": null,
+"nb": "obligatorisk"
+},
+"mansplaining": {
+"field": "Kommunikasjon",
+"nb": "manneforklaring"
+},
+"map": {
+"field": "Matematikk",
+"nb": "avbildning"
+},
+"mare": {
+"field": "Biologi",
+"nb": "hoppe"
+},
+"marine cybernetics": {
+"field": "Maritime fag",
+"nb": "Marin kybernetikk"
+},
+"marketing": {
+"field": "Økonomi og næringsliv",
+"nb": "markedsføring"
+},
+"marquise": {
+"field": "Samfunnsfag",
+"nb": "marki"
+},
+"marshal": {
+"field": null,
+"nb": "marsk"
+},
+"masonry heater": {
+"field": "Bygg og anlegg",
+"nb": "kakkelovn"
+},
+"master": {
+"field": "IT",
+"nb": "mester"
+},
+"master data": {
+"field": "Data",
+"nb": "grunndata"
+},
+"master of ceremonies": {
+"field": null,
+"nb": "konferansier"
+},
+"masterclass": {
+"field": "Utdanning",
+"nb": "mesterlære"
+},
+"masterpiece": {
+"field": "Håndverksfag",
+"nb": "mesterstykke"
+},
+"mayfly": {
+"field": "Biologi",
+"nb": "døgnflue"
+},
+"maze": {
+"field": null,
+"nb": "irrgang"
+},
+"mechanical advantage": {
+"field": "Fysikk",
+"nb": "mekanisk fordel"
+},
+"medley": {
+"field": "Musikk",
+"nb": "potpurri"
+},
+"meet and greet": {
+"field": null,
+"nb": "bli-kjent-fest"
+},
+"megalomania": {
+"field": null,
+"nb": "stormannsgalskap"
+},
+"mend": {
+"field": null,
+"nb": "bøte på"
+},
+"mercenary": {
+"field": "Militær og forsvar",
+"nb": "leiesoldat"
+},
+"mercy": {
+"field": "Religion og filosofi",
+"nb": "barmhjertighet"
+},
+"merge conflict": {
+"field": "IT",
+"nb": "flettekonflikt"
+},
+"merlin": {
+"field": "Biologi",
+"nb": "dvergfalk"
+},
+"metric": {
+"field": "Matematikk",
+"nb": "metrikk"
+},
+"metrics": {
+"field": "Data",
+"nb": "måltall"
+},
+"micro management": {
+"field": "Organisasjon og ledelse",
+"nb": "detaljstyring"
+},
+"microservice": {
+"field": "IT",
+"nb": "mikrotjenest"
+},
+"middleware": {
+"field": "IT",
+"nb": "mellomvare"
+},
+"midwife": {
+"field": "Medisin og helse",
+"nb": "jordmor"
+},
+"millenium falcon": {
+"field": "Fiksjon",
+"nb": "Tusenårsfalken"
+},
+"minerva mcgonagall": {
+"field": "Fiksjon",
+"nb": "Minerva McSnurp"
+},
+"minion": {
+"field": null,
+"nb": "lakei"
+},
+"minor key": {
+"field": "Musikk",
+"nb": "molltoneart"
+},
+"minutiae": {
+"field": null,
+"nb": "detaljer"
+},
+"mirage": {
+"field": "Fysikk",
+"nb": "luftspeiling"
+},
+"mirepoix": {
+"field": "Mat og næringsmidler",
+"nb": "mirepoix"
+},
+"mismatch": {
+"field": null,
+"nb": "uoverensstemmelse"
+},
+"mitigate": {
+"field": null,
+"nb": "avbøte"
+},
+"mitigation": {
+"field": "Organisasjon og ledelse",
+"nb": "skadebegrensning"
+},
+"mitre": {
+"field": "Religion og filosofi",
+"nb": "bispelue"
+},
+"mixed methods": {
+"field": "Statsvitenskap",
+"nb": "metodetriangulering"
+},
+"mob programming": {
+"field": "IT",
+"nb": "pølprogging"
+},
+"mockingbird": {
+"field": "Biologi",
+"nb": "spottefugl"
+},
+"modulate": {
+"field": "Musikk",
+"nb": "modulere"
+},
+"molded": {
+"field": null,
+"nb": "støpt"
+},
+"molding": {
+"field": null,
+"nb": "listverk"
+},
+"momentum": {
+"field": "Fysikk",
+"nb": "bevegelsesmengde"
+},
+"monorepo": {
+"field": "Data",
+"nb": "enkeltkolleksjon"
+},
+"mooring": {
+"field": "Sjøfart",
+"nb": "fortøyning"
+},
+"morning-after pill": {
+"field": "Medisin og helse",
+"nb": "angrepille"
+},
+"mortar": {
+"field": "Håndverksfag",
+"nb": "mørtel"
+},
+"mortgage": {
+"field": "Bank og finans",
+"nb": "pantsette"
+},
+"mot": {
+"field": "Jus",
+"nb": "EU-kontroll"
+},
+"mother sauce": {
+"field": "Mat og næringsmidler",
+"nb": "grunnsaus"
+},
+"multitasking": {
+"field": null,
+"nb": "Fleroppgavekjøring"
+},
+"mundane": {
+"field": null,
+"nb": "dagligdags"
+},
+"music box": {
+"field": "Musikk",
+"nb": "spilledåse"
+},
+"mutable": {
+"field": "IT",
+"nb": "muterbar"
+},
+"mute": {
+"field": "Teknologi",
+"nb": "dempe"
+},
+"mutually exclusive": {
+"field": "Statistikk",
+"nb": "gjensidig utelukkende"
+},
+"natural language processing": {
+"field": "IT",
+"nb": "naturspråkprosessering"
+},
+"needlecast": {
+"field": "Fiksjon",
+"nb": "innbrodere"
+},
+"nefarious": {
+"field": null,
+"nb": "ondskapsfull"
+},
+"neglect": {
+"field": null,
+"nb": "forsømmelse"
+},
+"negotiate": {
+"field": "Organisasjon og ledelse",
+"nb": "forhandle"
+},
+"neither": {
+"field": null,
+"nb": "verken"
+},
+"neuronal avalance": {
+"field": "Biologi",
+"nb": "nevronskred"
+},
+"new public management": {
+"field": "Økonomi og næringsliv",
+"nb": "markedsøkonomi i offentlig sektor"
+},
+"new year's resolution": {
+"field": null,
+"nb": "nyttårsforsett"
+},
+"niffler": {
+"field": "Fiksjon",
+"nb": "småtler"
+},
+"nightshade": {
+"field": "Biologi",
+"nb": "belladonna"
+},
+"nimble": {
+"field": "Medisin og helse",
+"nb": "spenstig"
+},
+"non-breaking space": {
+"field": "IT",
+"nb": "hardt mellomrom"
+},
+"non-conformity": {
+"field": null,
+"nb": "avvik"
+},
+"nooks and crannies": {
+"field": null,
+"nb": "kriker og kroker"
+},
+"northern highbush blueberry": {
+"field": "Biologi",
+"nb": "hageblåbær"
+},
+"notification": {
+"field": "Teknologi",
+"nb": "varsel"
+},
+"notification badge": {
+"field": "IT",
+"nb": "tyttebær"
+},
+"nozzle": {
+"field": "Mekanikk",
+"nb": "dyse"
+},
+"nucleation": {
+"field": "Kjemi",
+"nb": "kimdannelse"
+},
+"nugget": {
+"field": null,
+"nb": "gullkorn"
+},
+"number crunching": {
+"field": "Matematikk",
+"nb": "tallknusing"
+},
+"nyhetsfeed": {
+"field": "Journalistikk",
+"nb": "nyhetsstrøm"
+},
+"obfuscate": {
+"field": "Data",
+"nb": "tilsløre"
+},
+"object": {
+"field": "IT",
+"nb": "objekt"
+},
+"objectives and key results": {
+"field": "Organisasjon og ledelse",
+"nb": "mål og nøkkelresultater"
+},
+"obligation": {
+"field": null,
+"nb": "forpliktelse"
+},
+"offboarding": {
+"field": "Organisasjon og ledelse",
+"nb": "avmønstring"
+},
+"offence": {
+"field": null,
+"nb": "anstøt"
+},
+"offer": {
+"field": "Økonomi og næringsliv",
+"nb": "tilbud"
+},
+"offshore": {
+"field": null,
+"nb": "utaskjærs"
+},
+"oil treatment": {
+"field": null,
+"nb": "Oljebehandling"
+},
+"omen": {
+"field": null,
+"nb": "jærtegn"
+},
+"on tenterhooks": {
+"field": null,
+"nb": "sitte på nåler"
+},
+"on-prem data": {
+"field": "Data",
+"nb": "kjellerdata"
+},
+"onboarding": {
+"field": "Organisasjon og ledelse",
+"nb": "påmønstring"
+},
+"one-night stand": {
+"field": "Selskapsliv",
+"nb": "engangsligg"
+},
+"one-to-many line": {
+"field": "IT",
+"nb": "kråkefot"
+},
+"open source": {
+"field": "IT",
+"nb": "lage med åpen kildekode"
+},
+"operation": {
+"field": "Kjemi",
+"nb": "drift"
+},
+"opex": {
+"field": null,
+"nb": "driftskostnad"
+},
+"optical character recognition": {
+"field": "IT",
+"nb": "optisk tegnkjengkjenning"
+},
+"ordeal": {
+"field": null,
+"nb": "prøvelse"
+},
+"origin": {
+"field": "Matematikk",
+"nb": "origo"
+},
+"orlop deck": {
+"field": "Sjøfart",
+"nb": "trossdekk"
+},
+"ornate": {
+"field": null,
+"nb": "kunstferdig"
+},
+"orphan": {
+"field": "Kunst og håndverk",
+"nb": "horunge"
+},
+"out of pitch": {
+"field": "Musikk",
+"nb": "falskt"
+},
+"outage": {
+"field": null,
+"nb": "brudd"
+},
+"outcome": {
+"field": "Matematikk",
+"nb": "utfall"
+},
+"outer join": {
+"field": "IT",
+"nb": "fullskjøt"
+},
+"outer rim": {
+"field": "Fiksjon",
+"nb": "ytre randsone"
+},
+"outlier": {
+"field": "Matematikk",
+"nb": "ekstremverdi"
+},
+"output": {
+"field": "IT",
+"nb": "utdata"
+},
+"outsource": {
+"field": "Økonomi og næringsliv",
+"nb": "utkontraktere"
+},
+"over-engineered": {
+"field": null,
+"nb": "overutviklet"
+},
+"overfitting": {
+"field": "IT",
+"nb": "overtilpassing"
+},
+"overhead": {
+"field": null,
+"nb": "oppstartskostnad"
+},
+"overhead cost": {
+"field": "Økonomi og næringsliv",
+"nb": "oppstartskostnad"
+},
+"overkill": {
+"field": "Språk og litteratur",
+"nb": "overdrivelse"
+},
+"overload": {
+"field": "IT",
+"nb": "overlagre"
+},
+"overnight oats": {
+"field": "Mat og næringsmidler",
+"nb": "kjøleskapsgrøt"
+},
+"override": {
+"field": "IT",
+"nb": "overstyre"
+},
+"ovule": {
+"field": "Biologi",
+"nb": "frøemne"
+},
+"pacer": {
+"field": "Sport og idrett",
+"nb": "hare"
+},
+"package repository": {
+"field": "IT",
+"nb": "pakkebrønn"
+},
+"packet": {
+"field": "IT",
+"nb": "pakke"
+},
+"padding": {
+"field": "IT",
+"nb": "polstring"
+},
+"paddock": {
+"field": null,
+"nb": "havnehage"
+},
+"padlock": {
+"field": null,
+"nb": "hengelås"
+},
+"pageant": {
+"field": null,
+"nb": "festopptog"
+},
+"paginator": {
+"field": "IT",
+"nb": "sidevelger"
+},
+"panacea": {
+"field": null,
+"nb": "vidunderkur"
+},
+"paper jam": {
+"field": "IT",
+"nb": "papirstopp"
+},
+"parallel park": {
+"field": "Samferdsel",
+"nb": "lukeparkere"
+},
+"parapet": {
+"field": "Militær og forsvar",
+"nb": "brystvern"
+},
+"parboil": {
+"field": "Mat og næringsmidler",
+"nb": "forvelle"
+},
+"parchment paper": {
+"field": "Mat og næringsmidler",
+"nb": "bakepapir"
+},
+"parlor game": {
+"field": null,
+"nb": "selskapslek"
+},
+"parseltongue": {
+"field": "Fiksjon",
+"nb": "ormtunge"
+},
+"parsimony": {
+"field": null,
+"nb": "sparsomhet"
+},
+"parsley": {
+"field": "Mat og næringsmidler",
+"nb": "persille"
+},
+"parsnip": {
+"field": "Mat og næringsmidler",
+"nb": "pastinakk"
+},
+"passion": {
+"field": null,
+"nb": "lidenskap"
+},
+"passionate": {
+"field": null,
+"nb": "lidenskapelig"
+},
+"path": {
+"field": "IT",
+"nb": "sti"
+},
+"patronus": {
+"field": "Fiksjon",
+"nb": "skytsverge"
+},
+"pawn": {
+"field": "Spill og leker",
+"nb": "bonde "
+},
+"payload": {
+"field": null,
+"nb": "nyttelast"
+},
+"payment excemption": {
+"field": "Bank og finans",
+"nb": "avdragsfrihet"
+},
+"peace dividend": {
+"field": "Militær og forsvar",
+"nb": "fredsdividende"
+},
+"peer-reviewed": {
+"field": "Forskning og vitenskap",
+"nb": "fagfellevurdert"
+},
+"peer-to-peer network": {
+"field": "IT",
+"nb": "likemannsnettverk"
+},
+"pejorative": {
+"field": null,
+"nb": "nedsettende"
+},
+"penchant": {
+"field": null,
+"nb": "hang"
+},
+"penny-farthing": {
+"field": null,
+"nb": "veltepetter"
+},
+"pensieve": {
+"field": "Fiksjon",
+"nb": "tanketank"
+},
+"peregrination": {
+"field": null,
+"nb": "vandring"
+},
+"peregrine falcon": {
+"field": "Biologi",
+"nb": "vandrefalk"
+},
+"performance": {
+"field": null,
+"nb": "ytelse"
+},
+"perilous": {
+"field": null,
+"nb": "farefull"
+},
+"perimeter": {
+"field": "Militær og forsvar",
+"nb": "kringvern"
+},
+"perishable": {
+"field": "Mat og næringsmidler",
+"nb": "ferskvare"
+},
+"perjury": {
+"field": "Jus",
+"nb": "mened"
+},
+"perlator": {
+"field": "Håndverksfag",
+"nb": "strålesamler"
+},
+"personal attack alarm": {
+"field": "Jus",
+"nb": "voldsalarm"
+},
+"persuade": {
+"field": "Retorikk",
+"nb": "overtale"
+},
+"pet peeve": {
+"field": null,
+"nb": "kjepphest"
+},
+"peter pettigrew": {
+"field": "Fiksjon",
+"nb": "Petter Pittelpytt"
+},
+"pew": {
+"field": "Religion og filosofi",
+"nb": "kirkebenk"
+},
+"pewter": {
+"field": "Materialteknologi",
+"nb": "hardtinn"
+},
+"philosopher's stone": {
+"field": "Religion og filosofi",
+"nb": "de vises stein"
+},
+"phishing": {
+"field": "IT",
+"nb": "nettfisking"
+},
+"phrasebook": {
+"field": null,
+"nb": "Parlør"
+},
+"pick-up bar": {
+"field": "Musikk",
+"nb": "opptakt"
+},
+"pig iron": {
+"field": "Kjemi",
+"nb": "råjern"
+},
+"pigpen": {
+"field": null,
+"nb": "svinesti"
+},
+"pilgrimage": {
+"field": null,
+"nb": "pilegrimsferd"
+},
+"pincer maneuver": {
+"field": "Militær og forsvar",
+"nb": "knipetangsmanøver"
+},
+"pine marten": {
+"field": "Biologi",
+"nb": "mår"
+},
+"pinnacle": {
+"field": null,
+"nb": "høydepunkt"
+},
+"pinned": {
+"field": "Spill og leker",
+"nb": "bundet"
+},
+"pipe-weed": {
+"field": "Fiksjon",
+"nb": "pipeurt"
+},
+"pipeline": {
+"field": "Økonomi og næringsliv",
+"nb": "datasamlebånd"
+},
+"pitch": {
+"field": "Økonomi og næringsliv",
+"nb": "salgsfremstøt"
+},
+"pitfall": {
+"field": null,
+"nb": "fallgruve"
+},
+"pity": {
+"field": null,
+"nb": "medlidenhet"
+},
+"placeholder": {
+"field": null,
+"nb": "plassholder"
+},
+"plaice": {
+"field": "Biologi",
+"nb": "rødspette"
+},
+"planning": {
+"field": "Organisasjon og ledelse",
+"nb": "planlegging"
+},
+"plethora": {
+"field": "Klassiske språk",
+"nb": "overflod"
+},
+"plight": {
+"field": null,
+"nb": "knipe"
+},
+"plimming": {
+"field": null,
+"nb": "trutning"
+},
+"plugin": {
+"field": "IT",
+"nb": "programvareutvidelse"
+},
+"plunger": {
+"field": "Bygg- og anleggsteknikk",
+"nb": "avløpspumpe"
+},
+"plywood": {
+"field": "Håndverksfag",
+"nb": "kryssfiner"
+},
+"poacher": {
+"field": null,
+"nb": "krypskytter"
+},
+"pocket protector": {
+"field": null,
+"nb": "pennelomme"
+},
+"pod": {
+"field": "Biologi",
+"nb": "pode"
+},
+"polite": {
+"field": null,
+"nb": "høflig"
+},
+"poll": {
+"field": null,
+"nb": "spørre"
+},
+"porbeagle": {
+"field": "Biologi",
+"nb": "håbrann"
+},
+"port": {
+"field": "IT",
+"nb": "portere"
+},
+"portable": {
+"field": "Teknologi",
+"nb": "bærbar"
+},
+"portkey": {
+"field": "Fiksjon",
+"nb": "flyttnøkkel"
+},
+"position": {
+"field": "Spill og leker",
+"nb": "stilling"
+},
+"post mortem": {
+"field": "IT",
+"nb": "likskue"
+},
+"pot roast": {
+"field": "Mat og næringsmidler",
+"nb": "grytesteik"
+},
+"potassium": {
+"field": "Kjemi",
+"nb": "kalium"
+},
+"potluck": {
+"field": "Mat og næringsmidler",
+"nb": "spleisefest"
+},
+"power": {
+"field": "Matematikk",
+"nb": "teststyrke"
+},
+"power bank": {
+"field": "Elektronikk",
+"nb": "nødlader"
+},
+"power game": {
+"field": null,
+"nb": "maktspill"
+},
+"powerhouse": {
+"field": null,
+"nb": "maktfaktor"
+},
+"powerlessness": {
+"field": "Jus",
+"nb": "avmakt"
+},
+"powers that be": {
+"field": "Samfunnsfag",
+"nb": "styresmaktene"
+},
+"pre-approval letter": {
+"field": "Bank og finans",
+"nb": "finansieringsbevis"
+},
+"preamp": {
+"field": "Musikk",
+"nb": "forforsterker"
+},
+"precautionary principle": {
+"field": "Bærekraft",
+"nb": "føre-var-prinsippet"
+},
+"preceeding encumbrance": {
+"field": "Bank og finans",
+"nb": "foranstående heftelser"
+},
+"prechorus": {
+"field": "Musikk",
+"nb": "stikk"
+},
+"preconception": {
+"field": "Psykologi",
+"nb": "forutinntatthet"
+},
+"precursor": {
+"field": "Kjemi",
+"nb": "forløper"
+},
+"predator": {
+"field": "Biologi",
+"nb": "rovdyr"
+},
+"predict": {
+"field": "Matematikk",
+"nb": "fremskrive"
+},
+"predictive maintenance": {
+"field": "Industri",
+"nb": "prognosevedlikehold"
+},
+"prejudice": {
+"field": "Psykologi",
+"nb": "fordom"
+},
+"prelude": {
+"field": "Musikk",
+"nb": "preludium"
+},
+"premium-paid flat": {
+"field": "Bank og finans",
+"nb": "borettslagsleilighet"
+},
+"premonition": {
+"field": null,
+"nb": "forutanelse"
+},
+"prerequisite": {
+"field": null,
+"nb": "forutsetning"
+},
+"prerogative": {
+"field": null,
+"nb": "fortrinnsrett"
+},
+"pretender": {
+"field": null,
+"nb": "tronfordrer"
+},
+"prey": {
+"field": "Biologi",
+"nb": "byttedyr"
+},
+"price gouging": {
+"field": "Økonomi og næringsliv",
+"nb": "prisjekking"
+},
+"prince consort": {
+"field": null,
+"nb": "prinsgemal"
+},
+"principal engineer": {
+"field": "Ingeniørvitenskap",
+"nb": "overingeniør"
+},
+"principal investigator": {
+"field": null,
+"nb": "forskningsleder"
+},
+"privacy": {
+"field": "Jus",
+"nb": "personvern"
+},
+"private": {
+"field": null,
+"nb": "me if "
+},
+"privateer": {
+"field": "Militær og forsvar",
+"nb": "kaperskip"
+},
+"privateering": {
+"field": "Militær og forsvar",
+"nb": "kaperfart"
+},
+"probability": {
+"field": "Matematikk",
+"nb": "sannsynlighet"
+},
+"probability of default": {
+"field": "Bank og finans",
+"nb": "misligholdssannsynlighet"
+},
+"probe": {
+"field": "Forskning og vitenskap",
+"nb": "sonde"
+},
+"procurement": {
+"field": "Organisasjon og ledelse",
+"nb": "innkjøp"
+},
+"product backlog": {
+"field": "Organisasjon og ledelse",
+"nb": "produktkø"
+},
+"product manager": {
+"field": null,
+"nb": "produktleder"
+},
+"product owner": {
+"field": "Organisasjon og ledelse",
+"nb": "produkteier"
+},
+"programmable logic controller": {
+"field": "Kybernetikk",
+"nb": "programmerbar logisk styring"
+},
+"promotion": {
+"field": "Spill og leker",
+"nb": "bondeforvandling"
+},
+"prompt": {
+"field": "IT",
+"nb": "ledetekst"
+},
+"proof of concept": {
+"field": "Forskning og vitenskap",
+"nb": "konseptbevis"
+},
+"proof of financing": {
+"field": "Bank og finans",
+"nb": "finansieringsbevis"
+},
+"proof-of-work": {
+"field": "Matematikk",
+"nb": "arbeidsbevis"
+},
+"proper function": {
+"field": "Matematikk",
+"nb": "anstendig funksjon"
+},
+"proper map": {
+"field": "Matematikk",
+"nb": "anstendig avbildning"
+},
+"proposal": {
+"field": null,
+"nb": "frieri"
+},
+"pros and cons": {
+"field": null,
+"nb": "fordeler og ulemper"
+},
+"protect": {
+"field": null,
+"nb": "beskytte"
+},
+"provenance": {
+"field": "IT",
+"nb": "herkomst"
+},
+"provide": {
+"field": null,
+"nb": "skaffe til veie"
+},
+"providence": {
+"field": "Religion og filosofi",
+"nb": "Forsynet"
+},
+"prurient": {
+"field": null,
+"nb": "lysten"
+},
+"pub crawl": {
+"field": "Selskapsliv",
+"nb": "pubrunde"
+},
+"public good": {
+"field": null,
+"nb": "fellesgode"
+},
+"publicity": {
+"field": "Salg og markedsføring",
+"nb": "blest"
+},
+"puerile": {
+"field": null,
+"nb": "barnaktig"
+},
+"pull request": {
+"field": "IT",
+"nb": "endringsforespørsel"
+},
+"pull-up resistor": {
+"field": "Elektronikk",
+"nb": "opptrekksmotstand"
+},
+"pundit": {
+"field": "Samfunnsfag",
+"nb": "forståsegpåer"
+},
+"puppet": {
+"field": null,
+"nb": "marionett"
+},
+"purview": {
+"field": null,
+"nb": "område"
+},
+"pyrrhic victory": {
+"field": null,
+"nb": "pyrrhosseier"
+},
+"qualm": {
+"field": null,
+"nb": "kval"
+},
+"quarry": {
+"field": "Industri",
+"nb": "dagbrudd"
+},
+"quartering": {
+"field": "Militær og forsvar",
+"nb": "forlegning"
+},
+"queef": {
+"field": "Medisin og helse",
+"nb": "fittefis"
+},
+"queen dowager": {
+"field": null,
+"nb": "enkedronning"
+},
+"quenching": {
+"field": "Materialteknologi",
+"nb": "bråkjøling"
+},
+"query": {
+"field": "Data",
+"nb": "spørring"
+},
+"query language": {
+"field": "IT",
+"nb": "spørrespråk"
+},
+"quest": {
+"field": null,
+"nb": "tokt"
+},
+"quince": {
+"field": "Mat og næringsmidler",
+"nb": "kvede"
+},
+"race": {
+"field": null,
+"nb": "kappløp"
+},
+"race condition": {
+"field": "IT",
+"nb": "datakappløp"
+},
+"race to the bottom": {
+"field": "Samfunnsvitenskap ",
+"nb": "Kappløp mot bunnen "
+},
+"raid": {
+"field": "Spill og leker",
+"nb": "tokt"
+},
+"ralph loop": {
+"field": "IT",
+"nb": "Rolfløkke"
+},
+"rampart": {
+"field": "Militær og forsvar",
+"nb": "festningsvoll"
+},
+"random event": {
+"field": "Matematikk",
+"nb": "tilfeldig hendelse"
+},
+"random variable": {
+"field": "Matematikk",
+"nb": "stokastisk variabel"
+},
+"ranger": {
+"field": "Fiksjon",
+"nb": "ferdamann"
+},
+"ransid": {
+"field": "Mat og næringsmidler",
+"nb": "harsk"
+},
+"ransom": {
+"field": null,
+"nb": "løsepenger"
+},
+"ransomware": {
+"field": "IT",
+"nb": "løsepengevirus"
+},
+"rant": {
+"field": null,
+"nb": "klagesang"
+},
+"rapier": {
+"field": null,
+"nb": "kårde"
+},
+"raspberry": {
+"field": "Biologi",
+"nb": "bringebær"
+},
+"ratchet": {
+"field": "Mekanikk",
+"nb": "skralle"
+},
+"ray tracing ": {
+"field": "IT",
+"nb": "strålesporing"
+},
+"real estate": {
+"field": "Bank og finans",
+"nb": "fast eiendom"
+},
+"rebellion": {
+"field": null,
+"nb": "opprør"
+},
+"reboiler": {
+"field": "Kjemi",
+"nb": "Omkoker"
+},
+"reboot": {
+"field": "IT",
+"nb": "omstarte"
+},
+"rebranding": {
+"field": null,
+"nb": "merkevarebytte"
+},
+"reciprocate": {
+"field": null,
+"nb": "gjengjelde"
+},
+"recite": {
+"field": "Språk og litteratur",
+"nb": "deklamere"
+},
+"reckless": {
+"field": null,
+"nb": "skjødesløs"
+},
+"reckoning": {
+"field": null,
+"nb": "oppgjørstime"
+},
+"recommend": {
+"field": null,
+"nb": "anbefale"
+},
+"reconcile": {
+"field": null,
+"nb": "forsone"
+},
+"recreate": {
+"field": null,
+"nb": "gjenskape"
+},
+"redcurrant": {
+"field": "Biologi",
+"nb": "hagerips"
+},
+"redundancy": {
+"field": "IT",
+"nb": "overflødighet"
+},
+"redundant": {
+"field": "IT",
+"nb": "overflødig"
+},
+"refactor": {
+"field": "IT",
+"nb": "refaktorere"
+},
+"reference": {
+"field": null,
+"nb": "skussmål"
+},
+"refresh": {
+"field": "IT",
+"nb": "relaste"
+},
+"refurbishment": {
+"field": null,
+"nb": "istandsettelse"
+},
+"reinforcement learning": {
+"field": "IT",
+"nb": "forsterkende læring"
+},
+"reinterpret": {
+"field": "Språk og litteratur",
+"nb": "gjendikte"
+},
+"remark": {
+"field": null,
+"nb": "bemerkning"
+},
+"renegade": {
+"field": "Militær og forsvar",
+"nb": "overløper"
+},
+"rent seeking": {
+"field": "Økonomi og næringsliv",
+"nb": "tilkaringsvirksomhet"
+},
+"repository": {
+"field": "IT",
+"nb": "oppbevaringssted"
+},
+"reprehensible": {
+"field": null,
+"nb": "kritikkverdig"
+},
+"request": {
+"field": null,
+"nb": "etterspørre"
+},
+"resilience": {
+"field": null,
+"nb": "motstandskraft"
+},
+"resleeving": {
+"field": "Fiksjon",
+"nb": "omslagsskifte"
+},
+"retail": {
+"field": "Økonomi og næringsliv",
+"nb": "detaljhandel"
+},
+"return of the king": {
+"field": "Fiksjon",
+"nb": "Atter en konge"
+},
+"reunion": {
+"field": "Fest og moro",
+"nb": "gjenforening"
+},
+"reverant": {
+"field": null,
+"nb": "gjenferd"
+},
+"reverend": {
+"field": "Religion og filosofi",
+"nb": "pastor"
+},
+"revert": {
+"field": null,
+"nb": "reversere"
+},
+"right join": {
+"field": "IT",
+"nb": "høyreskjøt"
+},
+"rings of powers": {
+"field": null,
+"nb": "Maktens ringer"
+},
+"ringwraith": {
+"field": "Fiksjon",
+"nb": "ringskrømt"
+},
+"riparian zone": {
+"field": "Geografi",
+"nb": "flommark"
+},
+"rite of passage": {
+"field": null,
+"nb": "dannelsesreise"
+},
+"rivendell": {
+"field": "Fiksjon",
+"nb": "Kløvendal"
+},
+"roadmap": {
+"field": "Organisasjon og ledelse",
+"nb": "veikart"
+},
+"rock fall": {
+"field": "Geologi",
+"nb": "steinsprang"
+},
+"rock slide": {
+"field": "Geologi",
+"nb": "steinras"
+},
+"rogue": {
+"field": null,
+"nb": "egenrådig"
+},
+"ronald weasley": {
+"field": "Fiksjon",
+"nb": "Ronny Wiltersen"
+},
+"rook": {
+"field": "Spill og leker",
+"nb": "tårn"
+},
+"roux": {
+"field": "Mat og næringsmidler",
+"nb": "jevning"
+},
+"rubeus hagrid": {
+"field": "Fiksjon",
+"nb": "Rubeus Gygrid"
+},
+"rumour service": {
+"field": null,
+"nb": "ryktebørs"
+},
+"sack of rome": {
+"field": "Historie",
+"nb": "plyndringen av Roma"
+},
+"sacrilege": {
+"field": "Religion og filosofi",
+"nb": "helligbrøde"
+},
+"sacrosanct": {
+"field": null,
+"nb": "ukrenkelig"
+},
+"safety measure": {
+"field": null,
+"nb": "sikkerhetsmekanisme"
+},
+"sage": {
+"field": "Mat og næringsmidler",
+"nb": "salvie"
+},
+"saithe": {
+"field": "Biologi",
+"nb": "sei"
+},
+"salesmanship": {
+"field": "Salg og markedsføring",
+"nb": "innsalg"
+},
+"sanctimonious": {
+"field": null,
+"nb": "skinnhellig"
+},
+"sanguine": {
+"field": null,
+"nb": "sangvinsk"
+},
+"sanity": {
+"field": null,
+"nb": "forstand"
+},
+"sawmill": {
+"field": "Industri",
+"nb": "sagbruk"
+},
+"scapegoat": {
+"field": null,
+"nb": "syndebukk"
+},
+"scheduling": {
+"field": "Arkitektur",
+"nb": "fredning"
+},
+"scheme": {
+"field": null,
+"nb": "smi renker"
+},
+"schooner": {
+"field": "Maritime fag",
+"nb": "skonnert"
+},
+"scope": {
+"field": "Bærekraft",
+"nb": "ramme"
+},
+"scouring pad": {
+"field": "Mat og næringsmidler",
+"nb": "oppvaskskrubb"
+},
+"screenshot": {
+"field": "IT",
+"nb": "skjermdump"
+},
+"scrum master": {
+"field": "Organisasjon og ledelse",
+"nb": "scrum-leder"
+},
+"scuppers": {
+"field": "Sjøfart",
+"nb": "spygatt"
+},
+"sea bream": {
+"field": "Biologi",
+"nb": "havkaruss"
+},
+"seabass": {
+"field": "Biologi",
+"nb": "havabbor"
+},
+"seabuckthorn": {
+"field": "Biologi",
+"nb": "tindved"
+},
+"sealed class": {
+"field": "IT",
+"nb": "forseglet klasse"
+},
+"sealed interface": {
+"field": "IT",
+"nb": "forseglet grensesnitt"
+},
+"seam allowance": {
+"field": "Kunst og håndverk",
+"nb": "sømrom"
+},
+"seam sealing tape": {
+"field": "Kunst og håndverk",
+"nb": "sømbånd"
+},
+"seamless": {
+"field": "Kunst og håndverk",
+"nb": "sømløs"
+},
+"second": {
+"field": "Musikk",
+"nb": "sekund"
+},
+"second nature": {
+"field": null,
+"nb": "refleks"
+},
+"secrecy": {
+"field": null,
+"nb": "hemmelighetskremmeri"
+},
+"secret customer": {
+"field": "Økonomi og næringsliv",
+"nb": "hemmelig kunde"
+},
+"security": {
+"field": "Bank og finans",
+"nb": "sikkerhet"
+},
+"seed fund": {
+"field": "Bank og finans",
+"nb": "såkornfond"
+},
+"segue": {
+"field": "Språk og litteratur",
+"nb": "sømløs overgang"
+},
+"segway": {
+"field": "Samferdsel",
+"nb": "ståhjuling"
+},
+"self-contained": {
+"field": null,
+"nb": "selvstendig"
+},
+"self-loathing": {
+"field": null,
+"nb": "selvforakt"
+},
+"seminal": {
+"field": null,
+"nb": "banebrytende"
+},
+"sensible": {
+"field": null,
+"nb": "vettig"
+},
+"serendipity": {
+"field": null,
+"nb": "lykketreff"
+},
+"serf": {
+"field": null,
+"nb": "livegen"
+},
+"sesame": {
+"field": "Mat og næringsmidler",
+"nb": "sesam"
+},
+"session": {
+"field": null,
+"nb": "økt"
+},
+"settlement": {
+"field": null,
+"nb": "bebyggelse"
+},
+"severus snape": {
+"field": "Fiksjon",
+"nb": "Severus Slur"
+},
+"shading language": {
+"field": "IT",
+"nb": "skyggespråk"
+},
+"shadow": {
+"field": "IT",
+"nb": "overskygge"
+},
+"shadowfax": {
+"field": "Fiksjon",
+"nb": "Skuggfaks"
+},
+"shearwater": {
+"field": "Biologi",
+"nb": "lire"
+},
+"sheet": {
+"field": "Data",
+"nb": "regneark"
+},
+"sheet music": {
+"field": "Musikk",
+"nb": "noter"
+},
+"shipyard": {
+"field": "Sjøfart",
+"nb": "verft"
+},
+"shit hits the fan": {
+"field": null,
+"nb": "Å gå (rett) vest"
+},
+"show of hands": {
+"field": null,
+"nb": "håndsopprekning"
+},
+"side quest": {
+"field": null,
+"nb": "sideeventyr"
+},
+"sidekick": {
+"field": "Fiksjon",
+"nb": "kompishelt"
+},
+"silence": {
+"field": null,
+"nb": "stillhet"
+},
+"simulated annealing": {
+"field": "IT",
+"nb": "simulert gløding"
+},
+"single-page application": {
+"field": "IT",
+"nb": "enkeltsideapplikasjon"
+},
+"sirius black": {
+"field": "Fiksjon",
+"nb": "Sirius Svaart"
+},
+"skeuomorphism": {
+"field": "Design",
+"nb": "skeuomorfisme"
+},
+"skewness": {
+"field": "Matematikk",
+"nb": "skjevhet"
+},
+"skippable": {
+"field": null,
+"nb": "kan hoppes over"
+},
+"skrewdriver": {
+"field": "Mekanikk",
+"nb": "skrutrekker"
+},
+"slave": {
+"field": null,
+"nb": "trell"
+},
+"sleeve": {
+"field": "Fiksjon",
+"nb": "omslag"
+},
+"slide": {
+"field": "Kommunikasjon",
+"nb": "lysbilde"
+},
+"slide deck": {
+"field": "Kommunikasjon",
+"nb": "lysbildemagasin"
+},
+"slide show": {
+"field": "Kommunikasjon",
+"nb": "lysbildefremvisning"
+},
+"slip plane": {
+"field": "Materialteknologi",
+"nb": "glideplan"
+},
+"slippery slope": {
+"field": "Retorikk",
+"nb": "skråplanargumentet"
+},
+"slur": {
+"field": "Musikk",
+"nb": "legatobue"
+},
+"smokescreen": {
+"field": null,
+"nb": "røykteppe"
+},
+"snare drum": {
+"field": "Musikk",
+"nb": "skarptromme"
+},
+"sneer": {
+"field": null,
+"nb": "hånflir"
+},
+"snooze": {
+"field": null,
+"nb": "slumre"
+},
+"social rejection": {
+"field": "Samfunnsfag",
+"nb": "utenforskap"
+},
+"socket wrench": {
+"field": "Mekanikk",
+"nb": "pipenøkkel"
+},
+"sodium": {
+"field": "Kjemi",
+"nb": "natrium"
+},
+"soft launch": {
+"field": "IT",
+"nb": "forsiktig utrulling "
+},
+"software": {
+"field": "IT",
+"nb": "programvare"
+},
+"software development kit (sdk)": {
+"field": "IT",
+"nb": "programvareutviklingspakke"
+},
+"solstice": {
+"field": "Astronomi",
+"nb": "solverv"
+},
+"solute": {
+"field": "Kjemi",
+"nb": "oppløst stoff"
+},
+"solvent": {
+"field": "Kjemi",
+"nb": "løsemiddel"
+},
+"sound bar": {
+"field": "Teknologi",
+"nb": "lydplanke"
+},
+"soundboard": {
+"field": "Musikk",
+"nb": "klangbunn"
+},
+"source code": {
+"field": "IT",
+"nb": "kildekode"
+},
+"source map": {
+"field": "IT",
+"nb": "kildekart"
+},
+"sourcing": {
+"field": null,
+"nb": "leverandørstrategi"
+},
+"sow": {
+"field": "Biologi",
+"nb": "purke"
+},
+"space port": {
+"field": "Rakettforskning",
+"nb": "rakettskytefelt"
+},
+"space shuttle": {
+"field": "Romfart",
+"nb": "romferge"
+},
+"spare": {
+"field": null,
+"nb": "skåne"
+},
+"spawn": {
+"field": null,
+"nb": "yngle"
+},
+"speaking terms": {
+"field": null,
+"nb": "talefot"
+},
+"spear phishing": {
+"field": "IT",
+"nb": "spydfisking"
+},
+"splinch": {
+"field": "Språk og litteratur",
+"nb": "splutsj"
+},
+"spoiler alert": {
+"field": null,
+"nb": "røpealarm"
+},
+"spotlight": {
+"field": null,
+"nb": "søkelys"
+},
+"spreadsheet": {
+"field": "Data",
+"nb": "regneark"
+},
+"spring equinox": {
+"field": "Astronomi",
+"nb": "vårjevndøgn"
+},
+"sprint backlog": {
+"field": "Organisasjon og ledelse",
+"nb": "sprintkø"
+},
+"sprint review": {
+"field": "Organisasjon og ledelse",
+"nb": "sprintgjennomgang"
+},
+"stack": {
+"field": "Fiksjon",
+"nb": "stabel"
+},
+"staff": {
+"field": "Organisasjon og ledelse",
+"nb": "stab"
+},
+"staff engineer": {
+"field": "Organisasjon og ledelse",
+"nb": "avdelingsingeniør"
+},
+"stake": {
+"field": null,
+"nb": "interesse"
+},
+"stakeholder": {
+"field": "Organisasjon og ledelse",
+"nb": "interessent"
+},
+"stalemate": {
+"field": "Spill og leker",
+"nb": "patt"
+},
+"stallion": {
+"field": "Biologi",
+"nb": "hingst"
+},
+"stand vigil": {
+"field": "Religion og filosofi",
+"nb": "holde vake"
+},
+"standby": {
+"field": "IT",
+"nb": "hvilemodus"
+},
+"standup": {
+"field": "Organisasjon og ledelse",
+"nb": "fot i bakken"
+},
+"state of the art": {
+"field": null,
+"nb": "Toppmoderne"
+},
+"stateful": {
+"field": "IT",
+"nb": "tilstandsrik"
+},
+"statement": {
+"field": "IT",
+"nb": "setning"
+},
+"static dispatch": {
+"field": "IT",
+"nb": "statisk binding"
+},
+"stern": {
+"field": "Maritime fag",
+"nb": "akterspeil"
+},
+"stern hawsepipes": {
+"field": "Sjøfart",
+"nb": "akterklys"
+},
+"stock exchange": {
+"field": "Bank og finans",
+"nb": "børs "
+},
+"stockfish": {
+"field": null,
+"nb": "tørrfisk"
+},
+"stone king crab": {
+"field": "Biologi",
+"nb": "trollkrabbe"
+},
+"stowaway": {
+"field": null,
+"nb": "blindpassasjer"
+},
+"straight edge": {
+"field": "Mekanikk",
+"nb": "rettholt"
+},
+"strangler pattern": {
+"field": "IT",
+"nb": "kvelerteknikk"
+},
+"streamline": {
+"field": null,
+"nb": "strømlinjeforme"
+},
+"street cred": {
+"field": null,
+"nb": "gatetroverdighet"
+},
+"strider": {
+"field": "Fiksjon",
+"nb": "Vidvandre"
+},
+"string": {
+"field": "Data",
+"nb": "streng"
+},
+"style sheet": {
+"field": "IT",
+"nb": "stilark"
+},
+"styled component": {
+"field": "IT",
+"nb": "pyntet komponent"
+},
+"sub par": {
+"field": null,
+"nb": "under pari"
+},
+"subdivide": {
+"field": "Musikk",
+"nb": "underdele"
+},
+"subscription": {
+"field": null,
+"nb": "abonnement"
+},
+"subset": {
+"field": "Matematikk",
+"nb": "delmengde"
+},
+"subtlety": {
+"field": null,
+"nb": "list"
+},
+"successful": {
+"field": null,
+"nb": "vellykket"
+},
+"suckle": {
+"field": "Biologi",
+"nb": "die"
+},
+"sudden infant death syndrome": {
+"field": "Medisin og helse",
+"nb": "krybbedød"
+},
+"suet": {
+"field": "Biologi",
+"nb": "ister"
+},
+"suffer": {
+"field": null,
+"nb": "unngjelde"
+},
+"sum of squares": {
+"field": "Matematikk",
+"nb": "kvadratsum"
+},
+"summer solstice": {
+"field": "Astronomi",
+"nb": "sommersolverv"
+},
+"supercooled": {
+"field": "Kjemi",
+"nb": "underkjølt"
+},
+"supersaturated": {
+"field": "Kjemi",
+"nb": "overmettet"
+},
+"supervised learning": {
+"field": "IT",
+"nb": "overvåket læring"
+},
+"supplant": {
+"field": null,
+"nb": "fortrenge"
+},
+"supply": {
+"field": "Økonomi og næringsliv",
+"nb": "tilbud"
+},
+"supply chain": {
+"field": "Økonomi og næringsliv",
+"nb": "forsyningskjede"
+},
+"support": {
+"field": "IT",
+"nb": "støtte"
+},
+"surmise": {
+"field": null,
+"nb": "anta"
+},
+"swamp": {
+"field": "Geografi",
+"nb": "myr"
+},
+"swashbuckler": {
+"field": "Film og teater",
+"nb": "skrytepave"
+},
+"swim lane": {
+"field": "Data",
+"nb": "svømmebane"
+},
+"sync": {
+"field": null,
+"nb": "synk"
+},
+"systematically": {
+"field": "Forskning og vitenskap",
+"nb": "systematisk"
+},
+"systemically": {
+"field": "Medisin og helse",
+"nb": "systemisk"
+},
+"tablet": {
+"field": "Teknologi",
+"nb": "nettbrett"
+},
+"taciturn": {
+"field": null,
+"nb": "taus"
+},
+"tack": {
+"field": "Maritime fag",
+"nb": "krysse"
+},
+"tadpole": {
+"field": "Biologi",
+"nb": "rumpetroll"
+},
+"tailor-made": {
+"field": "Selskapsliv",
+"nb": "skreddersydd"
+},
+"takeoff": {
+"field": "Luftfart",
+"nb": "avfart"
+},
+"talent pool": {
+"field": "Organisasjon og ledelse",
+"nb": "talentbasseng"
+},
+"tallow": {
+"field": "Mat og næringsmidler",
+"nb": "talg"
+},
+"tamper": {
+"field": null,
+"nb": "forkludre"
+},
+"tank": {
+"field": "Militær og forsvar",
+"nb": "stridsvogn"
+},
+"tank destroyer": {
+"field": "Militær og forsvar",
+"nb": "panserjager"
+},
+"tape measure": {
+"field": "Mekanikk",
+"nb": "måleteip"
+},
+"tarp": {
+"field": null,
+"nb": "presenning"
+},
+"tarragon": {
+"field": "Mat og næringsmidler",
+"nb": "estragon"
+},
+"tartan": {
+"field": "Klær og mote",
+"nb": "skotskrutet"
+},
+"tartaric acid": {
+"field": "Kjemi",
+"nb": "vinsyre"
+},
+"task": {
+"field": "Organisasjon og ledelse",
+"nb": "oppgave"
+},
+"task force": {
+"field": "Militær og forsvar",
+"nb": "innsatsstyrke"
+},
+"tattletale": {
+"field": null,
+"nb": "sladrehank"
+},
+"tavern": {
+"field": null,
+"nb": "vertshus"
+},
+"taxman": {
+"field": "Økonomi og næringsliv",
+"nb": "ligningsfunksjonær"
+},
+"tease": {
+"field": null,
+"nb": "luremus"
+},
+"tech stack": {
+"field": "IT",
+"nb": "teknologistabel "
+},
+"technical debt": {
+"field": "IT",
+"nb": "teknisk gjeld"
+},
+"technical term": {
+"field": "Forskning og vitenskap",
+"nb": "fagord"
+},
+"technology transfer": {
+"field": "Forskning og vitenskap",
+"nb": "teknologioverføring"
+},
+"tedious": {
+"field": null,
+"nb": "møysommelig"
+},
+"temporary": {
+"field": null,
+"nb": "midlertidig"
+},
+"tenant": {
+"field": "IT",
+"nb": "leietaker"
+},
+"tenet": {
+"field": null,
+"nb": "læresetning"
+},
+"terminally ill": {
+"field": "Medisin og helse",
+"nb": "dødssyk"
+},
+"test bed": {
+"field": "Programvareutvikling",
+"nb": "testplattform"
+},
+"test screwdriver": {
+"field": "Strøm og elektrikerfag",
+"nb": "fasetester"
+},
+"test statistic": {
+"field": "Matematikk",
+"nb": "testobservator"
+},
+"test-driven development": {
+"field": "IT",
+"nb": "testdrevet utvikling"
+},
+"the dark knight": {
+"field": "Fiksjon",
+"nb": "Mørkets ridder"
+},
+"the promised land": {
+"field": null,
+"nb": "det forjettede land"
+},
+"the two towers": {
+"field": "Fiksjon",
+"nb": "To tårn"
+},
+"thence": {
+"field": null,
+"nb": "derfra "
+},
+"thinkpad": {
+"field": "IT",
+"nb": "tenkeflate"
+},
+"third": {
+"field": "Musikk",
+"nb": "ters"
+},
+"thorough": {
+"field": null,
+"nb": "grundig"
+},
+"thoroughbred": {
+"field": "Biologi",
+"nb": "fullblodshest"
+},
+"threat": {
+"field": null,
+"nb": "trussel"
+},
+"thresher": {
+"field": "Industri",
+"nb": "treskeverk"
+},
+"throttle": {
+"field": null,
+"nb": "kvele"
+},
+"thrust": {
+"field": "Romfart",
+"nb": "skyvekraft"
+},
+"thumbnail": {
+"field": null,
+"nb": "miniatyrbilde"
+},
+"tie bow": {
+"field": "Musikk",
+"nb": "bindebue"
+},
+"tiger beetle": {
+"field": "Biologi",
+"nb": "sandjeger"
+},
+"time signature": {
+"field": "Musikk",
+"nb": "taktart"
+},
+"timebox": {
+"field": "Organisasjon og ledelse",
+"nb": "tidsboks"
+},
+"timid": {
+"field": null,
+"nb": "sjenert"
+},
+"tissue compatibility": {
+"field": "Medisin og helse",
+"nb": "vevsforlikelighet"
+},
+"to dos": {
+"field": "Organisasjon og ledelse",
+"nb": "gjøremål"
+},
+"to each his own": {
+"field": null,
+"nb": "hver sin smak"
+},
+"to the extent": {
+"field": null,
+"nb": "i den grad"
+},
+"toastmaster": {
+"field": "Selskapsliv",
+"nb": "kjøkemester"
+},
+"toggle": {
+"field": null,
+"nb": "veksle"
+},
+"tom": {
+"field": "Biologi",
+"nb": "mons"
+},
+"tone language": {
+"field": "Språk og litteratur",
+"nb": "tonespråk"
+},
+"toolchain": {
+"field": "IT",
+"nb": "verktøykjede"
+},
+"tooltip": {
+"field": "IT",
+"nb": "hint"
+},
+"top-notch": {
+"field": null,
+"nb": "førsteklasses"
+},
+"tormentor": {
+"field": null,
+"nb": "plageånd"
+},
+"torque": {
+"field": "Fysikk",
+"nb": "moment"
+},
+"torque converter": {
+"field": "Mekaniske fag",
+"nb": "turbinkobling"
+},
+"traceability": {
+"field": "Data",
+"nb": "sporbarhet"
+},
+"track record": {
+"field": null,
+"nb": "merittliste"
+},
+"trackpad": {
+"field": "IT",
+"nb": "pekeflate"
+},
+"trade": {
+"field": null,
+"nb": "fag"
+},
+"trade-off": {
+"field": null,
+"nb": "avveining"
+},
+"tragedy of the commons": {
+"field": "Politikk",
+"nb": "allmenningens tragedie "
+},
+"train of thought": {
+"field": null,
+"nb": "tankerekke"
+},
+"transgression": {
+"field": null,
+"nb": "overtredelse"
+},
+"transient": {
+"field": null,
+"nb": "forbigående"
+},
+"transition": {
+"field": null,
+"nb": "overgang"
+},
+"transition metal": {
+"field": "Kjemi",
+"nb": "overgangsmetall"
+},
+"transmogrify": {
+"field": null,
+"nb": "transfigurere"
+},
+"transpose": {
+"field": "Musikk",
+"nb": "transponere"
+},
+"treacle tart": {
+"field": "Mat og næringsmidler",
+"nb": "sirupsterte"
+},
+"trebuchet": {
+"field": "Militær og forsvar",
+"nb": "valslynge"
+},
+"trick or treat": {
+"field": "Selskapsliv",
+"nb": "knask eller knep"
+},
+"trigger": {
+"field": null,
+"nb": "utløser"
+},
+"trigger happy": {
+"field": "Språk og litteratur",
+"nb": "hissig på grøten"
+},
+"tropic": {
+"field": "Astronomi",
+"nb": "vendekrets"
+},
+"troubleshooting": {
+"field": "IT",
+"nb": "feilsøking"
+},
+"troublesome": {
+"field": null,
+"nb": "brysom"
+},
+"true copy": {
+"field": "Jus",
+"nb": "rett kopi"
+},
+"true crime": {
+"field": null,
+"nb": "virkelighetskrim"
+},
+"truss": {
+"field": "Ingeniørfag",
+"nb": "fagverk"
+},
+"tungsten": {
+"field": "Kjemi",
+"nb": "wolfram"
+},
+"tunnel vision": {
+"field": null,
+"nb": "tunnelsyn"
+},
+"turntable": {
+"field": "Musikk",
+"nb": "platespiller"
+},
+"tutorial": {
+"field": null,
+"nb": "veiledning"
+},
+"twilight": {
+"field": "Astronomi",
+"nb": "tussmørke"
+},
+"two-time": {
+"field": null,
+"nb": "bedra"
+},
+"typeface": {
+"field": "Kunst og håndverk",
+"nb": "skrifttype"
+},
+"ubiquitous": {
+"field": null,
+"nb": "allestedsnærværende"
+},
+"ubiquity": {
+"field": null,
+"nb": "allestedsnærvær"
+},
+"ulterior motive": {
+"field": null,
+"nb": "baktanke"
+},
+"umpteenth": {
+"field": null,
+"nb": "ørtende"
+},
+"uncertainty analysis": {
+"field": null,
+"nb": "usikkerhetsanalyse"
+},
+"unconscious": {
+"field": "Medisin og helse",
+"nb": "bevisstløs"
+},
+"unequivocal": {
+"field": null,
+"nb": "utvetydig"
+},
+"unexploded ordnance": {
+"field": "Militær og forsvar",
+"nb": "blindgjenger"
+},
+"ungulate": {
+"field": "Biologi",
+"nb": "hovdyr"
+},
+"unison": {
+"field": "Musikk",
+"nb": "prim"
+},
+"unit test": {
+"field": "IT",
+"nb": "enhetstest"
+},
+"universal design": {
+"field": "Design",
+"nb": "universell utforming"
+},
+"unpredictable": {
+"field": null,
+"nb": "uforutsigbar"
+},
+"unsupervised learning": {
+"field": "IT",
+"nb": "ikke-overvåket læring"
+},
+"up and coming": {
+"field": null,
+"nb": "lovende"
+},
+"up to speed": {
+"field": null,
+"nb": "oppdatert"
+},
+"use case": {
+"field": "IT",
+"nb": "bruksmønster"
+},
+"used car salesman": {
+"field": "Økonomi og næringsliv",
+"nb": "Bruktbilselger"
+},
+"user story": {
+"field": "Design",
+"nb": "brukerhistorie"
+},
+"usurper": {
+"field": null,
+"nb": "tronrøver"
+},
+"vacuum tube": {
+"field": "Fysikk",
+"nb": "radiorør"
+},
+"vagabond": {
+"field": null,
+"nb": "omstreifer"
+},
+"vair": {
+"field": null,
+"nb": "gråverk"
+},
+"valid": {
+"field": null,
+"nb": "gyldig"
+},
+"value chain": {
+"field": "Økonomi og næringsliv",
+"nb": "verdikjede"
+},
+"value proposition": {
+"field": "Markedsføring",
+"nb": "verdiforslag"
+},
+"variance": {
+"field": "Matematikk",
+"nb": "varians"
+},
+"vending machine": {
+"field": null,
+"nb": "brusautomat"
+},
+"vendor lock-in": {
+"field": "Økonomi og næringsliv",
+"nb": "leverandørlåsing"
+},
+"veneration": {
+"field": "Klassiske språk",
+"nb": "ærbødighet"
+},
+"venomous": {
+"field": "Biologi",
+"nb": "giftig"
+},
+"ventriloquist": {
+"field": null,
+"nb": "buktaler"
+},
+"venture capital": {
+"field": "Økonomi og næringsliv",
+"nb": "risikokapital"
+},
+"verisimilitude": {
+"field": null,
+"nb": "sannhetsnærhet"
+},
+"vernon dursley": {
+"field": "Fiksjon",
+"nb": "Wiktor Dumling"
+},
+"versatile": {
+"field": null,
+"nb": "allsidig"
+},
+"vertebrate": {
+"field": "Biologi",
+"nb": "virveldyr"
+},
+"vessel": {
+"field": "Maritime fag",
+"nb": "Fartøy"
+},
+"vestigiality": {
+"field": "Medisin og helse",
+"nb": "rudiment"
+},
+"vibe coding": {
+"field": "IT",
+"nb": "vibbe koding"
+},
+"vice": {
+"field": "Religion og filosofi",
+"nb": "last"
+},
+"view": {
+"field": null,
+"nb": "visning"
+},
+"vigilance": {
+"field": null,
+"nb": "årvåkenhet"
+},
+"virtue": {
+"field": "Religion og filosofi",
+"nb": "dyd"
+},
+"virtuous": {
+"field": "Religion og filosofi",
+"nb": "dydig"
+},
+"vocabulary": {
+"field": "Språk og litteratur",
+"nb": "ordforråd"
+},
+"void": {
+"field": "Kjemi",
+"nb": "ginnungagap"
+},
+"volta bracket": {
+"field": "Musikk",
+"nb": "hus"
+},
+"voyage data recorder": {
+"field": "Maritime fag",
+"nb": "ferdsskriver"
+},
+"vulnerability": {
+"field": null,
+"nb": "sårbarhet"
+},
+"walk the board": {
+"field": null,
+"nb": "tavlevandring"
+},
+"wandlore": {
+"field": "Fiksjon",
+"nb": "stavkunne"
+},
+"warmonger": {
+"field": null,
+"nb": "krigshisser"
+},
+"waste": {
+"field": null,
+"nb": "ødsle"
+},
+"weed": {
+"field": null,
+"nb": "jazztobakk"
+},
+"weirding woman": {
+"field": "Fiksjon",
+"nb": "seidkvinne"
+},
+"well-wisher": {
+"field": null,
+"nb": "gratulant"
+},
+"weregild": {
+"field": null,
+"nb": "mannebot"
+},
+"westron": {
+"field": "Språk og litteratur",
+"nb": "vestrønt"
+},
+"whence": {
+"field": null,
+"nb": "hvorfra"
+},
+"whistleblower": {
+"field": null,
+"nb": "varsler"
+},
+"whitespace character": {
+"field": "IT",
+"nb": "blanktegn"
+},
+"whomping willow": {
+"field": "Fiksjon",
+"nb": "Prylepilen"
+},
+"widget": {
+"field": "IT",
+"nb": "skjermdings"
+},
+"widow": {
+"field": null,
+"nb": "enke"
+},
+"widower": {
+"field": null,
+"nb": "enkemann"
+},
+"wight": {
+"field": "Religion og filosofi",
+"nb": "vette"
+},
+"wild hunt": {
+"field": "Religion og filosofi",
+"nb": "Oskoreia"
+},
+"wildcard": {
+"field": "Språk og litteratur",
+"nb": "jokertegn"
+},
+"will-o'-the-wisp": {
+"field": "Religion og filosofi",
+"nb": "lyktemann"
+},
+"winback": {
+"field": "Markedsføring",
+"nb": "tilbakevinning"
+},
+"window of opportunity": {
+"field": null,
+"nb": "mulighetsvindu"
+},
+"winter solstice": {
+"field": "Astronomi",
+"nb": "vintersolverv"
+},
+"wire cutter": {
+"field": "Mekanikk",
+"nb": "avbitertang"
+},
+"wolf-whistle": {
+"field": null,
+"nb": "plystre"
+},
+"wolverine": {
+"field": "Biologi",
+"nb": "jerv"
+},
+"womaniser": {
+"field": "Selskapsliv",
+"nb": "skjørtejeger"
+},
+"womb": {
+"field": "Medisin og helse",
+"nb": "livmor"
+},
+"workation": {
+"field": "Reise",
+"nb": "bortekontor"
+},
+"workflow": {
+"field": null,
+"nb": "arbeidsflyt"
+},
+"workflow engine": {
+"field": null,
+"nb": "oppgavemotor"
+},
+"workshop": {
+"field": "Organisasjon og ledelse",
+"nb": "verksted"
+},
+"worm's-eye view": {
+"field": "Kunst og håndverk",
+"nb": "froskeperspektiv"
+},
+"worship": {
+"field": null,
+"nb": "tilbe"
+},
+"wraith": {
+"field": "Religion og filosofi",
+"nb": "skrømt"
+},
+"wrest": {
+"field": null,
+"nb": "fravriste"
+},
+"wright": {
+"field": null,
+"nb": "håndverker"
+},
+"wrought iron": {
+"field": "Kjemi",
+"nb": "smijern"
+},
+"wyvern": {
+"field": "Religion og filosofi",
+"nb": "linnorm"
+},
+"yippee-ki-yay, motherfucker!": {
+"field": null,
+"nb": "Hipp hurra, kølletryne!"
+},
+"zeitgeist": {
+"field": null,
+"nb": "tidsånd"
+},
+"zodiac": {
+"field": "Astronomi",
+"nb": "dyrekretsen"
+}
+}

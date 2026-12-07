@@ -223,12 +223,13 @@ The vault has no folders for free-standing notes. Put new content in one of thes
 
 Everything that an agent writes goes in `_wiki/`. Files outside `_wiki/`, `_raw/`, `_maler/` and
 `_vedlegg/` are written by the user. In those files, only convert mentions to `[[links]]` and add
-new blocks. Do not add the tag `#ki`. The vault is personal, and the user knows which text is
-theirs. Engram blocks get `#engram` and go under `## Oppsummering`. Do not change other text.
+new bullets. Do not add the tag `#ki`. The vault is personal, and the user knows which text is
+theirs. The skill `hade` writes the summary of the day as bullets under `## Oppsummering`, with no
+tag. Do not change other text.
 
 Use the templates in `_maler/` for the frontmatter in `_wiki/Begreper/`, `_wiki/Personer/` and `_wiki/Kilder/`. If
 a topic in the daily notes occurs again, make a note for it in `_wiki/Begreper/` and link to it. The
-format rules are in `~/.claude/skills/engram/obsidian-format.md`. Read them before you write.
+format rules are in `~/.claude/skills/hade/obsidian-format.md`. Read them before you write.
 
 The notes in `_raw/confluence/` come from Confluence, and Confluence is the master. Write to
 this folder only when the user asks you to get or update a topic from Confluence. Do not
@@ -271,8 +272,7 @@ once.
 
 ## PR descriptions
 
-Write PR descriptions in Norwegian, terse, using the template below. A complete example is in
-`pr-description-example.md` next to this file (`~/dotfiles/agents/pr-description-example.md`).
+Write PR descriptions in Norwegian, terse, using the template below.
 
 ### Language
 

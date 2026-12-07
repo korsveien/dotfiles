@@ -1,0 +1,94 @@
+{
+  "bug": {
+    "kontekst": "bug [bøgg] subst. m., fit. -s [eng. egtl. 'bille; insekt 1 ] O (edb) programfeil • es timere hvor ofte et komponent-sam",
+    "verdict": "found"
+  },
+  "case": {
+    "kontekst": "case [keis] subst. m. -n el. n. (sj.), fit. -r, -ne © sak, tilfelle, situasjon, faktiske forhold {Ordb.: nin, bob, nob,",
+    "verdict": "found"
+  },
+  "design": {
+    "kontekst": "design [desai 'n, di-] subst. m. -en, n. -et, fit. -, -er (sj.) el. -s (sj.) © formgivning;",
+    "verdict": "found"
+  },
+  "feedback": {
+    "kontekst": "feedback [fi: 'dbcek] subst. m. -en © til bakemelding, merknader, returkunn skap {Ordb.: nro*, nin 1962, bob, nob, tan}",
+    "verdict": "found"
+  },
+  "guard": {
+    "kontekst": "guard [ga:rd] subst. m. -en © (boks.) forsvarsstilling el. -bevegelse (også brukt i overf. betydn.)",
+    "verdict": "found"
+  },
+  "happy": {
+    "kontekst": "happy [hæppi] adj. © lykkelig; fornøyd {Ordb.: nro* 1978} • Alle tenker bare på å være happy, og moralske skrupler er d",
+    "verdict": "found"
+  },
+  "hook": {
+    "kontekst": "hook [hukk] subst. m. -en, fit. -er el. -s (sj.), -ene [eng. egtl. 'krok, hake'] O (boks.)",
+    "verdict": "found"
+  },
+  "interface": {
+    "kontekst": "interface [i'nterfeis] subst. m. -n, fit. -s © (edb) grensesnitt, grense mellom to edb-systemer; utstyr for",
+    "verdict": "found"
+  },
+  "link": {
+    "kontekst": "link [link] subst. m. -en, fit. -er, -ene O radiolinje, kjede av radiostasjoner; overføringslinje mellom datamaskiner",
+    "verdict": "found"
+  },
+  "meeting": {
+    "kontekst": "meeting [mi: 'tin] subst. m. O (idr.) idrettsstevne • et felt av en klasse som vi bare opplever under enfinale meeting",
+    "verdict": "found"
+  },
+  "patch": {
+    "kontekst": "patch [pætj] subst. [eng. egtl. 'lapp, bot'] © (edb) lite program som retter opp el. oppdaterer et annet program • Se -",
+    "verdict": "found"
+  },
+  "props": {
+    "kontekst": "props [pråps] subst. m. -en [eng. prop 'avstiver, støtte 1 ] © avstivningstømmer til gruve {Ordb.:",
+    "verdict": "found"
+  },
+  "push": {
+    "kontekst": "push [puf] subst. m. -en (sj.) el. n. -et, fit. - el. -er, -ene © dytt, støt framover; framstøt {Ordb.: nro 1937/nro*,",
+    "verdict": "found"
+  },
+  "release": {
+    "kontekst": "release [ritt: 's] subst. © (mus.) plateut givelse • T. fikk sølvplaten for sitt debutalbum nøyaktig 8 mnd. etter relea",
+    "verdict": "found"
+  },
+  "reset": {
+    "kontekst": "reset [ri: 'set] subst. m. © (tekn.) tilbake stillings- el. nullstillingsmekanisme • TBO [termoutløser] leveres med man",
+    "verdict": "found"
+  },
+  "review": {
+    "kontekst": "review [pi: 'r rivju: \"] subst. [am.eng. egtl. 'vurdering av likemenn'] O kollegavurdering, vurderings-",
+    "verdict": "found"
+  },
+  "scanner": {
+    "kontekst": "scanner [ska 'nner, skæ 'nner] subst. m. -en, fit. -e, -ne [eng. scanner] O (tekn.) elektronisk søkeapparat, søker {Ord",
+    "verdict": "found"
+  },
+  "server": {
+    "kontekst": "server [sø: 'rver] subst. m. -en, fit. -e, -ene [eng. av serve 'tjene'] © (edb) tjenermaskin,",
+    "verdict": "found"
+  },
+  "team": {
+    "kontekst": "team el dream-team [dri: 'mti.m] subst. n. -et, fit. -, -ene [oppr. brukt om am. basketballag sammensatt",
+    "verdict": "found"
+  },
+  "tracking": {
+    "kontekst": "tracking [digita: 7 træ 'kkin, di 'dfitel -] subst. © (tekn.) digital spor justering, automatisk signalgjenkjen ning (p",
+    "verdict": "found"
+  },
+  "walk": {
+    "kontekst": "walk [kæ r ttvå:k] subst. m. -en, fit. -ene O podium som modellene går på i moteoppvisninger, «mote molo» • de første m",
+    "verdict": "found"
+  },
+  "white": {
+    "kontekst": "white [å'Jvait] adj., subst. [eng. egtl. 'nær hvit(t)'] © übleket hvit(t), grå- el. gulaktig hvit farge {Ordb.: nro* 19",
+    "verdict": "found"
+  },
+  "wrapping": {
+    "kontekst": "wrapping [ræ ppin] subst. [eng. av wrap 'pakke in 1 ] © innhylling el. inn pakning som kunstform • / 1962 fore tok C. s",
+    "verdict": "found"
+  }
+}
