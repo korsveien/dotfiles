@@ -92,6 +92,7 @@ cask "font-atkinson-hyperlegible-mono"
 cask "font-commit-mono"
 cask "font-ibm-plex-mono"
 cask "font-jetbrains-mono-nerd-font"
+cask "font-lilex"
 cask "font-maple-mono"
 # GPU-based terminal emulator
 cask "kitty"
