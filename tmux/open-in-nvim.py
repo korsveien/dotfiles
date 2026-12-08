@@ -7,6 +7,10 @@ fragment is the URL fragment, for example "L93". tmux runs the script for
 The /vim command in Claude Code (the nvim-pane mod) runs it with or without
 a path.
 
+With --review, the path is a directory in a git repository. The script
+shows the changes of the branch in the nvim pane, with the nvim module
+branch_diff.lua. /vimdiff in Claude Code runs the script this way.
+
 The nvim pane is the pane with the pane option @nvim_server. The nvim
 module tmux_pane.lua sets this option. If the window has no nvim pane, the
 script splits the window and starts nvim to the right. Outside tmux, the
@@ -67,13 +71,42 @@ def open_in_nvim(server, path, line):
     return run("nvim", "--server", server, "--remote-expr", expr) is not None
 
 
+def review_expr(directory, base):
+    return f"require'branch_diff'.open({vim_string(str(directory))}, {vim_string(base)})"
+
+
+def review(window, directory, base):
+    """Show the branch diff of directory in the nvim pane of window."""
+    found = find_nvim_pane(window)
+    if found:
+        pane, server = found
+        if run("nvim", "--server", server, "--remote-expr", "v:lua." + review_expr(directory, base)) is not None:
+            run("tmux", "select-pane", "-t", pane)
+            return 0
+
+    nvim = [shutil.which("nvim") or "nvim", "-c", "lua " + review_expr(directory, base)]
+    split = run("tmux", "split-window", "-h", "-t", window, "-c", str(directory), *nvim)
+    return 0 if split is not None else 1
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--window", help="tmux window ID. Default: the current window.")
+    parser.add_argument("--review", action="store_true",
+                        help="show the changes of the branch of the directory in path")
+    parser.add_argument("--base", default="",
+                        help="with --review: the commit to compare with. Default: the merge base with origin")
     parser.add_argument("path", nargs="?", type=Path, help="the file to open")
     parser.add_argument("fragment", nargs="?", default="", help='the line, for example "L93"')
     args = parser.parse_args()
+
+    if args.review:
+        window = args.window or run("tmux", "display-message", "-p", "#{window_id}")
+        if not window:
+            print("--review needs tmux.", file=sys.stderr)
+            return 1
+        return review(window, (args.path or Path.cwd()).absolute(), args.base)
 
     # A relative path is relative to the caller, not to the nvim pane.
     path = args.path.absolute() if args.path else None

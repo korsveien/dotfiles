@@ -2,6 +2,12 @@
   "env": {
     "CLAUDE_CODE_PLUGIN_DIRS": "~/dotfiles/claude/mods/nvim-pane"
   },
+  "editorMode": "vim",
+  "statusLine": {
+    "type": "command",
+    "command": "$HOME/.config/tmux/claude-statusline.py",
+    "refreshInterval": 20
+  },
   "hooks": {
     "UserPromptSubmit": [
       {

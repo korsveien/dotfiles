@@ -28,6 +28,7 @@ vim.pack.add({
     "https://github.com/stevearc/conform.nvim",         -- Formatting
     "https://github.com/coder/claudecode.nvim",         -- Claude Code IDE integration
     "https://github.com/pwntester/octo.nvim",           -- GitHub PRs and issues
+    "https://github.com/axkirillov/unified.nvim",       -- Inline branch diff with a file tree
 })
 
 -- Modularize based on feature
@@ -39,6 +40,7 @@ require('formatting')
 require('claude')
 require('tmux_pane')
 require('review')
+require('branch_diff')
 
 --------------
 --   LSP    --

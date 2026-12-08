@@ -21,6 +21,24 @@ bind -M insert \ce end-of-line
 bind \cj up-or-search
 bind \ck down-or-search
 
+# Write the vim mode to the tmux pane option @vim_mode. In NORMAL, tmux.conf
+# uses C-w h/j/k/l to move to another pane. In insert mode, C-w deletes a word.
+# A command that fish starts gets no @vim_mode, so it gets C-w. Claude Code
+# writes its own mode (~/.config/tmux/claude-statusline.py).
+if set -q TMUX_PANE
+    function __tmux_vim_mode --on-variable fish_bind_mode --on-event fish_prompt
+        switch $fish_bind_mode
+            case default
+                tmux set-option -p -t $TMUX_PANE @vim_mode NORMAL
+            case '*'
+                tmux set-option -p -t $TMUX_PANE @vim_mode (string upper -- $fish_bind_mode)
+        end
+    end
+    function __tmux_vim_mode_clear --on-event fish_preexec
+        tmux set-option -p -u -t $TMUX_PANE @vim_mode
+    end
+end
+
 if status is-interactive; and command -q fzf
     fzf --fish | source
     bind -M insert ctrl-r 'history merge; fzf-history-widget'
@@ -109,11 +127,14 @@ function _issue_branch_name
 end
 
 function gwn
-    argparse t/tmux -- $argv
+    argparse -x t,z t/tmux z/zed -- $argv
     or return 1
     if test (count $argv) -ne 1
-        echo "usage: gwn [-t] <branch> | gwn [-t] <https://github.com/<owner>/<repo>/issues/<nr>>"
-        echo "  -t, --tmux  open a tmux window with Claude Code and nvim, not Zed"
+        echo "usage: gwn [-t | -z] <branch> | gwn [-t | -z] <https://github.com/<owner>/<repo>/issues/<nr>>"
+        echo "  Default: run Claude Code in the worktree, in this terminal"
+        echo "  -t, --tmux  open a tmux window with Claude Code and nvim"
+        echo "  -z, --zed   open the worktree in Zed with the agent panel"
+        echo "  For an issue, Claude Code starts with /grill-me on the issue."
         return 1
     end
     if set -q _flag_tmux; and not set -q TMUX
@@ -157,23 +178,27 @@ function gwn
     end
     if set -q _flag_tmux
         _tmux_open_with_agent $dir $prompt
-        return
-    end
-
-    _zed_open_with_agent $dir
-    if test -n "$prompt"
-        echo $prompt | pbcopy
-        echo "grill-me prompt copied. Paste it into a new agent thread in Zed."
+    else if set -q _flag_zed
+        _zed_open_with_agent $dir
+        if test -n "$prompt"
+            echo $prompt | pbcopy
+            echo "grill-me prompt copied. Paste it into a new agent thread in Zed."
+        end
+    else
+        cd $dir
+        and claude $prompt
     end
 end
 
 function gwpr
-    argparse t/tmux -- $argv
+    argparse -x t,z t/tmux z/zed -- $argv
     or return 1
     set parts (string match -r '^https://github\.com/([^/]+)/([^/]+)/pull/([0-9]+)' -- $argv[1])
     if test (count $parts) -ne 4
-        echo "usage: gwpr [-t] <https://github.com/<owner>/<repo>/pull/<nr>>"
-        echo "  -t, --tmux  open a tmux window with Claude Code and nvim, not Zed"
+        echo "usage: gwpr [-t | -z] <https://github.com/<owner>/<repo>/pull/<nr>>"
+        echo "  Default: run Claude Code with /code-review in the worktree, in this terminal"
+        echo "  -t, --tmux  open a tmux window with Claude Code (/code-review) and nvim"
+        echo "  -z, --zed   open the worktree in Zed with the agent panel"
         return 1
     end
     if set -q _flag_tmux; and not set -q TMUX
@@ -214,9 +239,12 @@ function gwpr
 
     if set -q _flag_tmux
         # Show the diff and the comment threads. This makes no pending review.
-        _tmux_open_with_agent $dir '' 'Octo review browse'
-    else
+        _tmux_open_with_agent $dir /code-review 'Octo review browse'
+    else if set -q _flag_zed
         _zed_open_with_agent $dir
+    else
+        cd $dir
+        and claude /code-review
     end
 end
 

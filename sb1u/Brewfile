@@ -86,6 +86,8 @@ brew "jetbrains/utils/kotlin-lsp", trusted: true
 brew "navikt/tap/cplt", trusted: true
 # Password manager that keeps all passwords secure behind one password
 cask "1password"
+# Display management tool (HiDPI on non-Retina displays)
+cask "betterdisplay"
 # Web browser focusing on privacy
 cask "brave-browser"
 cask "font-atkinson-hyperlegible-mono"

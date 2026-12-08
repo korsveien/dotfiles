@@ -1,5 +1,5 @@
 {
   "name": "nvim-pane",
   "version": "0.1.0",
-  "description": "/vim opens nvim in the right tmux pane, or opens a file there"
+  "description": "/vim opens nvim in the right tmux pane, or opens a file there. /vim-mode turns vim mode on and off"
 }

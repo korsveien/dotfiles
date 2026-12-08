@@ -6,6 +6,7 @@ installer, the SB1 setup, /config), so dotfiles cannot own the whole file.
 This script changes only these parts:
 
   - env: sets each variable in claude/settings.json.
+  - statusLine and editorMode: sets them as in claude/settings.json.
   - hooks: removes the hook groups whose commands run a script in
     ~/.config/tmux/ or ~/dotfiles/agents/hooks/, for all events, then adds
     the groups in claude/settings.json. An event with no groups left is
@@ -24,6 +25,7 @@ from pathlib import Path
 SOURCE = Path(__file__).resolve().parent / "settings.json"
 TARGET = Path.home() / ".claude" / "settings.json"
 MARKERS = ("/.config/tmux/", "/dotfiles/agents/hooks/")
+OWNED_KEYS = ("statusLine", "editorMode")
 
 
 def is_ours(group):
@@ -36,6 +38,9 @@ def is_ours(group):
 
 def merge(settings, ours):
     settings.setdefault("env", {}).update(ours.get("env", {}))
+    for key in OWNED_KEYS:
+        if key in ours:
+            settings[key] = ours[key]
     hooks = settings.setdefault("hooks", {})
     our_hooks = ours.get("hooks", {})
     for event in set(hooks) | set(our_hooks):
@@ -77,7 +82,7 @@ def main():
         return 0
     TARGET.parent.mkdir(parents=True, exist_ok=True)
     write(TARGET, after)
-    print(f"{TARGET}: merged env and hooks from {SOURCE}")
+    print(f"{TARGET}: merged env, hooks, {' and '.join(OWNED_KEYS)} from {SOURCE}")
     return 0
 
 
