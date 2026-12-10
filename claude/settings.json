@@ -1,6 +1,6 @@
 {
   "env": {
-    "CLAUDE_CODE_PLUGIN_DIRS": "~/dotfiles/claude/mods/nvim-pane:~/dotfiles/claude/mods/undeployed-colors"
+    "CLAUDE_CODE_PLUGIN_DIRS": "~/dotfiles/claude/mods/nvim-pane"
   },
   "editorMode": "vim",
   "statusLine": {
