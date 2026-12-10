@@ -1,81 +1,58 @@
 ---
 name: hei
-description: Start the work day. Summarize new e-mail, get the calendar events for today and update the daily note in Obsidian.
+description: Start the work day. Record the Claude Code usage for the previous workday in the daily note for that day, and make the daily note for today in Obsidian.
 disable-model-invocation: true
-allowed-tools: Bash(agent-browser:*) Bash(lsof:*) Bash(date:*) Read Edit Write
+allowed-tools: Bash(date:*) Bash(/Users/peder.korsveien/.claude/skills/hei/scripts/claude-usage.py:*) Read Edit Write
 ---
 
 # hei
 
-The skill gets the e-mail and the calendar for today from Outlook, and adds the agenda to the daily note. Do not add the tag `#ki`. The notes are personal. Use the skill `outlook` for all reads from Outlook. Its rules apply here also.
+The skill records the Claude Code usage for the previous workday in the daily note for that day. Then it makes the daily note for today if it does not exist. Do not add the tag `#ki`. The notes are personal.
 
-## 1. Find the date
+The daily notes are in `/Users/peder.korsveien/git/sb1u-personal-notes/Daily/`. The template is `/Users/peder.korsveien/git/sb1u-personal-notes/_maler/Daily.md`.
+
+The user wrote the notes. Follow these rules:
+
+- Add new bullets only. Do not change or remove other text.
+- Write flat bullets under the headings that are in the note. Do not add headings.
+- If a bullet for the same thing is already in the note, do not add it again.
+
+## 1. Record the Claude Code usage for the previous workday
+
+1. Get the usage:
+
+   ```bash
+   /Users/peder.korsveien/.claude/skills/hei/scripts/claude-usage.py --json
+   ```
+
+   The script uses the previous workday. On a Monday, it is the Friday before. Usage on Saturday and Sunday is not recorded. The field `note` is the name of the daily note for that day, for example `2026-12-04 Fri`.
+
+   The script reads the logs in `~/.claude/projects/` and counts each API response one time. It calculates `usd` with the list prices of Anthropic. The bill from Amazon Bedrock can be different. It gets the USD/NOK rate from Norges Bank. If Norges Bank does not answer, `nok` is `null`.
+
+2. If `tokens` is 0, go to step 2.
+3. Read `Daily/<note>.md`. If it does not exist, make it with the content of the template.
+4. If a bullet that starts with `- Claude Code:` is in the note, do not add a new one.
+5. Add one bullet at the end of the section `## Oppsummering`:
+
+   ```markdown
+   - Claude Code: 62,5 millioner tokens, 33,02 USD, 325 NOK
+   ```
+
+   Write the tokens in millions with one decimal, the USD with two decimals and the NOK with no decimals. Use a decimal comma. If `nok` is `null`, leave out the NOK. If `unpriced_models` is not empty, add `, uten pris for <model>`.
+
+## 2. Make the daily note for today
 
 ```bash
 LC_ALL=C date +'%Y-%m-%d %a'
 ```
 
-The output is the name of the daily note, for example `2026-12-02 Wed`. The daily note is:
+The output is the name of the daily note, for example `2026-12-02 Wed`. If `Daily/<YYYY-MM-DD ddd>.md` does not exist, make it with the content of the template.
 
-```
-/Users/peder.korsveien/git/sb1u-personal-notes/Daily/<YYYY-MM-DD ddd>.md
-```
-
-## 2. Connect to Outlook
-
-Follow «Connect» in the skill `outlook`. If the user is not logged in, ask the user to log in and stop. Continue when the user says that the login is complete.
-
-## 3. Get the new e-mail
-
-New e-mail is unread e-mail in the inbox. Read both tabs:
-
-1. Open the inbox.
-2. Set `window.__outlookOpts={unreadOnly:true,max:80}`.
-3. Select `Fokusert` and run `mail-list.js`.
-4. Select `Annet` and run `mail-list.js`.
-5. Select `Fokusert` again.
-
-Do not open the e-mails. Use the preview in the label.
-
-## 4. Get the calendar
-
-Open the view `day` and run `calendar-events.js`. Sort the events by start time.
-
-## 5. Update the daily note
-
-Read the note first. If it does not exist, make it with the content of `/Users/peder.korsveien/git/sb1u-personal-notes/_maler/Daily.md`.
-
-The user wrote the note. Follow these rules:
-
-- Add new bullets only. Do not change or remove other text.
-- Write flat bullets under the headings that are in the note. Do not add headings.
-- If a bullet for the same event or task is already in the note, do not add it again.
-
-Under `## Agenda`, add one bullet for each event:
-
-```markdown
-- 11:35–12:00 Vis og fortell - BM Distribusjon
-- 12:10–13:00 Frontend Tekmøtet, tentativ
-```
-
-- Do not add cancelled events.
-- Add `, tentativ` after the title if the status is `Tentative`.
-- If `Møter/<YYYY-MM-DD> <title>.md` exists in the vault, write `[[<YYYY-MM-DD> <title>]]` in place of the title.
-
-Under `## Oppgaver`, add one task for each e-mail that asks the user to do something. Examples are a direct question, a review request or a deadline. If the note has `## Dagens gjøremål` and no `## Oppgaver`, use `## Dagens gjøremål`.
-
-```markdown
-- [ ] Svar Mai om flytting av teammøtet
-```
-
-Do not make tasks from newsletters, notifications or e-mail for information only.
-
-## 6. Answer the user
+## 3. Answer the user
 
 Answer in Norwegian. Keep the answer short:
 
-1. **Dagen:** the events for today, one line each, with the time. Name the cancelled events at the end.
-2. **E-post:** the new e-mail in two groups. «Krever handling» first, then «Til orientering». Put notifications and newsletters on one line with the count.
-3. **Notatet:** a link to the daily note and the number of bullets that you added.
+1. **Claude <weekday>:** the tokens, the USD and the NOK, and a link to the note for that day. Write the weekday in Norwegian, for example «Claude fredag». If `tokens` is 0, say that there was no usage.
+2. **Notatet:** a link to the daily note for today. Say if you made it.
 
-Write the link to the note as a `file://` link. Encode the space in the file name as `%20`.
+Write the links to the notes as `file://` links. Encode the space in the file name as `%20`.
