@@ -27,7 +27,6 @@ vim.pack.add({
     "https://github.com/rebelot/kanagawa.nvim",         -- Color theme
     "https://github.com/stevearc/conform.nvim",         -- Formatting
     "https://github.com/coder/claudecode.nvim",         -- Claude Code IDE integration
-    "https://github.com/pwntester/octo.nvim",           -- GitHub PRs and issues
     "https://github.com/axkirillov/unified.nvim",       -- Inline branch diff with a file tree
 })
 
@@ -39,7 +38,7 @@ require('statusline')
 require('formatting')
 require('claude')
 require('tmux_pane')
-require('review')
+require('pr_comments')
 require('branch_diff')
 
 --------------

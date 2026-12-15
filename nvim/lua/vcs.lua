@@ -8,16 +8,21 @@ require('gitsigns').setup {
             vim.keymap.set(mode, l, r, opts)
         end
 
-        -- Navigation
+        -- Navigation. In the view of branch_diff.lua, go to the hunks of its
+        -- inline diff against the merge base, not to the hunks of gitsigns.
         map('n', ']c', function()
             if vim.wo.diff then return ']c' end
-            vim.schedule(function() gs.next_hunk() end)
+            vim.schedule(function()
+                if not require('branch_diff').step_hunk(1) then gs.next_hunk() end
+            end)
             return '<Ignore>'
         end, { expr = true })
 
         map('n', '[c', function()
             if vim.wo.diff then return '[c' end
-            vim.schedule(function() gs.prev_hunk() end)
+            vim.schedule(function()
+                if not require('branch_diff').step_hunk(-1) then gs.prev_hunk() end
+            end)
             return '<Ignore>'
         end, { expr = true })
 

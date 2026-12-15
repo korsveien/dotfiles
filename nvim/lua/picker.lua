@@ -16,12 +16,16 @@ require 'telescope'.setup({
     },
     sorting_strategy = "ascending",
     layout_strategy = "vertical",
+    -- Lua patterns, matched against relative and absolute paths. Each pattern
+    -- matches a whole directory name at the start of the path or after a "/".
+    -- The LSP pickers show absolute paths, so ".git" also matched "/git/" in
+    -- ~/git and removed all results.
     file_ignore_patterns = {
-      "node_modules",
-      "plugged",
-      "target",
-      ".git",
-      "pkg",
+      "%f[^/%z]node_modules/",
+      "%f[^/%z]plugged/",
+      "%f[^/%z]target/",
+      "%f[^/%z]%.git/",
+      "%f[^/%z]pkg/",
     },
   },
   pickers = {
@@ -45,6 +49,9 @@ require 'telescope'.setup({
       previewer = false,
       hidden = true,
     },
+    lsp_incoming_calls = {
+      initial_mode = "normal",
+    },
   },
 })
 
@@ -63,3 +70,4 @@ vim.keymap.set('n', '<C-f>', in_project(builtin.live_grep), { desc = 'Telescope 
 vim.keymap.set('n', '<C-m>', builtin.lsp_document_symbols, { desc = 'Telescope document symbols' })
 vim.keymap.set('n', '<C-e>', builtin.buffers, { desc = 'Telescope buffers' })
 vim.keymap.set('n', '<C-.>', builtin.diagnostics, { desc = 'Telescope diagnostics' })
+vim.keymap.set('n', '<C-,>', builtin.lsp_incoming_calls, { desc = 'Telescope incoming calls' })
