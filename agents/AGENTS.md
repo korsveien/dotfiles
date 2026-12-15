@@ -2,6 +2,13 @@
 
 Applies to all coding agents, regardless of model or tool.
 
+## Team rules come first
+
+The rules of Team BM Bedrift are in `~/git/team-bm-bedrift-claude/rules/`. They are the rules
+that apply to the team's code. They are not personal preferences. If a team rule and this file
+do not agree about code, follow the team rule. This file applies only where the team rules say
+nothing.
+
 ## File references
 
 Write file references as Markdown links with a `file://` URL and a `#L<line>` anchor:
@@ -22,6 +29,16 @@ links SHALL open in the editor, also for files that are not on disk in the curre
 the copy. Say that the copy is read-only and does not update. GitHub links are only for text
 that is read on GitHub (PR descriptions, issues, review comments).
 
+## Worktrees
+
+- Do not use the skill `kickstart-dev` (`bmb:kickstart-dev`). This applies also when a skill,
+  a rule or a team instruction tells you to use it.
+- Make a worktree as the fish function `gwn` in `~/dotfiles/fish/config.fish` does:
+  1. Run `git fetch origin main`.
+  2. Run `git worktree add --no-track -b <branch> ~/git/wt/<repo>/<branch>/<repo> origin/main`.
+     In the path, replace each `/` in the branch name with `-`.
+- Do not make a sparse checkout, `.run` configurations or other generated files.
+
 ## Questions to the user
 
 - Put questions to the user in a numbered list. Give each question one number.
@@ -34,7 +51,9 @@ that is read on GitHub (PR descriptions, issues, review comments).
   `lagKlient`; `waitForPendingRequests`, not `ventPåKall`.
 - Domain names that the code already uses in Norwegian MAY stay as they are
   (`DokumenterOgBilag`, `Likviditetsprognose`). Do not translate them in a refactor.
-- Code comments and error messages in code SHALL be in English. See «English prose».
+- Code comments follow the team rules. The team writes code comments in Norwegian, in backend
+  and frontend code. See «Norwegian prose».
+- Error messages in code SHALL be in English. See «English prose».
 - Test names follow the language that the test file already uses.
 
 ## Norwegian prose
@@ -272,7 +291,12 @@ once.
 
 ## PR descriptions
 
-Write PR descriptions in Norwegian, terse, using the template below.
+Write PR descriptions in Norwegian, terse.
+
+For the apps of the team, follow the team template
+`apps/team-bank-og-regnskap/PR-MAL.md` in awl-monorepo. It is a team rule and comes before
+this section. In other repositories, use the same sections in the same order:
+«Oppsummering», «Kodefordeling», «Manuell test» and «Begrensninger».
 
 ### Language
 
@@ -300,40 +324,7 @@ Write PR descriptions in Norwegian, terse, using the template below.
 ### Diagrams
 
 - Follow «ASCII diagrams» below.
-- One diagram per subsection under «Hvordan», followed by the file bullets.
 - Centre each diagram in an 80-column frame with a uniform left margin (see «Placement»).
-
-### Template
-
-````markdown
-# Hva
-
-- <What the PR introduces or changes, one point per bullet>
-- <What is removed>
-- <Behaviour for the user: changed or unchanged>
-- <Credit if the setup is based on another team's pattern>
-
-# Hvorfor
-
-1. **<Benefit as a short title>.** <How it worked before>. <What the PR changes>.
-2. **<…>.** <…>
-
-# Hvordan
-
-## <Part 1, e.g. Generering>
-
-```
-<narrow ASCII diagram>
-```
-
-- [<file>:<line>](<permalink>): <what happens here>
-- [<file>:<line>](<permalink>): <…>
-
-# Begrensninger
-
-1. **<Limitation as a short title>.** <Consequence>. <Follow-up issue if any: #nnn>.
-2. **<…>.** <…>
-````
 
 ## ASCII diagrams
 
