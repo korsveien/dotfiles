@@ -73,16 +73,40 @@ spin() {
   tmux set-option -g @agent_frame '✻' 2>/dev/null
 }
 
+# A background session (claude --bg) runs under the Claude daemon, not in a
+# pane, so it has no TMUX_PANE. The pane that shows the session has the name of
+# the session in its title, with or without a glyph in front, for example
+# "✳ sb1u-panel config". The name is in ~/.claude/jobs/<id>/state.json, where
+# <id> is the first part of the session ID. If more panes have the name, the
+# first pane gets the status.
+job_pane() {
+  id=$(printf '%s' "$input" | sed -n 's/.*"session_id": *"\([^"]*\)".*/\1/p' | head -n 1)
+  [ -n "$id" ] || return 0
+  name=$(plutil -extract name raw -o - "$HOME/.claude/jobs/${id%%-*}/state.json" 2>/dev/null)
+  [ -n "$name" ] || return 0
+  tmux list-panes -a -F '#{pane_id} #{pane_title}' 2>/dev/null |
+    while read -r pane title; do
+      if [ "$title" = "$name" ] || [ "${title#* }" = "$name" ]; then
+        echo "$pane"
+        break
+      fi
+    done
+}
+
 state=$1
 if [ "$state" = spin ]; then
   spin
   exit 0
 fi
 
+# Each hook sends JSON on stdin.
+[ -t 0 ] || input=$(cat)
+
+[ -n "$TMUX_PANE" ] || TMUX_PANE=$(job_pane)
 [ -n "$TMUX_PANE" ] || exit 0
 
 if [ "$state" = tool ]; then
-  if grep -Eq '"tool_name": *"(AskUserQuestion|ExitPlanMode)"'; then
+  if printf '%s' "$input" | grep -Eq '"tool_name": *"(AskUserQuestion|ExitPlanMode)"'; then
     state=waiting
   else
     state=working
