@@ -67,7 +67,7 @@ def put(scr, y, x, text, attr, width):
         pass  # The last cell of the screen cannot take a character.
 
 
-def draw(scr, state, subs, cursor, frame):
+def draw(scr, state, subs, active, cursor, frame):
     """Draw the subtasks as a tree under the main session.
 
     Return a map from screen row to subtask id.
@@ -92,7 +92,7 @@ def draw(scr, state, subs, cursor, frame):
             break
         mark, color = icon(sub, frame)
         attr = curses.A_REVERSE if sub.id == cursor else 0
-        put(scr, y, 0, "▶" if sub.id == state["active"] else " ", 0, width)
+        put(scr, y, 0, "▶" if sub.id == active else " ", 0, width)
         if sub.main:
             put(scr, y, 2, f"{sub.label} ".ljust(width), attr, width)
             if sub.agent == "working":
@@ -115,6 +115,20 @@ def draw(scr, state, subs, cursor, frame):
     return rows
 
 
+def show(task, sub_id, focus_work=False):
+    """Show the subtask in the tab. If tmux cannot show it, show the error as a message.
+
+    The sidebar continues to run after an error. The swap moves the window of
+    this sidebar to the hidden session, so the keys that came during the swap
+    are discarded. Else the hidden sidebar acts on them.
+    """
+    try:
+        saker.select(task, sub_id, focus_work)
+    except SystemExit as error:
+        saker.tmux("display-message", str(error))
+    curses.flushinp()
+
+
 def run(scr, task):
     pane = os.environ.get("TMUX_PANE", "")
     if pane:
@@ -132,21 +146,25 @@ def run(scr, task):
     pending_at = None
     last = 0.0
     visible = True
-    rows, ids, state = {}, [], None
+    rows, ids, found, state = {}, [], {}, None
     while True:
         now = time.monotonic()
         if now - last >= (REFRESH_S if visible else HIDDEN_REFRESH_S) or state is None:
-            session = saker.tmux("display-message", "-p", "-t", pane, "#{session_name}").strip() if pane else ""
-            visible = not session.startswith(saker.HIDDEN_PREFIX)
             state = saker.load(task)
             found = saker.resolve(state, saker.windows())
             subs = saker.subtasks(state, found)
             ids = [s.id for s in subs]
+            session, own = (saker.tmux("display-message", "-p", "-t", pane, "#{session_name}\t#{@sak_id}")
+                            .rstrip("\n").split("\t") if pane else ("", ""))
+            visible = not session.startswith(saker.HIDDEN_PREFIX)
+            # The sidebar is in the tab only together with its own window, so the
+            # subtask of its own window is the subtask in the tab.
+            active = own if own in found else state["active"]
             # SYNC_KEY sets the cursor to None before this window comes into the tab.
             if cursor not in ids:
-                cursor = state["active"]
+                cursor = active
             # Only the sidebar in the tab sets the status of the tab.
-            tab = found.get(state["active"])
+            tab = found.get(active)
             status = saker.task_status(subs)
             if visible and tab and status != tab.get("@task_status", ""):
                 if status:
@@ -154,13 +172,15 @@ def run(scr, task):
                 else:
                     saker.tmux("set-option", "-w", "-u", "-t", tab["window_id"], "@task_status")
             frame = saker.tmux("show-options", "-gv", "@agent_frame").strip() or "✻"
-            rows = draw(scr, state, subs, cursor, frame)
+            rows = draw(scr, state, subs, active, cursor, frame)
             last = now
 
         if pending_at is not None and now - pending_at >= SETTLE_S:
             pending_at = None
-            saker.select(task, cursor)
-            state = None
+            # A subtask without a window shows "Mangler vindu" and stays out of the tab.
+            if cursor in found:
+                show(task, cursor)
+                state = None
             continue
 
         key = scr.getch()
@@ -181,9 +201,9 @@ def run(scr, task):
             cursor = ids[max(0, min(ids.index(cursor) + step, len(ids) - 1))]
             pending_at = time.monotonic()
             last = 0.0
-        elif key in (ord("l"), ENTER, CTRL_L, curses.KEY_ENTER) and cursor:
+        elif key in (ord("l"), ENTER, CTRL_L, curses.KEY_ENTER) and cursor in found:
             pending_at = None
-            saker.select(task, cursor, focus_work=True)
+            show(task, cursor, focus_work=True)
             state = None
         elif key == curses.KEY_MOUSE:
             try:
@@ -193,9 +213,10 @@ def run(scr, task):
             if y in rows:
                 cursor = rows[y]
                 pending_at = None
-                saker.select(task, cursor)
+                if cursor in found:
+                    show(task, cursor)
                 state = None
-    
+
 
 def main():
     if len(sys.argv) != 2:

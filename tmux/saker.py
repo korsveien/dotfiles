@@ -32,6 +32,7 @@ Commands:
 """
 
 import argparse
+import fcntl
 import json
 import os
 import re
@@ -41,6 +42,7 @@ import subprocess
 import sys
 import tempfile
 import time
+from contextlib import contextmanager
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -90,6 +92,20 @@ def save(state):
 
 def tasks():
     return [p.stem for p in sorted(STATE_DIR.glob("*.json"))]
+
+
+@contextmanager
+def locked(task):
+    """Let one process at a time change the windows and the state of the task.
+
+    Each sidebar is a process that can call select(). Without the lock, two
+    calls can swap the same windows, and the state file then names another
+    subtask than the one in the tab.
+    """
+    STATE_DIR.mkdir(parents=True, exist_ok=True)
+    with open(STATE_DIR / f".{task}.lock", "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        yield
 
 
 def add_subtask(state, entry):
@@ -161,6 +177,16 @@ class Subtask:
         return self.agent in ("idle", "done") and self.gate.lower() != "ferdig"
 
 
+def shown(state, found):
+    """Return the id of the subtask in the tab, or None.
+
+    The tab is the window of the task that is not in the hidden session. Prefer
+    state["active"] if more than one window is outside the hidden session.
+    """
+    ids = [sub_id for sub_id, w in found.items() if not w["session_name"].startswith(HIDDEN_PREFIX)]
+    return state["active"] if state["active"] in ids else next(iter(ids), None)
+
+
 def subtasks(state, found):
     return [Subtask(s["id"], s.get("label", ""), s.get("issue", ""), bool(s.get("main")), found.get(s["id"]))
             for s in state["subtasks"]]
@@ -220,17 +246,29 @@ def mark_sidebar(pane, task):
 def select(task, target, focus_work=False):
     """Show the subtask in the tab. Return the window of the subtask.
 
+    The subtask in the tab comes from tmux, not from the state file, so a
+    state file that names another subtask does not swap two hidden windows.
     All the changes are in one tmux command list, so tmux draws the screen once.
     Before the swap, the hidden window gets the size of the tab, and its sidebar
     gets the width of the sidebar in the tab.
     """
+    with locked(task):
+        return _select(task, target, focus_work)
+
+
+def _select(task, target, focus_work):
     state = load(task)
     found = resolve(state, windows())
-    current = state["active"]
     if target not in found:
         raise SystemExit(f"select: no window for {task}/{target}")
+    current = shown(state, found)
+    if current is None:
+        raise SystemExit(f"select: no window of {task} is in a tab")
     target_window = found[target]["window_id"]
-    if target == current or current not in found:
+    if target == current:
+        if state["active"] != target:
+            state["active"] = target
+            save(state)
         if focus_work and work_pane(target_window):
             tmux("select-pane", "-t", work_pane(target_window))
         return target_window
@@ -281,14 +319,15 @@ def set_sidebars(task, on):
     The state file keeps the choice, so select() does not start a sidebar
     when the sidebars are off.
     """
-    state = load(task)
-    state["sidebar"] = on
-    save(state)
-    for window in resolve(state, windows()).values():
-        if on:
-            add_sidebar(task, window["window_id"])
-        elif sidebar_in(window["window_id"]):
-            tmux("kill-pane", "-t", sidebar_in(window["window_id"]))
+    with locked(task):
+        state = load(task)
+        state["sidebar"] = on
+        save(state)
+        for window in resolve(state, windows()).values():
+            if on:
+                add_sidebar(task, window["window_id"])
+            elif sidebar_in(window["window_id"]):
+                tmux("kill-pane", "-t", sidebar_in(window["window_id"]))
 
 
 def cmd_sidebar(args):
