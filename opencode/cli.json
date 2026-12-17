@@ -1,0 +1,28 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "session": {
+    "sidebar": "hide",
+    "thinking": "hide",
+    "verbosity": "low",
+    "new_location": "launch",
+    "permissions": "autoaccept"
+  },
+  "diffs": {
+    "view": "unified"
+  },
+  "theme": {
+    "name": "opencode",
+    "mode": "dark"
+  },
+  "tabs": {
+    "scope": "cwd",
+    "layout": "horizontal",
+    "indicators": "status"
+  },
+  "prompt": {
+    "image_preview": true
+  },
+  "attention": {
+    "notifications": true
+  }
+}
